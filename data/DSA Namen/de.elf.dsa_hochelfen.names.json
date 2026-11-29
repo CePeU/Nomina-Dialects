@@ -1,0 +1,3311 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "elf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Elfen (DSA)"
+    },
+    "folk": "dsa_hochelfen"
+  },
+  "folks": {
+    "dsa_hochelfen": {
+      "de": "Hochelfen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Adamaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adamaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adarioa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adarioa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alari"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alari"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alfadriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alfadriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alione"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alione"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amayel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amayel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andalya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Andalya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blisalya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Blisalya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calminis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Calminis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cammalan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cammalan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dainisa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dainisa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elionai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elionai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eloisia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eloisia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eoandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eoandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fanfälia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fanfälia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ginhifares"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ginhifares"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iantana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Iantana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ikandela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ikandela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ipalisa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ipalisa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isiria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isiria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lafadiel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lafadiel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lameia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lameia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liloe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liloe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyri'el"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lyri'el"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mada(l)ya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mada(l)ya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mydharella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mydharella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niamh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Niamh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nuriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nuriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurti"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nurti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Orima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orristani"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Orristani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Osimira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Osimira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Panlariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Panlariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pyrdona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pyrdona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quilliel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Quilliel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ranarie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ranarie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhiannon"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhiannon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Safiriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Safiriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Safra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Safra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seijia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Seijia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shanaha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shanaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shayatariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shayatariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sirarta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sirarta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swelfa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swelfa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taubriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Taubriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vayadona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vayadona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Velantana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Velantana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Visalyar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Visalyar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viveana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Viveana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaterna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yaterna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaliel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zaliel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achanill"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Achanill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adernath"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adernath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alaris"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alaris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldarin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aldarin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ammantillada"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ammantillada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Antaraleon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Antaraleon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Athavar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Athavar(ion)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Athavarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Athavar(ion)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avadrual"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avadrual"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caradel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Caradel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ciryanil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ciryanil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cornumis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cornumis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corrthin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Corrthin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dilotheon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dilotheon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emetiel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Emetiel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falvien"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Falvien"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fenvarien"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fenvarien"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ganathor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ganathor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goibnywn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Goibnywn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwern"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gwern"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Illcoron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Illcoron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iscalleon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iscalleon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kallariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kallariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karvenin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karvenin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kerunel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kerunel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lerniran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lerniran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lihamudiel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lihamudiel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lorian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meliodel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Meliodel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merthantis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Merthantis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nahirael"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nahirael"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naminion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Naminion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narivelis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Narivelis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narnion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Narnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odothei'on"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odothei'on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oisin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oisin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ometheon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ometheon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ornaval"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ornaval"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ornimio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ornimio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ovillei'on"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ovillei'on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rinasto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rinasto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Serleen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Serleen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shadruel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shadruel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thamysis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thamysis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tharkath"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tharkath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tharmyrion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tharmyrion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thominion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thominion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Titulon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Titulon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Unveliel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Unveliel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Veriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Veriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vonthodael"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vonthodael"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zerzai'ol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zerzai'ol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernsteinformer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "Bernsteinformer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-das-Eis-bezwingt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-das-Eis-bezwingt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-den-Schatten-trotzt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-den-Schatten-trotzt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-die-Götter-kennt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-die-Götter-kennt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-dieS terne-deutet"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-dieS terne-deutet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-einsame-Wanderer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-einsame-Wanderer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Feuerweber"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der Feuerweber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-Isiriel-sah"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-Isiriel-sah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Kristallformer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der Kristallformer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Verlorene"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der Verlorene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Zauderer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der Zauderer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-mit-dem-Sturm-singt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-mit-dem-Sturm-singt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-sich-selbstgenügt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-sich-selbstgenügt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-taubra-spricht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "der-taubra-spricht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "dessen-Blut-singt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "dessen-Blut-singt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-denSchlüssel-bewahrt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-denSchlüssel-bewahrt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-den-Spiegelbann-webt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-den-Spiegelbann-webt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-denTod-bringt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-denTod-bringt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-den-Weg-kennt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-den-Weg-kennt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-den-Wind-ruft"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-den-Wind-ruft"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-ewig-wacht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-ewig-wacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Entschlossene"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die Entschlossene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-mit-Schlangen-spricht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-mit-Schlangen-spricht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Nebelruferin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die Nebelruferin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Singende"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die Singende"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-Zauber-webt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-Zauber-webt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-Zerzal-dient"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "die-Zerzal-dient"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldzunge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "Goldzunge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "meistert-daszerza"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "meistert-daszerza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit-dem-Flammenmal"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "mit-dem-Flammenmal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit-dem-Sternenmal"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "mit-dem-Sternenmal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit-dem-Zauberhaar"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "mit-dem-Zauberhaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit-den-schwarzen-Pfeilen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "mit-den-schwarzen-Pfeilen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit-denSilbertränen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "mit-denSilbertränen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit-der-Feuerklinge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "mit-der-Feuerklinge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit-der-schöpfenden-Hand"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "mit-der-schöpfenden-Hand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sphärensang"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "Sphärensang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sternenschwalbe"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "Sternenschwalbe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturm-inden-Zweigen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "Sturm-inden-Zweigen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sucht-nach-dem-Licht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "sucht-nach-dem-Licht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vergangenheitssucher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "Vergangenheitssucher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "verkündet-die-Wahrheit"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "verkündet-die-Wahrheit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wandelt-in-Träumen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "wandelt-in-Träumen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zukunftsblicker"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hochelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 81,
+              "list": "Beinamen",
+              "sourceForm": "Zukunftsblicker"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_hochelfen_name_male",
+      "displayName": {
+        "de": "Hochelfen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_hochelfen_name_female",
+      "displayName": {
+        "de": "Hochelfen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        81
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

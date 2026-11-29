@@ -1,0 +1,1128 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "elf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Elfen (DSA)"
+    },
+    "folk": "dsa_steppenelfen"
+  },
+  "folks": {
+    "dsa_steppenelfen": {
+      "de": "Steppenelfen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Adaloe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adaloe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ariana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ariana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daleone"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daleone"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dialya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dialya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diannon"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Diannon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elyannon"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elyannon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fiannon"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fiannon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hylarione"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hylarione"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liloe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liloe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melanoe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Melanoe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olanie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olanie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhiannon"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhiannon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sanaha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sanaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valannon"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valannon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aimsir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aimsir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alenor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alenor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bavindhor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bavindhor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cavariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cavariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farnion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Farnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Imalayan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Imalayan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Imrayon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Imrayon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandavar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mandavar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Navarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Navarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Teleriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Teleriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valandariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valandariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Visalyar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Vornamen (m)",
+              "sourceForm": "Visalyar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-mit-dem-Nebel-reitet"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "die/der-mit-dem-Nebel-reitet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-mit-dem-Nebel-reitet"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "die/der-mit-dem-Nebel-reitet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der-mit-dem-Regen-wandelt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "der/die-mit-dem-Regen-wandelt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die-mit-dem-Regen-wandelt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "der/die-mit-dem-Regen-wandelt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einhorngruß"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Einhorngruß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falkenkind"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Falkenkind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gipfelstürmer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Gipfelstürmer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goblinjäger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Goblinjäger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Himmelsregen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Himmelsregen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karenblick"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Karenblick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klingenherz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Klingenherz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krallenzorn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Krallenzorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mähnenhüter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Mähnenhüter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mähnenweber"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Mähnenweber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sommergruß"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Sommergruß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonnenstürmer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Sonnenstürmer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steppenherz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Steppenherz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steppenläufer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Steppenläufer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sternenhüter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Sternenhüter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wassertänzer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Wassertänzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wiesentau"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Wiesentau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Windhalmsucher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Windhalmsucher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolkenreiter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_steppenelfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 80,
+              "list": "Zweitnamen",
+              "sourceForm": "Wolkenreiter"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_steppenelfen_name_male",
+      "displayName": {
+        "de": "Steppenelfen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_steppenelfen_name_female",
+      "displayName": {
+        "de": "Steppenelfen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        80
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

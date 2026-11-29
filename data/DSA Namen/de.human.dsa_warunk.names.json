@@ -1,0 +1,1348 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_warunk"
+  },
+  "folks": {
+    "dsa_warunk": {
+      "de": "Mittelreich: Warunk"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alruna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alruna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alwide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alwide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diomara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Diomara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dythlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dythlind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gerja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gringuld"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gringuld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kajandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kajandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oleana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oleana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraleude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondraleude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondriane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondwige"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondwige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumulieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumulieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trawina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trawin(j)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trawinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trawin(j)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsanja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wildgrimja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wildgrimja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xaira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xaira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xyleste"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xyleste"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arngrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arngrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bastan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bastan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eberhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fronhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fronhardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilborn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gilborn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karloff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karloff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leufried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leufried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondragabund"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondragabund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondralf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondwig"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondwig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumudan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sumudan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thiomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thiomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Throndwig"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Throndwig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wildgrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wildgrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolfhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angerling"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Angerling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Altpranger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Altpranger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Altschulz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Altschulz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Binsen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Binsen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bitterwein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Bitterwein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dargel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Dargel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ebersen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Ebersen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlingsen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Erlingsen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Honorald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Honorald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hornstetter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Hornstetter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kleinbrück"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Kleinbrück"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krytzdorfer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Krytzdorfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lederer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Lederer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linnentreu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Linnentreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Plötzbogen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Plötzbogen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radromtaler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Radromtaler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sembelquaster"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Sembelquaster"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Warunker"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_warunk"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Familiennamen",
+              "sourceForm": "Warunker"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_warunk_name_male",
+      "displayName": {
+        "de": "Mittelreich: Warunk: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_warunk_name_female",
+      "displayName": {
+        "de": "Mittelreich: Warunk: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        43
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

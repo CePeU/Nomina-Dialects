@@ -1,0 +1,6932 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "achaz-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Achaz (DSA)"
+    },
+    "folk": "dsa_achaz"
+  },
+  "folks": {
+    "dsa_achaz": {
+      "de": "Achaz"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Achatazz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Achatazz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ahazz'Hur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ahazz'Hur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "A'Hrzzan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "A'Hrzzan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ak'Har"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ak'Har"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ant'hzzs"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ant'hzzs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arssachz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Arssachz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aso'Zzrt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Aso'Zzrt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azll"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Azll"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ch'Lar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ch'Lar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Churr'Tzal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Churr'Tzal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chriazzl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Chriazzl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chuszrr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Chuszrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Crmiszl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Crmiszl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschossr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Dschossr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fassach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Fassach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fffssz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Fffssz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'lizss"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "G'lizss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gr'Kszes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Gr'Kszes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasz'Zhe"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Hasz'Zhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He'Itsiz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "He'Itsiz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He'Schrr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "He'Schrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "I'Gsss"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "I'Gsss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iss'Izz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Iss'Izz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isz'Hff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Isz'Hff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jia'strr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Jia'strr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kh'Hahz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Kh'Hahz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krmmkr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Krmmkr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ku'Izz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ku'Izz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "K'zzhe"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "K'zzhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ls'tass"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ls'tass"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ls'Wssin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ls'Wssin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Me'Hszi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Me'Hszi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mhks"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Mhks"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nga'Chrir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nga'Chrir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nga'Churr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nga'Churr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'hall"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "N'hall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nhk'Hbr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nhk'Hbr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'Sar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "N'Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ntz'nel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ntz'nel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prir'szz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Prir'szz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pr'zall"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Pr'zall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qiqqim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Qiqqim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quaz'Ra"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Quaz'Ra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quttissnz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Quttissnz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qz'Schiz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Qz'Schiz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahsz'Nar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rahsz'Nar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'izzsm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "R'izzsm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rschst"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rschst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rz'Sra"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rz'Sra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schar'K'iir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Schar'K'iir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schr'Zsla"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Schr'Zsla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shashcha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shashcha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sheszs'Nht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Sheszs'Nht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shkank'Wil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shkank'Wil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "S'hrmm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "S'hrmm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shrrz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shrrz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sr'Riszs"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Sr'Riszs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ssirissa"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ssirissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szintiss"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szintiss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szzirrtr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szzirrtr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szzrech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szzrech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szz'Rirtrl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szz'Rirtrl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "T'zzz Pfff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "T'zzz Pfff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tschak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tschak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tshitshn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tshitshn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turzass'Chr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Turzass'Chr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tz'hlizr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tz'hlizr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tziktzal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tziktzal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tzz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ux'Lel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ux'Lel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vs'Brar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Vs'Brar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wsffar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Wsffar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xad'Mal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xad'Mal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xal'Schzz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xal'Schzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xchaq'Zzim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xchaq'Zzim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xch'war"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xch'war"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xzelfasr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xzelfasr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xzha'qil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xzha'qil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaschkuqqim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yaschkuqqim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yatschpass"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yatschpass(ach)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yatschpassach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yatschpass(ach)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yszassar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yszassar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ZafShar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "ZafShar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Z'Fsir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Z'Fsir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zha'Rhadnk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zha'Rhadnk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zlit"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zlit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zinth'izzs"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zinth'izzs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zs'Nisz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zs'Nisz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzahxel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzahxel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzs'hill"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzs'hill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzzt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzzt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achatazz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Achatazz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ahazz'Hur"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ahazz'Hur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "A'Hrzzan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "A'Hrzzan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ak'Har"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ak'Har"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ant'hzzs"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ant'hzzs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arssachz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Arssachz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aso'Zzrt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Aso'Zzrt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azll"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Azll"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ch'Lar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ch'Lar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Churr'Tzal"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Churr'Tzal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chriazzl"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Chriazzl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chuszrr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Chuszrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Crmiszl"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Crmiszl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschossr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Dschossr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fassach"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Fassach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fffssz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Fffssz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'lizss"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "G'lizss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gr'Kszes"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Gr'Kszes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasz'Zhe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Hasz'Zhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He'Itsiz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "He'Itsiz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He'Schrr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "He'Schrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "I'Gsss"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "I'Gsss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iss'Izz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Iss'Izz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isz'Hff"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Isz'Hff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jia'strr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Jia'strr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kh'Hahz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Kh'Hahz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krmmkr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Krmmkr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ku'Izz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ku'Izz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "K'zzhe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "K'zzhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ls'tass"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ls'tass"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ls'Wssin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ls'Wssin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Me'Hszi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Me'Hszi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mhks"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Mhks"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nga'Chrir"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nga'Chrir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nga'Churr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nga'Churr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'hall"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "N'hall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nhk'Hbr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nhk'Hbr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'Sar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "N'Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ntz'nel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ntz'nel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prir'szz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Prir'szz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pr'zall"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Pr'zall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qiqqim"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Qiqqim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quaz'Ra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Quaz'Ra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quttissnz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Quttissnz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qz'Schiz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Qz'Schiz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahsz'Nar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rahsz'Nar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'izzsm"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "R'izzsm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rschst"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rschst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rz'Sra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rz'Sra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schar'K'iir"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Schar'K'iir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schr'Zsla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Schr'Zsla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shashcha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shashcha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sheszs'Nht"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Sheszs'Nht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shkank'Wil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shkank'Wil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "S'hrmm"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "S'hrmm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shrrz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shrrz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sr'Riszs"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Sr'Riszs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ssirissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ssirissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szintiss"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szintiss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szzirrtr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szzirrtr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szzrech"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szzrech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szz'Rirtrl"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szz'Rirtrl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "T'zzz Pfff"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "T'zzz Pfff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tschak"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tschak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tshitshn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tshitshn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turzass'Chr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Turzass'Chr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tz'hlizr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tz'hlizr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tziktzal"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tziktzal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tzz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ux'Lel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ux'Lel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vs'Brar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Vs'Brar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wsffar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Wsffar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xad'Mal"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xad'Mal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xal'Schzz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xal'Schzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xchaq'Zzim"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xchaq'Zzim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xch'war"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xch'war"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xzelfasr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xzelfasr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xzha'qil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xzha'qil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaschkuqqim"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yaschkuqqim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yatschpass"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yatschpass(ach)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yatschpassach"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yatschpass(ach)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yszassar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yszassar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ZafShar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "ZafShar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Z'Fsir"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Z'Fsir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zha'Rhadnk"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zha'Rhadnk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zlit"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zlit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zinth'izzs"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zinth'izzs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zs'Nisz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zs'Nisz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzahxel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzahxel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzs'hill"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzs'hill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzzt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzzt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achatazz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Achatazz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ahazz'Hur"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ahazz'Hur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "A'Hrzzan"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "A'Hrzzan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ak'Har"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ak'Har"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ant'hzzs"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ant'hzzs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arssachz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Arssachz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aso'Zzrt"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Aso'Zzrt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azll"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Azll"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ch'Lar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ch'Lar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Churr'Tzal"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Churr'Tzal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chriazzl"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Chriazzl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chuszrr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Chuszrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Crmiszl"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Crmiszl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschossr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Dschossr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fassach"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Fassach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fffssz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Fffssz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'lizss"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "G'lizss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gr'Kszes"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Gr'Kszes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasz'Zhe"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Hasz'Zhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He'Itsiz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "He'Itsiz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He'Schrr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "He'Schrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "I'Gsss"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "I'Gsss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iss'Izz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Iss'Izz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isz'Hff"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Isz'Hff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jia'strr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Jia'strr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kh'Hahz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Kh'Hahz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krmmkr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Krmmkr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ku'Izz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ku'Izz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "K'zzhe"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "K'zzhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ls'tass"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ls'tass"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ls'Wssin"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ls'Wssin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Me'Hszi"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Me'Hszi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mhks"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Mhks"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nga'Chrir"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nga'Chrir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nga'Churr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nga'Churr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'hall"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "N'hall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nhk'Hbr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Nhk'Hbr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'Sar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "N'Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ntz'nel"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ntz'nel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prir'szz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Prir'szz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pr'zall"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Pr'zall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qiqqim"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Qiqqim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quaz'Ra"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Quaz'Ra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quttissnz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Quttissnz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qz'Schiz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Qz'Schiz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahsz'Nar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rahsz'Nar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'izzsm"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "R'izzsm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rschst"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rschst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rz'Sra"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Rz'Sra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schar'K'iir"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Schar'K'iir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schr'Zsla"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Schr'Zsla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shashcha"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shashcha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sheszs'Nht"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Sheszs'Nht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shkank'Wil"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shkank'Wil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "S'hrmm"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "S'hrmm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shrrz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Shrrz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sr'Riszs"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Sr'Riszs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ssirissa"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ssirissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szintiss"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szintiss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szzirrtr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szzirrtr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szzrech"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szzrech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szz'Rirtrl"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Szz'Rirtrl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "T'zzz Pfff"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "T'zzz Pfff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tschak"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tschak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tshitshn"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tshitshn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turzass'Chr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Turzass'Chr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tz'hlizr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tz'hlizr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tziktzal"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tziktzal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tzz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Tzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ux'Lel"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Ux'Lel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vs'Brar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Vs'Brar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wsffar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Wsffar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xad'Mal"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xad'Mal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xal'Schzz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xal'Schzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xchaq'Zzim"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xchaq'Zzim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xch'war"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xch'war"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xzelfasr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xzelfasr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xzha'qil"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Xzha'qil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaschkuqqim"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yaschkuqqim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yatschpass"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yatschpass(ach)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yatschpassach"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yatschpass(ach)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yszassar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Yszassar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ZafShar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "ZafShar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Z'Fsir"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Z'Fsir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zha'Rhadnk"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zha'Rhadnk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zlit"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zlit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zinth'izzs"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zinth'izzs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zs'Nisz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zs'Nisz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzahxel"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzahxel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzs'hill"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzs'hill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzzt"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Vornamen",
+              "sourceForm": "Zzzt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "A'Sar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Ewige Seele"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "A'Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "A'Sar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Ewige Seele"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "A'Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "A'Sar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Ewige Seele"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "A'Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arran A'Zchakrr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Bote der Wiedergeburt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Arran A'Zchakrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arran A'Zchakrr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Bote der Wiedergeburt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Arran A'Zchakrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arran A'Zchakrr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Bote der Wiedergeburt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Arran A'Zchakrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azl'Tkar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Der/Die farbenprächtig Erneuerte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Azl'Tkar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azl'Tkar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Der/Die farbenprächtig Erneuerte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Azl'Tkar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azl'Tkar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Der/Die farbenprächtig Erneuerte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Azl'Tkar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azll'Schrrr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Der bunte Vogel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Azll'Schrrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azll'Schrrr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Der bunte Vogel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Azll'Schrrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azll'Schrrr"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Der bunte Vogel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Azll'Schrrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Css'Kr Sar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Feuerseele"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Css'Kr Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Css'Kr Sar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Feuerseele"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Css'Kr Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Css'Kr Sar"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Feuerseele"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Css'Kr Sar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dj'Lzz'Zch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Acht Berge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Dj'Lzz'Zch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dj'Lzz'Zch"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Acht Berge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Dj'Lzz'Zch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dj'Lzz'Zch"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Acht Berge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Dj'Lzz'Zch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Sskr'zrran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Um Zauberkraft Wissende/r"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "H'Sskr'zrran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Sskr'zrran"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Um Zauberkraft Wissende/r"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "H'Sskr'zrran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Sskr'zrran"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Um Zauberkraft Wissende/r"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "H'Sskr'zrran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ha'Uruch Cha'Uchch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Der/Die vom Loch Harodrôl stammt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ha'Uruch Cha'Uchch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ha'Uruch Cha'Uchch"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Der/Die vom Loch Harodrôl stammt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ha'Uruch Cha'Uchch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ha'Uruch Cha'Uchch"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Der/Die vom Loch Harodrôl stammt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ha'Uruch Cha'Uchch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jhi'Ktrz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Kein Fuß"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jhi'Ktrz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jhi'Ktrz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Kein Fuß"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jhi'Ktrz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jhi'Ktrz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Kein Fuß"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jhi'Ktrz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jirr'Kssh Ksi'Iss"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Faulwassertrinker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jirr'Kssh Ksi'Iss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jirr'Kssh Ksi'Iss"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Faulwassertrinker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jirr'Kssh Ksi'Iss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jirr'Kssh Ksi'Iss"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Faulwassertrinker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jirr'Kssh Ksi'Iss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nry'ssath Kz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Totes Haupt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Nry'ssath Kz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nry'ssath Kz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Totes Haupt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Nry'ssath Kz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nry'ssath Kz"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Totes Haupt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Nry'ssath Kz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rrim H'Rim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Der/Die Wütende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Rrim H'Rim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rrim H'Rim"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Der/Die Wütende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Rrim H'Rim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rrim H'Rim"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Der/Die Wütende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Rrim H'Rim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sa'Chss"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Der/Die Erstaunte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sa'Chss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sa'Chss"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Der/Die Erstaunte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sa'Chss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sa'Chss"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Der/Die Erstaunte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sa'Chss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sarr Szzir'Tzz Serszch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Der/Die kleiner als die Anderen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sarr Szzir'Tzz Serszch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sarr Szzir'Tzz Serszch"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Der/Die kleiner als die Anderen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sarr Szzir'Tzz Serszch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sarr Szzir'Tzz Serszch"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Der/Die kleiner als die Anderen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sarr Szzir'Tzz Serszch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sca'Szissll"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Gespaltene Zunge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sca'Szissll"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sca'Szissll"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Gespaltene Zunge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sca'Szissll"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sca'Szissll"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Gespaltene Zunge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sca'Szissll"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urch'Thar Zzu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Der/Die aus dem goldenen Ei schlüpfte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Urch'Thar Zzu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urch'Thar Zzu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Der/Die aus dem goldenen Ei schlüpfte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Urch'Thar Zzu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urch'Thar Zzu"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Der/Die aus dem goldenen Ei schlüpfte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Urch'Thar Zzu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xchl'rrsh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Verkünder(in) der Furcht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Xchl'rrsh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xchl'rrsh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Verkünder(in) der Furcht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Xchl'rrsh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xchl'rrsh"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Verkünder(in) der Furcht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Xchl'rrsh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zrr Zsst"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "m",
+            "meaning": "Gestorbener/Erkalteter Geist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Zrr Zsst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zrr Zsst"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "gender": "f",
+            "meaning": "Gestorbener/Erkalteter Geist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Zrr Zsst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zrr Zsst"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz",
+            "meaning": "Gestorbener/Erkalteter Geist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Zrr Zsst"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_achaz_name_male",
+      "displayName": {
+        "de": "Achaz: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_achaz_name_female",
+      "displayName": {
+        "de": "Achaz: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_achaz_name_nonbinary",
+      "displayName": {
+        "de": "Achaz: Name (nonbinary)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "nonbinary"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        77
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

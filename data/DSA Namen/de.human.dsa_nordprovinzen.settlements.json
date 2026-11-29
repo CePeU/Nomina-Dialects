@@ -1,0 +1,337 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_nordprovinzen"
+  },
+  "folks": {
+    "dsa_nordprovinzen": {
+      "de": "Bosparanische Nordprovinzen"
+    }
+  },
+  "catalogs": {
+    "settlements": {
+      "displayName": {
+        "de": "Ortsnamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Baliho"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Baliho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beylunk"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Beylunk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gareth"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Gareth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harpagon"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Harpagon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Havena"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Havena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jelenvinia"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Jelenvinia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luring"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Luring"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perricum"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Perricum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhondur"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Rhondur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rommilys"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Rommilys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saljeth"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Saljeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tralupum"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Tralupum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vadocia"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Vadocia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Veratia"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Ortsnamen",
+              "sourceForm": "Veratia"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_nordprovinzen_settlements",
+      "displayName": {
+        "de": "Bosparanische Nordprovinzen: Ortsnamen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "settlements",
+            "where": {
+              "tags": [
+                "settlements"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        24
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,83 @@
+name: Publish documentation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.server_url == 'https://github.com' && github.event.repository.name == 'nomina-dialects' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Checkout documentation
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Read GitHub Pages settings
+        uses: actions/configure-pages@v5
+        id: pages
+      - name: Checkout Quartz 5.2.2
+        uses: actions/checkout@v6
+        with:
+          repository: jackyzha0/quartz
+          ref: 2386362d5716503007c1fec1ea362204ee711f13
+          path: quartz
+          persist-credentials: false
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: quartz/package-lock.json
+      - name: Configure and build Quartz
+        working-directory: quartz
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          npm ci
+          cp ../quartz.config.yaml .
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          pages_url = urlsplit(os.environ["PAGES_URL"])
+          if not pages_url.hostname or pages_url.scheme != "https":
+              raise SystemExit("GitHub Pages must provide an HTTPS site URL.")
+          base_url = f"{pages_url.netloc}{pages_url.path}".rstrip("/")
+          config = Path("quartz.config.yaml")
+          contents = config.read_text(encoding="utf-8")
+          contents = contents.replace("configuration:\n", f"configuration:\n  baseUrl: {json.dumps(base_url)}\n", 1)
+          config.write_text(contents, encoding="utf-8")
+          PY
+          npx --no-install quartz plugin install --from-config
+          npx --no-install quartz build -d ../docs
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: quartz/public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

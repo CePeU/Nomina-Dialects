@@ -1,0 +1,180 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_travia_heilige"
+  },
+  "folks": {
+    "dsa_travia_heilige": {
+      "de": "Zwölfgötternamen: Travia – Heilige"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Badilak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Badilak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dythlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Dythlind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Mascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Travinian"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_travia_heilige_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Travia – Heilige: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_travia_heilige_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Travia – Heilige: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        72
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

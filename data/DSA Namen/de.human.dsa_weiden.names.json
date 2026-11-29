@@ -1,0 +1,4680 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_weiden"
+  },
+  "folks": {
+    "dsa_weiden": {
+      "de": "Mittelreich: Weiden"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aartrude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aartrude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adilgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adilgunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ailgrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ailgrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alwen (-wid)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amselgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amselgunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ardariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bärlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bärlind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bärlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bärlind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bärtraut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bärtraut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bormunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bormunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Danje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Derlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Derlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dylga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dylga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elftraut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elftraut(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elftraute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elftraut(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfwid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elfwid(de)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfwidde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elfwid(de)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ellmholda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ellmholda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Enn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erlgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fann"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farlgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farlgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farnlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farnlieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feengund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feengund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feengunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feengund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fenia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fenia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feyenholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feyenholde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firre"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fiya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fiya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fredegunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fredegunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Freugern"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Freugern"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frohlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frohlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Furgund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Furgund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gernlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gernlind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilamund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gilamund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gun(elde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunelde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gun(elde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gusella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gusella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwynna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gwynna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helchtrut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Helchtrut(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helchtruta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Helchtrut(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hennya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hennya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdlind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilmtrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hilmtrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilmtrude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hilmtrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holdtraude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Holdtraude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilfwid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilfwid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Illa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Illa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilme"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irlgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irlgunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kunn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kunn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kupunda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kupunda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lann"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lanzelind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lanzelind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Linje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liebholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liebholde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luitperga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luitperga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maidholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maidholde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Matissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Matissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "May"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "May"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirnhilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirnhilde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nalle"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nalle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neunhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Neunhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nifgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nifgunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olginai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olginai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Omwid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Omwid(da)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Omwidda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Omwid(da)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raugunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raugunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondperga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondperga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondragabund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondragabund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rechhilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rechhilde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rinnfolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rinnfolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sindaja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tannfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tannfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargrl'n"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thargrl'n"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ullgreln"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ullgre!n"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waidgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Waidgunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walbirg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Walbirg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walderia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Walderia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldtraute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Waldtraute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waliburia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Waliburia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walpurga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Walpurga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yandebirg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yandebirg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yolina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yolina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ailfir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ailfir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ailgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ailgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alarwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alarwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldewein"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aldewein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angilbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angilbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrist"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angrist"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anshag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anshag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arbolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arbolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arlan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arlan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnod"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arnod"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arnulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bärfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bärfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baeromar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baeromar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bernhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Binsbart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Binsbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borckhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borckhardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bunsenhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bunsenhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dankward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dankward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darwolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Darwolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Derling"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Derling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dietrad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dietrad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dolgon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dolgon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drachwill"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Drachwill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dreufang"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dreufang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Edil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Edil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eichbart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eichbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmeran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Emmeran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erlwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Falber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feenwart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feenwar(d)t"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feenwardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feenwar(d)t"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferling"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ferling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finglan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Finglan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firnmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firutin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firutin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geldor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Geldor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gille"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gille"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Giselhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Giselhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorge"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gorge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimmfold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimmfold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hargord"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hargord"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harmwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harmwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hartmann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hartmann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasrolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hasrolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heldar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Heldar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ilmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmbold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ilmbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingerman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingerman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingram(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingramm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingram(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jargold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jargold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jarlan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jarlan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Josold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Josold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karfang"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karfang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kerling"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kerling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knorrhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Knorrhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lanzelund"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lanzelund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lein"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leueman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leueman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lingmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lingmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marmwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marmwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meinhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Meinhardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Menzel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Menzel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nassing"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nassing"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nolle"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nolle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norsold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Norsold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odilbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odilbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pagol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pagol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexlieb"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexlieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radumar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Radumar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rodunk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rodunk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondril"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondreich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondreich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sadelhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sadelhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sighelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sighelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siltja"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Siltja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tannfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tannfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Terkol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Terkol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tiro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thimorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thimorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thordenin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thordenin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tobor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tobor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uldreich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uldreich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waidhart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waidhart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldemar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waldemar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weldmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Weldmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wilfing"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wilfing"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolfhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ackermann"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Ackermann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brachfelder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Brachfelder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Buthner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Buthner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danckert"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Danckert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donnerbacher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Donnerbacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlenfold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Erlenfold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fahrenholz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Fahrenholz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faulhaber"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Faulhaber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finsterbacher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Finsterbacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flösser"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Flösser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Freidank"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Freidank"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ganzert"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Ganzert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerber"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Gerber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hohenwald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Hohenwald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hollerheider"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Hollerheider"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ibendorn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Ibendorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kolenbrander"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Kolenbrander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morgenroth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Morgenroth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mühlenfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Mühlenfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Netzknüpfer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Netzknüpfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkendräu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Orkendräu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkenhauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Orkenhauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rathilsteiner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Rathilsteiner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Riemenschneider"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Riemenschneider"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rindsherder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Rindsherder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohleder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Rohleder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Runhager"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Runhager"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmiedefrau"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Schmiedefrau/-mann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "-mann"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Schmiedefrau/-mann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Teichenberger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Teichenberger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmenschläger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Ulmenschläger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_weiden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 44,
+              "list": "Familiennamen",
+              "sourceForm": "Waldner"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_weiden_name_male",
+      "displayName": {
+        "de": "Mittelreich: Weiden: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_weiden_name_female",
+      "displayName": {
+        "de": "Mittelreich: Weiden: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        44
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

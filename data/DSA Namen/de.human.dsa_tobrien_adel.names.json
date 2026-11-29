@@ -1,0 +1,2121 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_tobrien_adel"
+  },
+  "folks": {
+    "dsa_tobrien_adel": {
+      "de": "Mittelreich: Tobrien – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alst"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Alst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bocksweiler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Bocksweiler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darbonia"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Darbonia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dogulsfurt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Dogulsfurt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drachenwehr"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Drachenwehr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkelstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Dunkelstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ehrenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Ehrenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenrath"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Eisenrath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlbrück"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Erlbrück"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finstertann"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Finstertann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fischbach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Fischbach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunsschilfen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Firunsschilfen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gabelweyhe"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Gabelweyhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerdenwald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Gerdenwald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gernotsborn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Gernotsborn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grünauen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Grünauen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isenborn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Isenborn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korswandt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Korswandt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nordweide"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Nordweide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogerbusch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Ogerbusch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radrombrücken"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Radrombrücken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schafweide"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Schafweide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schilfsend"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Schilfsend"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schnattermoor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Schnattermoor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tirandur"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Tirandur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treublatt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Treublatt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmenburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Ulmenburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfsruf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Wolfsruf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfenforst"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Wulfenforst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfenthurm"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Wulfenthurm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yyoffrynn-Thama"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 43,
+              "list": "Adelsnamen",
+              "sourceForm": "Yyoffrynn-Thama"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnwulfe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arnwulfe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dalkeshja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dalkeshja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eberlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eberlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Endilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Endilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faduhenne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Faduhenne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fian(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fian(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firunie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firunja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimwulfe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grimwulfe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gundel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gundel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilsebra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilsebra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merishja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Merishja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morlenja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morlenja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perjascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perjascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Renja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Renja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrian(j)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrianje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrian(j)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xindra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xindra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Winfirune"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Winfirune"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yppolita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yppolita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ysilie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ysilie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zylva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zylva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Argon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Argon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ber(n)fried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ber(n)fried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bernhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Delo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Delo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eberhardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eberhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eberrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eberwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fergold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fergold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firnwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunjef"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunjef"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firutin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firutin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frankwart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frankwart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimmwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimmwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hagen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hagen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jarlak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "jarlak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jost"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jost"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kunibald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kunibald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kunibrand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kunibrand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kuno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kun(j)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kunjo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kun(j)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Litprand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Litprand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nibelwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nibelwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrajev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrajev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ronwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rude"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rudjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rudjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silbahardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Silbahardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sildroyan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sildroyan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thiomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thiomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfbrandt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolfbrandt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolfhardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolfhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yerodin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yerodin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zordan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tobrien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zordan"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_tobrien_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Tobrien – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_tobrien_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Tobrien – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        42,
+        43
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,2253 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_zyklopeninseln_adel"
+  },
+  "folks": {
+    "dsa_zyklopeninseln_adel": {
+      "de": "Zyklopeninseln – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aleistos"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Adelsnamen",
+              "sourceForm": "Aleistos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aralthis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Adelsnamen",
+              "sourceForm": "Aralthis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cosseïra"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Adelsnamen",
+              "sourceForm": "Cosseïra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Adelsnamen",
+              "sourceForm": "Garen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyios"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Adelsnamen",
+              "sourceForm": "Lyios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thaliyin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Adelsnamen",
+              "sourceForm": "Thaliyin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uyos"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Adelsnamen",
+              "sourceForm": "Uyos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aglaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aglaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aldara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Apogea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Apogea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arakne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arakne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aurike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aurike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avesinna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avesinna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belenike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belenike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borothea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borothea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chysalis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chysalis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdiana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garafania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Garafania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Harika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingerydike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingerydike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Insina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Insina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iokaste"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Iokaste"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iolanthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Iolanthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kyklania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kyklania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lanike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lanike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leonore"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leonore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liaiella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liaiella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Menkirdes"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Menkirdes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Myrtale"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Myrtale"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nautika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nautika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nemekathe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nemekathe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nermaka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nermaka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odenia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Odenia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phaylionya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phaylionya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phylinna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phylinna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phyllis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phyllis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pralaste"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pralaste"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pra'iope"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pra'iope"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahja(ni)dis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjanidis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahja(ni)dis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjamandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjamandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sape'idra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sape'idra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Telemache"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Telemache"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalassandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thalassandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaedra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaedra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaladne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaladne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xelena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xelena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yppodamea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yppodamea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zoïra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zoïra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zyraste"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zyraste"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aisyphan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aisyphan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrikos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrikos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amenelaos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amenelaos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andrios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Andrios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avasios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avasios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avessander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avessander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belemanias"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belemanias"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berytos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berytos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chysos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Chysos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dariyon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dariyon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dirimethos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dirimethos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferda'ios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferda'ios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horakles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Horakles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingerydos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingerydos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalchas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kalchas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karyd'ios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karyd'ios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kykeon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kykeon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kyklanos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kyklanos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mada'ion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mada'ion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meneander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Meneander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mermydion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mermydion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mironos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mironos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odenios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odenios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Okeandros"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Okeandros"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peleïston"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peleïston"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pelmides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pelmides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraistos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peraistos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pra'iokles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pra'iokles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pydihon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pydihon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjenysios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjenysios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjoros"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjoros"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondragoras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondragoras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrakles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrakles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seneb"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Seneb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sidor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sidor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stoellios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stoellios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalanios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thalanios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thynda'ios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thynda(r)'ios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thyndar'ios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thynda(r)'ios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tykates"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tykates"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tyndareos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tyndareos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeledonios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xeledonios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ximater"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ximater"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yidayion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yidayion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zephyros"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zephyros"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zesrad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 69,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zesrad"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_zyklopeninseln_adel_name_male",
+      "displayName": {
+        "de": "Zyklopeninseln – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_zyklopeninseln_adel_name_female",
+      "displayName": {
+        "de": "Zyklopeninseln – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        69,
+        70
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

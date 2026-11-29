@@ -1,0 +1,3612 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "dwarf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Zwerge (DSA)"
+    },
+    "folk": "dsa_zwerge"
+  },
+  "folks": {
+    "dsa_zwerge": {
+      "de": "Angroschim"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "And"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "And(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "And(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ang"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ang(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ang(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arg"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Arg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arom"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Arom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Art"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Art"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aur"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Aur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bai"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Bai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Bar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Basch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Basch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beng"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Beng"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bol"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Bol(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bolr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Bol(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Bor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brod"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Brod(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brodr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Brod(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cad"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Cad(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cadr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Cad(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cend"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Cend(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cendr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Cend(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cobalt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Cobalt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cug"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Cug"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dab"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Dab(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dabr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Dab(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Dar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Der"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Der"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dior"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Dior"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Dor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dwar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Dwar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eb"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Eb(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ebr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Eb(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eng"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Eng(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Engr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Eng(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esbad"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Esbad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Etosch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Etosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fad"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Fad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Fen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ferr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frat"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Frat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Gar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Gand(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gandr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Gand(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Grimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grof"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Grof"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hai"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Hai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Harn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Har"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Har"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hirn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Hirn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hog"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Hog"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ib"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ib(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ibr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ib(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ing"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ing(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ing(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irid"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Irid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Isch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jal"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Jal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Jand(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jandr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Jand(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "]or"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Kag(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kagr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Kag(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Kor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krim"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Krim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ku"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Lag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Law"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Law"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lin"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Lin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lub"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Lub(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lubr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Lub(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lux"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Lux"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Mag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Mar(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Mar(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mir"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Mir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mok"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Mok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mur"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Mur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Mut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Nar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naur"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Naur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Nor(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nort"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Nor(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olb"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Olb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ort"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ort"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Pag(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pagl"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Pag(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Per"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Per(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perg"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Per(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pir"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Pir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ram"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rog"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Rog(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rogl"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Rog(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rom"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Rom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rug"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Rug"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Rum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Sag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Schro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seg"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Seg(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Segr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Seg(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sim"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Sim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Tar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Tor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Top"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Top"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tscho"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Tscho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tul"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Tu!"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ubar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ubar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ug"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ug(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Ug(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Xand(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xandr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Xand(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeb"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Xeb(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xebr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Xeb(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xet"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Xet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xol"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Xol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Xor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zan"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Zan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zink"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "Zink-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ag-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "am"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-am-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ang"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ang-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ann"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ann-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "asch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-asch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ax"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ax-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ba"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ba-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-bo-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "do"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-do-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "el"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-el-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "esch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-esch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gasch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-gasch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gat"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-gat-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "geln"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-geln-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gam"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-g(r)am-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gram"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-g(r)am-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "grim"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "grim-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-gro-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "hir"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-hir-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "id"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-id-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "il"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-il-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "im"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-im-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "itt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-itt-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ix"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ix-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lik"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-lik-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "losch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-losch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "masch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-masch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "man"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-man-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mox"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-mox-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "nax"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-nax-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "nim"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-nim-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "om"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-om-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "osch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-osch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ox"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ox-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ral"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ral-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ram"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-ram-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rim"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-rim-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rix"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-rix-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rog"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-rog-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rosch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-rosch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rox"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-rox-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-sch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tasch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-tasch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tax"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-tax-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "to"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-to-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tom"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-tom-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tosch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-tosch-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "urr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-urr-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "zag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_zwerge_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Silbenbaukasten",
+              "sourceForm": "-zag-"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_zwerge_firstname_male",
+      "displayName": {
+        "de": "Angroschim: Silben – firstname (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_zwerge_firstname_female_a",
+      "displayName": {
+        "de": "Zwergischer Vorname (w): Silben + a"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_suffix"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "a"
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_zwerge_firstname_female_e",
+      "displayName": {
+        "de": "Zwergischer Vorname (w): Silben + e"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_suffix"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "e"
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_zwerge_firstname_male_three",
+      "displayName": {
+        "de": "Zwergischer Vorname (m): drei Silben"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_suffix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_zwerge_firstname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        88
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_zwerge_firstname_male",
+      "labels": {
+        "de": "Angroschim: Silben – firstname (male)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_zwerge_firstname_male"
+        ]
+      }
+    },
+    {
+      "key": "dsa_zwerge_firstname_female_a",
+      "labels": {
+        "de": "Zwergischer Vorname (w): Silben + a"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_zwerge_firstname_female_a"
+        ]
+      }
+    },
+    {
+      "key": "dsa_zwerge_firstname_female_e",
+      "labels": {
+        "de": "Zwergischer Vorname (w): Silben + e"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_zwerge_firstname_female_e"
+        ]
+      }
+    },
+    {
+      "key": "dsa_zwerge_firstname_male_three",
+      "labels": {
+        "de": "Zwergischer Vorname (m): drei Silben"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_zwerge_firstname_male_three"
+        ]
+      }
+    }
+  ]
+}

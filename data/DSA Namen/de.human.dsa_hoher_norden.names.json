@@ -1,0 +1,2504 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_hoher_norden"
+  },
+  "folks": {
+    "dsa_hoher_norden": {
+      "de": "Hoher Norden"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alrika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Durinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elwinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elwinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erdgerda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erdgerda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fennja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fennja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frenja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frenja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Galande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Galande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geldana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Geldana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunbritt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunbritt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hauka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hauka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hedjascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hedjascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hitta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hitta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjalda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Immentraud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Immentraud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jädra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jädra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Joraja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Joraja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Juminke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Juminke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kattlinka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kattlinka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leivka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leivka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Letta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Letta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Minka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Minka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Norhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Selinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Solva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Solva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svänna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svänna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swafgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swandje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swandje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Talja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Talja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tatjascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tatjascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorfinnja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thorfinnja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torgritt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Torgritt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vatjascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vatjascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vedaju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vedaju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vlada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vlada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wolfgard(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfgarda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wolfgard(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wolfhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolflind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wolflind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolflinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wolflind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasmara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasmara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnbold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arnbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asgrimmjef"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Asgrimmjef"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Coljew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Coljew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Däbbart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Däbbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Degold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Degold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dostmann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dostmann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Foggman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Foggman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Friedjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerbaljew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerbaljew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimmjost"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimmjost"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hanko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hanko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hänno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hänno"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heimuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Heimuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hokku"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hokku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaakon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jaakon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jakkonush"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "J akkonush"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Januk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "J anuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jasper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "J asper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jeesko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "J eesko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jöstov"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "J östov"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Juchoi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Juchoi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalkuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kalkuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keinjo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Keinjo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kervö"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kervö"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pannek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pannek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peltje"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peltje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiofried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiofried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simjok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simjok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Starre"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Starre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swaffnach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Swaffnach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorwolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorwolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torbanjeff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torbanjeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uribert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uribert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valjok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valjok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfgärdoff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolfgärdoff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolfgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Woltan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Woltan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yagu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yagu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ygvar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Y(n)gvar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yngvar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Y(n)gvar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yorrajew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yorrajew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zurbaran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zurbaran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnboldsson"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Arnboldsson/-dottir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnboldsdottir"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Arnboldsson/-dottir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernsteinfinder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Bernsteinfinder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brecheiser"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Brecheis(n)er"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brecheisner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Brecheis(n)er"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doltjeff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Doltjeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durjolew"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Durjolew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "aus Eestiva"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "aus Eestiva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einauge"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Einauge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisläufer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Eisläufer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elkski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Elkski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnläufer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Firnläufer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldnase"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Goldnase"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irgjeloff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Irgjeloff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Janukson"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Janukson/-dottir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Janukdottir"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Janukson/-dottir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karenski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Karenski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leivkasson"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Leivkasson/-dottir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leivkasdottir"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Leivkasson/-dottir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mogoljeff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Mogoljeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neunfinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Neunfinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkentoht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Orkentoht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reusenholer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Reusenholer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Robbenschlächter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Robbenschlächter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schneehaar"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Schneehaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "aus Steinhav"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "aus Steinhav"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yngvarsson"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Yngvarsson/-dottir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yngvarsdottir"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hoher_norden"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 20,
+              "list": "Nachnamen",
+              "sourceForm": "Yngvarsson/-dottir"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_hoher_norden_name_male",
+      "displayName": {
+        "de": "Hoher Norden: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_hoher_norden_name_female",
+      "displayName": {
+        "de": "Hoher Norden: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        20
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_peraine_heilige"
+  },
+  "folks": {
+    "dsa_peraine_heilige": {
+      "de": "Zwölfgötternamen: Peraine – Heilige"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Lindegard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Lindegard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Parinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Parinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Selma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Therbun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Therbun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Theria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Theria"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_peraine_heilige_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Peraine – Heilige: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_peraine_heilige_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Peraine – Heilige: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        74
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,3211 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_aranien_adel"
+  },
+  "folks": {
+    "dsa_aranien_adel": {
+      "de": "Aranien – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "al'Nabab"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "al'Nabab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ankrabad"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Ankrabad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Awallakand"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Awallakand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bakrachal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Bakrachal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barbrück"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Barbrück"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bensunni"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Bensunni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dassareth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Dassareth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farukand"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Farukand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nasiradbad"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Nasiradbad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ras Abris"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Ras Abris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ras Surya"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Ras Surya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Revennis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Revennis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tasilimpfort"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Tasilimpfort"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tebahan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Tebahan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tebanfurt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Tebanfurt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Terchabbrück"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Terchabbrück"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Untersternheim"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Untersternheim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Veharis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Veharis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yakshabar"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Yakshabar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasirabad"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Yasirabad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yerkesh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Adelsnamen",
+              "sourceForm": "Yerkesh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aischanka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aischanka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alisanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alisanya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arjuna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arjun(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arjunna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arjun(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ashina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ashina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asleika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asleika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aylalind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aylalind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ayshira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ayshira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ayshulianne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ayshulianne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azizelis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azizelis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Banazir"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Banazir(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Banazira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Banazir(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belizath"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belizath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Damara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Damara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dassareth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dassareth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dilhabeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dilhabeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunjanild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dunjanild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elaisha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elaisha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eleonora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eleonora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emerbeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Emerbeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fayrieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fayrieke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feruja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feruja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feqzlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feqzlind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feqzlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feqzlind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gazalinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gazalinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halimyanis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Halimyanis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hamide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hamide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hildebeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hildebeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iphemia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Iphemia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ishannah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ishannah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jashild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jashild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jasina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jasina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jushiberta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jushiberta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalashra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kalashra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khedrine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khedrine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khelbara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khelbara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khorena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khorena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lailalinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lailalinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leudira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leudira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leushanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leushanya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Manjula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Manjula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merishja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Merishja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nedimsira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nedimsira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neraidane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Neraidane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainibith"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainibith"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peranshaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peranshaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjadane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rashpatane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rashpatane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhayadaque"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhayadaque"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondirai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondirai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrayla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrayla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sha(n)ya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sha(n)ya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sherizeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sherizeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shilaldara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shilaldara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shulamunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shulamunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shulinai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shulinai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulajmaid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sulajmaid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulamin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sulamin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sybia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sybia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yathila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yathil(d)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yathilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yathil(d)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yullabethild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yullabethild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zulhaminai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zulhaminai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abdulon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abdulon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abdulrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abdulrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abubrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abubrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aliban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aliban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amaryd"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amaryd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amirwolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amirwolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arkos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arkos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Assaban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Assaban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beyhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beyhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djafardeon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Djafardeon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djemilassar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Djemilassar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschadirfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dschadirfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dscheridan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dscheridan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farukol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Farukol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hamarbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hamarbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harunian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harunian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hassanfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hassanfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jashan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jashan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jikhbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jikhbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kashban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kashban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korwan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korwan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuhalla"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leuhalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Machmud"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Machmud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marwamir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marwamir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melekhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Melekhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merkan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Merkan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muhalla"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Muhalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mukarribald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mukarribald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nabur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nabur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narbold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nar(e)bold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narebold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nar(e)bold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nezahet"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nezahet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Omjaralf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Omjaralf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peranjador"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peranjador"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjabert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjabert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjadan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rashdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rashdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rassan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rassan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rasulan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rasulan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Retoban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Retoban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohaldor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rohaldor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrador"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrador"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondramir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondramir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selimdor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Selimdor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selimwar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Selimwar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shabobert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shabobert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shafirio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shafirio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shamar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shamar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sharondrio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sharondrio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulhamid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sulhamid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sultanor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sultanor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taref"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Taref"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tariq"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tariq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuleffried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tuleffried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulftan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulftan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yadail"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yadail"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yassirman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yassirman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yorlak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yorlak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yussufried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_aranien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 13,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yussufried"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_aranien_adel_name_male",
+      "displayName": {
+        "de": "Aranien – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_aranien_adel_name_female",
+      "displayName": {
+        "de": "Aranien – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        13
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

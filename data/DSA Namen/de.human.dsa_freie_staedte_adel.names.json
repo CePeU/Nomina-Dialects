@@ -1,0 +1,2557 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_freie_staedte_adel"
+  },
+  "folks": {
+    "dsa_freie_staedte_adel": {
+      "de": "Freie Städte des Nordens & Donnerbach – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Amselsprung"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Amselsprung"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ahorning"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Ahorning"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birkenbach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Birkenbach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bjaldorn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Bjaldorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bruchau"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Bruchau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donnerbach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Donnerbach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lewenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Lewenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rennetal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Rennetal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rüsterbach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Rüsterbach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Starkenfall"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Starkenfall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldeck"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Waldeck"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wehrlau"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Adelsnamen",
+              "sourceForm": "Wehrlau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adilgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adilgunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adlanga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adlanga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldare"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aldare"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alfianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alfianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baerhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Baerhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baernja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Baernja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bilhildis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bilhildis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Carissima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Carissima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Damaris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Damaris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorell"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dorell"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elftraute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elftraute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfwyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elfwyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elkwine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elkwine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elslin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elslin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farnlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farnlieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnwild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firnwild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerlin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gerlin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griseldis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griseldis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heleona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heleona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heronda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heronda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holdtraude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Holdtraude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jascham"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jascham"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kajani"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kajani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leleth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leleth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lidwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lidwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linnea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Linnea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyncordia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lyncordia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madagund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madagund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandlin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mandlin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Minnegard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Minnegard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nadjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nadjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nanna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nirka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nirka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Norgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Riana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Riana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rodegard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rodegard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rowena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rowena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saari"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Saari"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sibille"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sibille"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swangard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swangard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tjeika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tjeika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulfhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valborga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valborga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vanjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vanjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waidgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Waidgunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Widogard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Widogard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wisgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wisgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yrme"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yrme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adoran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adoran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aeldereth"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aeldereth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alb(u)in"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albuin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alb(u)in"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anshag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anshag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baerjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baerjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bosjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bosjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branwyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Branwyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Curathan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Curathan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dietrad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dietrad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunarth"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dunarth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ealdawin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ealdawin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elfert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Enolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farnion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Farnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firutin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firutin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerlin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerlin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hanko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hanko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heleon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Heleon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herodan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herodan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ifirnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Imion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Imion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isenbard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Isenbard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jorinen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jorinen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lanthir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lanthir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leoderich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leoderich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lorion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marnion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nurian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olean"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olean"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orschin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orschin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ortwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ortwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oswin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oswin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Patril"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Patril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pettar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pettar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rodegar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rodegar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondril"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thalion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuljew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tuljew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waidhart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waidhart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolforn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_freie_staedte_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 18,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolforn"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_freie_staedte_adel_name_male",
+      "displayName": {
+        "de": "Freie Städte des Nordens & Donnerbach – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_freie_staedte_adel_name_female",
+      "displayName": {
+        "de": "Freie Städte des Nordens & Donnerbach – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        18
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

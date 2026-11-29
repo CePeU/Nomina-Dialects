@@ -1,0 +1,2245 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "elf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Elfen (DSA)"
+    },
+    "folk": "dsa_shakagra"
+  },
+  "folks": {
+    "dsa_shakagra": {
+      "de": "Shakagra"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Al'ysaaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Al'ysaaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anasasiel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Anasasiel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Callyna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Callyna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caythya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caythya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dhar'ella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dhar'ella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dhar'ylil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dhar'ylil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fey'Rathil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fey'Rathil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Il'marhil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Il'marhil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kashariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kashariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khydaka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khydaka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lledrith"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lledrith"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lossyril"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lossyril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyssareth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lyssareth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ma'dharia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ma'dharia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nartharil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nartharil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nindarreth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nindarreth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nyrociel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nyrociel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhiasska"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhiasska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rylaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rylaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sal'ana-fey"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sal'ana-fey"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yllaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yllaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Za'oreel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Za'oreel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zil'Shath"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zil'Shath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Airai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Airai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Athlorion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Athlorion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beryllisar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beryllisar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calherion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Calherion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Du'undril"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Du'undril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fanloen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fanloen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feyangola"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feyangola(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feyangolar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feyangola(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fi'Raas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fi'Raas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gohalainn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gohalainn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kiren"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kiren"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyndereel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lyndereel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandrion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mandrion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Margilon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Margilon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nathildur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nathildur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ranarhas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ranarhas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Setanta"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Setanta(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Setantar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Setanta(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sharazil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sharazil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sirilion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sirilion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Val'Ayar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Val'Ayar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vhata'chor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vhata'chor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zercoron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zercor(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zercorion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zercor(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zhayarh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zhayarh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zorkarash"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zorkarash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zuul'ayar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zuul'ayar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bluttrinker"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Bluttrinker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bringt-Opfer-dar"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "bringt-Opfer-dar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkelfeuer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Dunkelfeuer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkelstern"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Dunkelstern"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisatem"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Eisatem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisblüte"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Eisblüte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisgänger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Eisgänger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eispfeil"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Eispfeil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfenschlächter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Elfenschlächter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "erschafft-Leben"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "erschafft-Leben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finsterblick"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Finsterblick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finsterklinge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Finsterklinge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finsterstein"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Finsterstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flammenauge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Flammenauge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frostlachen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Frostlachen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frostnacht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Frostnacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gefriert-die-Tiefen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "gefriert-die-Tiefen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herz-aus-Eis"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Herz-aus-Eis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Himmelsbrand"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Himmelsbrand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klingenbrand"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Klingenbrand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klingensänger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Klingensänger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nachtstahl"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Nachtstahl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "säht-Zwietracht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "säht-Zwietracht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schattentanz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Schattentanz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scherbensang"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Scherbensang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmerzweber"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Schmerzweber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwarzfels"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Schwarzfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwarzflamme"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Schwarzflamme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwarzklinge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Schwarzklinge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwarzträne"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Schwarzträne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "spaltet-die-Sphären"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "spaltet-die-Sphären"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spinnenhaar"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Spinnenhaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "springt-in-den-Abgrund"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "springt-in-den-Abgrund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "stellt-keine-Fragen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "stellt-keine-Fragen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sternenfeuer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Sternenfeuer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "strebt-in-die-Tiefe"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "strebt-in-die-Tiefe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tief-wie-die-Nacht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "tief-wie-die-Nacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Todesspeer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Todesspeer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "treibt-in-die-Schatten"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "treibt-in-die-Schatten"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "trifft-ins-Herz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "trifft-ins-Herz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "verflucht-das-Licht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "verflucht-das-Licht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "verlacht-den-Tod"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "verlacht-den-Tod"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "verlischt-das-Licht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "verlischt-das-Licht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "versprüht-Gift"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "versprüht-Gift"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vertreibt-den-Sturm"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "vertreibt-den-Sturm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weißhaut"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Weißhaut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "zerschmettert-den-Geist"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "zerschmettert-den-Geist"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zunge-der-Göttin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Zunge-der-Göttin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zunge-der-Frevler"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_shakagra"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 82,
+              "list": "Beinamen",
+              "sourceForm": "Zunge-der-Frevler"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_shakagra_name_male",
+      "displayName": {
+        "de": "Shakagra: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_shakagra_name_female",
+      "displayName": {
+        "de": "Shakagra: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        82
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

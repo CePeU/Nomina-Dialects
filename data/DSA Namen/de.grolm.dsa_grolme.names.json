@@ -1,0 +1,1802 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "grolm-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Grolme (DSA)"
+    },
+    "folk": "dsa_grolme"
+  },
+  "folks": {
+    "dsa_grolme": {
+      "de": "Grolme"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Gax"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'Djak"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "G'Djak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'Lek"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "G'Lek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fran'G"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fran'G"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "K'nok"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "K'nok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mogl"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mogl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'para"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "M'para"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Müng"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Müng"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neakx"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Neakx"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nok'g"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nok'g"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norpel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Norpel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pakel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pakel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pitla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pitla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ring'Gx"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ring'Gx"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ropaxl"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ropaxl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tglaix"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tglaix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thaokg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thaokg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tlik"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tlik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weangx"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Weangx"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yungk"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yungk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zlaklel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zlaklel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bahte'g"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bahte'g"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bohkg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bohkg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chonk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Chonk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djiank"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Djiank"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "D'mahg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "D'mahg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "E'Rrong"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "E'Rrong"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'Noskpel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "G'Noskpel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'Wang"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "G'Wang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kyatak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kyatak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lk'Tpel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lk'Tpel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Luak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luyx"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Luyx"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mukg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mukg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nak'Kelock"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nak'Kelock"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nuok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nuok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'Olek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "G'Olek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Paraxai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Paraxai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prakmak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prakmak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Quok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Röang"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Röang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spog"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Spog"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tbong"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tbong"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Truok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Truok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tug"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tug"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuwog"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tuwog"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xarkel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xarkel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yenx"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yenx"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yook"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yook"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alchimieassistent"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Alchimieassistent"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Buchprüfer"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Buchprüfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ehemann"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Ehemann/-frau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ehefrau"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Ehemann/-frau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geldleiher"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Geldleiher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gläubiger"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Gläubiger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldaufwieger"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Goldaufwieger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Handelsvermittler"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Handelsvermittler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Handelsvertreter"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Handelsvertreter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haushofmeister"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Haushofmeister"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kolbenreiniger"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Kolbenreiniger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lehrling"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Lehrling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liquiditätsprüfer"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Liquiditätsprüfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meisterschüler"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Meisterschüler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Münzprüfer"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Münzprüfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oberberater"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Oberberater"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schuldner"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Schuldner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schüler"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Schüler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sklave"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Sklave"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonderbeauftragter"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Sonderbeauftragter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Testsubjekt"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Testsubjekt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trankprüfer"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Trankprüfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Verhandler"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Verhandler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Verhandlungsführer"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Verhandlungsführer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vorsprecher"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Vorsprecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahlmeister"
+          },
+          "tags": [
+            "titles",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Titel",
+              "sourceForm": "Zahlmeister"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_grolme_name_male",
+      "displayName": {
+        "de": "Grolme: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_grolme_name_female",
+      "displayName": {
+        "de": "Grolme: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        84
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

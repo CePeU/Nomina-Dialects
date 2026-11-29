@@ -1,0 +1,41 @@
+.nomina-dialects-species-config .window-content {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.nd-species-layout {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  flex: 1;
+  min-height: 0;
+  gap: 10px;
+}
+
+.nd-species-scroll {
+  overflow: auto;
+  padding-inline-end: 8px;
+  min-height: 0;
+}
+
+.nd-species-search { display: grid; gap: 4px; }
+.nd-species-actions { display: flex; gap: 8px; margin-block: 10px; }
+.nd-species-actions > button { flex: 1; }
+.nd-species-scroll h3 { margin-block: 12px 6px; }
+.nd-species-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 6px;
+}
+
+.nd-species-grid label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border: 1px solid var(--color-border-light-2);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nd-species-grid small { display: block; opacity: .75; }
+.nd-species-scroll [hidden] { display: none; }

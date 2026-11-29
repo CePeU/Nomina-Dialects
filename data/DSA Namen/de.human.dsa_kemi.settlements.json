@@ -1,0 +1,242 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_kemi"
+  },
+  "folks": {
+    "dsa_kemi": {
+      "de": "Kemi"
+    }
+  },
+  "catalogs": {
+    "settlements": {
+      "displayName": {
+        "de": "Ortsnamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Biazzan"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Biazzan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djaset"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Djaset"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ireth"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Ireth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jem'ka"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Jem'ka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khefu"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Khefu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naareb"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Naareb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qinsay"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Qinsay"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Setepen"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Setepen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yleha"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Ortsnamen",
+              "sourceForm": "Yleha"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_kemi_settlements",
+      "displayName": {
+        "de": "Kemi: Ortsnamen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "settlements",
+            "where": {
+              "tags": [
+                "settlements"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        25
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

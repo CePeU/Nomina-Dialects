@@ -1,0 +1,222 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_praios_heilige"
+  },
+  "folks": {
+    "dsa_praios_heilige": {
+      "de": "Zwölfgötternamen: Praios – Heilige"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Arras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Heilige",
+              "sourceForm": "Arras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilborn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Heilige",
+              "sourceForm": "Gilborn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horasiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Heilige",
+              "sourceForm": "Horasiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lechmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Heilige",
+              "sourceForm": "Lechmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Owilmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Heilige",
+              "sourceForm": "Owilmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quanion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Heilige",
+              "sourceForm": "Quanion"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_praios_heilige_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Praios – Heilige: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_praios_heilige_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Praios – Heilige: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        71
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

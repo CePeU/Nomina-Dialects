@@ -1,0 +1,79 @@
+<section class="emergency-names-container">
+  <header class="emergency-controls">
+    <button type="button" data-action="openGenerator" class="emergency-open-generator-btn nd-names-module-action-btn">
+      <i class="fas fa-cog" aria-hidden="true"></i> {{localize "nominaDialects.emergency.openGenerator"}}
+      <!-- Open Name Generator -->
+    </button>
+    <button type="button" data-action="newNames" class="emergency-reroll-btn nd-names-module-generate-btn" {{#if Busy}}disabled{{/if}}>
+      <i class="fas fa-dice" aria-hidden="true"></i> {{localize "nominaDialects.emergency.reroll"}}
+      <!-- New Names -->
+    </button>
+    <button type="button" data-action="openHistory" class="emergency-history-icon nd-names-module-action-btn" aria-label="{{localize 'nominaDialects.history.open'}}">
+      <!-- Open history -->
+      <i class="fas fa-history" aria-hidden="true"></i>
+    </button>
+  </header>
+  <div class="emergency-columns">
+    <aside class="emergency-filters">
+      <p class="emergency-filter-hint">{{localize "nominaDialects.emergency.selectionHint"}}</p>
+      <!-- Click selects one entry. Ctrl+click toggles additional entries. -->
+      <details data-filter="Species" {{#if Expanded.Species}}open{{/if}}>
+        <summary>{{localize "nominaDialects.emergency.speciesFilter"}} <span>({{Speciescount}}/{{Species.length}})</span></summary>
+        <!-- Species filter -->
+        <div class="emergency-filter-search">
+          <input type="search" data-filter-search="Species" aria-label="{{localize 'nominaDialects.emergency.searchSpecies'}}" placeholder="{{localize 'nominaDialects.emergency.searchSpecies'}}">
+          <!-- Search species -->
+        </div>
+        <div class="emergency-filter-actions">
+          <button type="button" data-action="speciesAll">{{localize "nominaDialects.emergency.selectAll"}}</button>
+          <!-- Select all -->
+          <button type="button" data-action="speciesNone" title="{{localize 'nominaDialects.folk.speciesResetHint'}}">{{localize "nominaDialects.folk.unselectAll"}}</button>
+          <!-- Unselect all (keep Humans or the first available species) -->
+        </div>
+        <div class="emergency-filter-pills">
+          {{#each Species}}
+          <button type="button" data-action="toggleSpecies" data-species="{{Code}}" class="species-pill {{#if Enabled}}active{{/if}}" aria-pressed="{{Enabled}}">{{Name}}</button>
+          {{/each}}
+        </div>
+      </details>
+      <details data-filter="Folks" {{#if Expanded.Folks}}open{{/if}}>
+        <summary>{{localize "nominaDialects.folk.filter"}} <span>({{Folkcount}}/{{Folks.length}})</span></summary>
+        <!-- Folk / Dialect filter -->
+        <div class="emergency-filter-search">
+          <input type="search" data-filter-search="Folks" aria-label="{{localize 'nominaDialects.emergency.searchFolks'}}" placeholder="{{localize 'nominaDialects.emergency.searchFolks'}}">
+          <!-- Search folk / dialect -->
+        </div>
+        <div class="emergency-filter-actions">
+          <button type="button" data-action="folkAll">{{localize "nominaDialects.emergency.selectAll"}}</button>
+          <!-- Select all -->
+          <button type="button" data-action="folkNone" title="{{localize 'nominaDialects.folk.folkResetHint'}}">{{localize "nominaDialects.folk.unselectAll"}}</button>
+          <!-- Unselect all (keep the first available folk) -->
+        </div>
+        <div class="emergency-folk-groups">
+          {{#each Folkgroups}}
+          <details data-folk-group="{{Code}}" {{#if Open}}open{{/if}}>
+            <summary>{{Name}}</summary>
+            <div class="emergency-filter-pills">
+              {{#each Folks}}
+              <button type="button" data-action="toggleFolk" data-folk="{{Key}}" class="folk-pill {{#if Enabled}}active{{/if}}" aria-pressed="{{Enabled}}">{{Name}}</button>
+              {{/each}}
+            </div>
+          </details>
+          {{/each}}
+        </div>
+      </details>
+    </aside>
+    <div class="emergency-names-grid" aria-live="polite" aria-busy="{{Busy}}">
+      {{#each Names}}
+      <button type="button" data-action="copyName" class="emergency-name-pill nd-names-module-generated-name" data-name="{{Text}}" data-gender="{{Gender}}" title="{{localize 'nominaDialects.emergency.clickToCopy'}}">
+        <!-- Click to copy -->
+        <span class="name-text">{{Text}}</span>
+        <span class="species-text">{{Speciesname}} · {{Folkname}}{{#if Symbol}} <span class="gender-symbol">{{Symbol}}</span>{{/if}}</span>
+      </button>
+      {{else}}
+      <p class="emergency-empty">{{localize "nominaDialects.folk.noResults"}}</p>
+      <!-- No names available for the selected species and folks. -->
+      {{/each}}
+    </div>
+  </div>
+</section>

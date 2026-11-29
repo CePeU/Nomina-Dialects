@@ -1,0 +1,243 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_boron_heilige"
+  },
+  "folks": {
+    "dsa_boron_heilige": {
+      "de": "Zwölfgötternamen: Boron – Heilige"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Etilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Etilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khalid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Khalid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laguan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Laguan (nur Kemi)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nemekath"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Nemekath (nur Al'Anfa)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noiona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Noiona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarquinio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Tarquinio (nur Al'Anfa)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Velvenya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Heilige",
+              "sourceForm": "Velvenya (nur Al'Anfa)"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_boron_heilige_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Boron – Heilige: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_boron_heilige_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Boron – Heilige: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        72
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

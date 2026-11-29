@@ -1,0 +1,4919 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_maraskan"
+  },
+  "folks": {
+    "dsa_maraskan": {
+      "de": "Maraskan"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Achtevsabu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Achtevsabu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alri(k)jida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrikjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alri(k)jida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alryscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alryscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aylajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aylajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aylajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aylajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birseljid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Birseljid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birseljida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Birseljid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronjid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brinjid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brinjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brinjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brinjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cassimasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cassimasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Debrasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Debrasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Delilahsab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Delilahsab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Denderajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Denderajida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duchenijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Duchenijida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elgojid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elgojid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elgojida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elgojid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emirasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Emirasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Endijid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Endijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Endijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Endijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erisabu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erisabu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esmeraldjid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esmeraldjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esmeraldjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esmeraldjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firrejid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firrejid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firrejida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firrejid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frijid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Garasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glennajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Glennajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glennajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Glennajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haranisab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Haranisab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjelgirasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjelgirasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Idrajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Idrajid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ishajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ishajid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jamilhajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jamilhajida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karhimasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karhimasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madahajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madahajida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Milhibethjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Milhibethjida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Minkajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Minkajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Minkajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Minkajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mylenjid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mylenjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mylenjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mylenjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandurijid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandurijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandurijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandurijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nedimajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nedimajida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olgajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olgajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olgajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olgajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perizelasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perizelasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phelicijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phelicijida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajyscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prajyscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ramelusab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ramelusab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reijid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Reijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Reijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Renajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Renajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Renajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Renajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruhallajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ruhallajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruhallajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ruhallajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rurasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rurasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rurijid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rurijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rurijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rurijid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruryscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ruryscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sefirajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sefirajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sefirajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sefirajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shilajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shilajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shilajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shilajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulabethjid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sulabethjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulabethjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sulabethjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumujid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumujid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumujida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumujid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trusneljid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trusneljid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trusneljida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trusneljid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabinajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabinajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabinajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabinajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Umrajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Umrajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Umrajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Umrajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viderajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Viderajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viderajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Viderajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wladyscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wladyscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xanjid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xanjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xanjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xanjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasindajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasindajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasindajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasindajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yezeminerasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yezeminerasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zadisab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zadisab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaradjid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zaradjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaradjida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zaradjid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zitajid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zitajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zitajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zitajid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achmedziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Achmedziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adrejin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adrejin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldifriedjian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aldifriedjian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrechziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrechziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrijian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bardojian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bardojian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brindjian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brind(i)jian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brindijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brind(i)jian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cuiljin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cuiljin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dajin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Da(r)jin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darjin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Da(r)jin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Denderan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Denderan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djumold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dju(r)mold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djurmold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dju(r)mold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djurjin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Djurjin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschindziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dschindziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elgoran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elgoran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Endijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Endijian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ephrajin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ephrajin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Etzelmold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Etzelmold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feliziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feliziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fruziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "F(e)ruziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feruziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "F(e)ruziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frumojai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frumojai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frumold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frumold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ganrijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ganrijian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garalor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garalor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garamold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garamold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerbaldjian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerbaldjian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gormold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gormold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hadijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hadijian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halijian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hanjomold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hanjomold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iberan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iberan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jemeljian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jemeljian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jeskojin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jeskojin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jostziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jostziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasparbadjian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kasparbadjian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keideran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Keideran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korrasmold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korrasmold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lirobaljin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lirobaljin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Littjewziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Littjewziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Loziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Loziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madajin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madajin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marajian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marajian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marechziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marechziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marjiamold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marjiamold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maurech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Maurech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mujiajian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mujiajian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mulziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mulziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murakziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Murakziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ornibijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ornibijian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perjin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perjin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praios(ch)ziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioschziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praios(ch)ziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quinziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Quinziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rurech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rurech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scheideran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Scheideran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorbaldjian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorbaldjian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugoziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugoziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulrechziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulrechziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ungolfziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ungolfziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vegsziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vegsziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Welfmold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Welfmold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xanderan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xanderan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zendijin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zendijin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zifermold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zifermold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "deren Familie einst die Tavern'uzak am Hafen gehörte"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "deren Familie einst die Tavern'uzak am Hafen gehörte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "deren Vater zum Einsiedler wurde"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "deren Vater zum Einsiedler wurde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Bösartige"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Bösartige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Freundliche"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Freundliche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Geschwätzige"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Geschwätzige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Gründliche"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Gründliche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Haarspalterin"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Haarspalterin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Haimamutter"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Haimamutter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Hartnäckige"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Hartnäckige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Heisere"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Heisere"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Hirtin"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Hirtin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Leichtgläubige"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Leichtgläubige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Misstrauische"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Misstrauische"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Nachdenkliche"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Nachdenkliche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Radebrechende"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Radebrechende"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Sängerin ohne Zuhörer"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Sängerin ohne Zuhörer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Scharfzüngige"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Scharfzüngige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Schülerin"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Schülerin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Starke"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Starke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Unentschlossene"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Unentschlossene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Unglückliche"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Unglückliche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Vogelfängerin"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Vogelfängerin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Weise"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Weise"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Widerborstige"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Widerborstige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Zuvorkommende"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (w)",
+              "sourceForm": "die Zuvorkommende"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Ausgefuchste"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Ausgefuchste"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Auswanderer"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Auswanderer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Eingebildete"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Eingebildete"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Feige"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Feige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Hartnäckige"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Hartnäckige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Heimgekehrte"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Heimgekehrte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Mauergießer"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Mauergießer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Meister"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Meister"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Pfeifenputzer"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Pfeifenputzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Philosoph"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Philosoph"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Schamlose"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Schamlose"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Schnitter"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Schnitter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Schuldner"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Schuldner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Schwätzer"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Schwätzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Spötter"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Spötter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Stille"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Stille"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Tollpadjige"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Tollpadjige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Träge"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Träge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Tragische"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Tragische"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Unaussprechliche"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Unaussprechliche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Unbelehrbare"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Unbelehrbare"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Verständnisvolle"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Verständnisvolle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Witzbold"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Witzbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Wüterich"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Wüterich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Zögerliche"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (m)",
+              "sourceForm": "der Zögerliche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "aus der krummen Gasse"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "aus der krummen Gasse"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "aus der Nagelkiste"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "aus der Nagelkiste"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit dem Apfelbaum"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit dem Apfelbaum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit dem Mäusegesicht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit dem Mäusegesicht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit dem Schnabelschuh"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit dem Schnabelschuh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit dem Seidenhaar"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit dem Seidenhaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit dem Stinkefuß"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit dem Stinkefuß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit den 64 Zöpfen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit den 64 Zöpfen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit den drei Freundinnen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit den drei Freundinnen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit den fünf älteren Schwestern"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit den fünf älteren Schwestern"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit der Feuerzunge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit der Feuerzunge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit der Fremdijiküche"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit der Fremdijiküche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mit der langen Nase"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "mit der langen Nase"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "von hinter der Mauer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_maraskan"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 27,
+              "list": "Beinamen (neutral)",
+              "sourceForm": "von hinter der Mauer"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_maraskan_name_male",
+      "displayName": {
+        "de": "Maraskan: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_maraskan_name_female",
+      "displayName": {
+        "de": "Maraskan: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        27
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

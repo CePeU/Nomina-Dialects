@@ -1,0 +1,2737 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_bukanier"
+  },
+  "folks": {
+    "dsa_bukanier": {
+      "de": "Südmeer & Bukanier"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aal"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Aal-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abtakel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Abtakel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abtritt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Abtritt-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Achter-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Affenfaust"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Affenfaust-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Altoum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Altoum-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anbohrer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Anbohrer-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anker"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Anker-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ausguck"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Ausguck-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Backbord"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Backbord-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Barken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beidreh"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Beidreh-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belegnagel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Belegnagel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bilgen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Bilgen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Blut-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutauge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Blutauge(n)-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutaugen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Blutauge(n)-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bootsmacher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Bootsmacher-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bordschwein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Bordschwein-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronstaucher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Boronstaucher-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brabacuda"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Brabacuda-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brisen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Brisen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bug"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Bug-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charypso"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Charypso-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Deckschrubber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Deckschrubber-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dublonen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Dublonen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferd"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Efferd-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einaugen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Einaugen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einhand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Einhand-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einschleicher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Einschleicher-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Entermesser"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Entermesser-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Filzlaus"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Filzlaus-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flaggen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Flaggen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fusel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Fusel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geißel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Geißel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghurenia"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Ghurenia-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Gold-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldzahn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Goldzahn-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Haken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hakenhand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Hakenhand-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hängematten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Hängematten-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harpunen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Harpunen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heck"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Heck-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holzbein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Holzbein-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hornissen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Hornissen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jungfer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Jungfer-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kaventsmann"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Kaventsmann-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kenter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Kenter-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kielhol"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Kielhol-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kielwasser"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Kielwasser-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klabauter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Klabauter-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knoten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Knoten-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koggen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Koggen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kutter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Kutter-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Landgang"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Landgang-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Landratten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Landratten-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuchtfeuer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Leuchtfeuer-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meskinnes"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Meskinnes-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Messer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Messer-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meuter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Meuter-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muränen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Muränen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mützen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Mützen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nebel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Nebel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Necker"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Necker-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ohnezeh"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Ohnezeh-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Papageien"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Papageien-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peitschen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Peitschen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perlen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Perlen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Piranha"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Piranha-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Planken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Planken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Plankentod"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Plankentod-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prisen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Prisen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rochen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Rochen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rotzen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Rotzen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruder"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Ruder-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Rum-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Säbel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Säbel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schiffszwieback"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schiffszwieback-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schnapps"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schnapp(e)s-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schnappes"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schnapp(e)s-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schuppen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schuppen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seegras"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Seegras-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seegurken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Seegurken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Silber-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Smutje"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Smutje-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sprotten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Sprotten-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Starkarm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Starkarm-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sterngucker"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Sterngucker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steuerbord"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Steuerbord-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stiefelriemen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Stiefelriemen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sylla"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Sylla-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Takelagen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Takelagen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tang"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Tang(feld)-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tangfeld"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Tang(feld)-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Überbord"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Überbord-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uthuria"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Uthuria-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldinsel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Waldinsel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Windpinkler"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Windpinkler-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wogen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Wogen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wrack"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Wrack-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wudu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Wudu-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahnlücken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Zahnlücken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zauber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Zauber-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zitter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Zitter-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zossen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Zossen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zwinker"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Zwinker-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wogen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Wogen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rot"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 0.5,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Rot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwarz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 0.5,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Schwarz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Gold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Eisen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muränen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Muränen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Blut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Holz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Planken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Planken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlangen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Schlangen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gischt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "Gischt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bart"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "bart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "axt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "axt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "haar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "haar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "zahn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "zahn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "blick"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "blick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "messer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "messer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "faust"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "faust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "auge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "auge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "brecher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "brecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "zwinger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_bukanier_nickname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Piratennamen (2 x 1W20)",
+              "sourceForm": "zwinger"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_bukanier_beiname_female",
+      "displayName": {
+        "de": "Südmeer & Bukanier: Beiname (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_bukanier_nickname_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_bukanier_beiname_male",
+      "displayName": {
+        "de": "Südmeer & Bukanier: Beiname (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_bukanier_nickname_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_bukanier_nickname_male",
+      "displayName": {
+        "de": "Südmeer & Bukanier: Silben – nickname (male/female/nonbinary)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_bukanier_nickname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_bukanier_nickname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        54
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_bukanier_beiname_female",
+      "labels": {
+        "de": "Südmeer & Bukanier: Beiname (female)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_bukanier_beiname_female"
+        ]
+      }
+    },
+    {
+      "key": "dsa_bukanier_beiname_male",
+      "labels": {
+        "de": "Südmeer & Bukanier: Beiname (male)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_bukanier_beiname_male"
+        ]
+      }
+    },
+    {
+      "key": "dsa_bukanier_nickname_male",
+      "labels": {
+        "de": "Südmeer & Bukanier: Silben – nickname (male/female/nonbinary)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_bukanier_nickname_male"
+        ]
+      }
+    }
+  ]
+}

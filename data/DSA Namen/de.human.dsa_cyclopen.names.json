@@ -1,0 +1,1293 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_cyclopen"
+  },
+  "folks": {
+    "dsa_cyclopen": {
+      "de": "Cyclopeische Namen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alvides"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alvides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bidaretes"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bidaretes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bra'iana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bra'iana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bra'ianike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bra'ianike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brajane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brajane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brandeis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brandeis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Citea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Citea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Clodea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Clodea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dolopia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dolopia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effarditee"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effarditee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Indirmenes"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Indirmenes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Istaphea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Istaphea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kutake"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kutake"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lamea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lamea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Livkirdes"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Livkirdes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lysei's"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lysei's"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Menkirdes"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Menkirdes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niothidis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Niothidis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olgerdis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olgerdis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perinope"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perinope"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raianike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raianike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Semiokate"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Semiokate"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valeris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valeris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valpomene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valpomene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aerelaos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aerelaos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Areos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Areos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aviotes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aviotes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Basileos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Basileos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bra'ianeos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bra'ianeos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braziraklei'on"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Braziraklei'on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calmanos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Calmanos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cassi'os"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cassi'os"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dariminos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dariminos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdokles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdokles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eindrokles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eindrokles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunmedes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gunmedes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gyldos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gyldos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hadrokles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hadrokles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hallaryon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hallaryon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halmaros"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halmaros"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iltapei'os"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iltapei'os"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Istaphion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Istaphion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jarlos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jarlos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mironos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mironos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niothides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Niothides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Numinorios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Numinorios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orozei'os"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orozei'os"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pertokanes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pertokanes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prosperos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prosperos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ragnareos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ragnareos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raianos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raianos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Timeos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Timeos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ucurios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurokles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ucurokles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yarei'os"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_cyclopen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yarei'os"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_cyclopen_name_male",
+      "displayName": {
+        "de": "Cyclopeische Namen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_cyclopen_name_female",
+      "displayName": {
+        "de": "Cyclopeische Namen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        70
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

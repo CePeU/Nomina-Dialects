@@ -1,0 +1,4401 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_praios"
+  },
+  "folks": {
+    "dsa_praios": {
+      "de": "Zwölfgötternamen: Praios"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Praiadne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiadne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praialda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praialda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praienne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praienne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiesch(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praieschna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiesch(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prainabirg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prainabirg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioberga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioberga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioberta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioberta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiobeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiobeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioburga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioburga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiocenza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiocenza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiociose"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiociose"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiocletia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiocletia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiofilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiofilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiogard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogenie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiogenie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiohanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiohanna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiokaste"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiokaste"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiola"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolanthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolanthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolill"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolinka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolinka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolyn(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolynn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolyn(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolyssa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolyssa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiomande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomeda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiome(l)da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomelda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiome(l)da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomee"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiomee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiomena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiomette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiomila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiomine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiomir(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiomiria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiomir(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiona(n)da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionanda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiona(n)da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionarda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionarda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionata"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionata"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioneris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioneris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionez"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionilla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionilla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionique"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionique"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionore"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praionore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiopatra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiopatra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiope"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiope"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiophelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiophelia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiophena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiophena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiophenie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiophenie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiophila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiophil(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiophilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiophil(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiopina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiopina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioradis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioradis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiorein"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiorein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiorella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiorella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiorena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiorena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiorenzia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiorenzia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioretta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioretta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiorieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiorieke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioriga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioriga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioscencia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioscencia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioschna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioschna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioselle"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioselle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioshild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioshild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioslieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioslieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioslieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioslind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioslind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioslinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praioslind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosmara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosmena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosmene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosmin(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosmin(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosmine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiostina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiostina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiostraut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiostraut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiostrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiostrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiostrude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiostrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiota"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiota(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiota(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotega"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiotega"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiotella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiotina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotrix"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiotrix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiova"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiova"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiovalda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovanca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiovanca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiovanna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiovera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiovin(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovinia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiovin(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiovinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiowalda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowalde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiowalde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiowen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiowene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiowine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowinia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiowinia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiowyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praitrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praitrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiustina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiustina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prajan(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prajan(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prajescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajolanthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prajolanthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajoschka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prajoschka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajustitia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prajustitia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prayolathe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prayolathe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Visopraia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (w)",
+              "sourceForm": "Visopraia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fürchtepraios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fürchtepraios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praias"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praias"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiobert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiobert(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioberto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiobert(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiocenze"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiocenze"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioderic"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioderic"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioderich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioderich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodetto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodetto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiofried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiofried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolec"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiolec"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionato"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praionato"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionatus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praionatus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praionides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praionito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praionito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiopius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiopius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioris"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiostan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiostan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiostus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiostus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiotego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotello"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiotello"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiotho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiothos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiothos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiothur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiothur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiotil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiotin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiotius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotrokles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiotrokles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovald(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovaldo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovald(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovaldus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovaldus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovarres"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovarres"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovaro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovar(r)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovarro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovar(r)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovictus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovictus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovin(i)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiovinio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiovin(i)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowald(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowaldo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowald(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowein"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowulff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowulff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowulfus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowulfus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiox"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiox"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiozenz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiozenz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiozio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiozio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiustin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiustin(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiustinus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiustin(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajustus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajustus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajohann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajohann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajoleff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajoleff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajopio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajopio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajosch(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajoscha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajosch(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajoschka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajoschka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajuris"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajuris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajustin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prajustin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praoberto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praoberto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prapios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prapios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Visopraios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_praios",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 71,
+              "list": "Vornamen (m)",
+              "sourceForm": "Visopraios"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_praios_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Praios: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_praios_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Praios: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        71
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

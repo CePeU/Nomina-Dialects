@@ -1,0 +1,3433 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_garetien_adel"
+  },
+  "folks": {
+    "dsa_garetien_adel": {
+      "de": "Mittelreich: Garetien – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arnhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aumara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aumara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brindora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brindora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Burglinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Burglinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Deregrein"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Deregrein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ehrgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ehrgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falkwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Falkwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geldana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Geldana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerone"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gerone"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldfrede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Goldfrede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Greifgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heidgrein"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heidgrein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heiltrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heiltrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingmara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingmara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irmgrein"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irmgrein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jand(a)ra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jandara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jand(a)ra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korisande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korisande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kornwige"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kornwige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lanzelind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lanzelind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leonore"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leonore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leugrit"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leugrit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maingolda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maingolda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neidhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Neidhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ostrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ostrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oswina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oswina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexlind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosmine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "R(h)ondara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhondara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "R(h)ondara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rohaja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondriane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrige"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rothmara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rothmara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Selinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siegwilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Siegwilde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steingard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Steingard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trautmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trautmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uripurga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uripurga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (w)",
+              "sourceForm": "Walla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldemar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aldemar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alerich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alerich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Answin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Answin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baldomir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baldomir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barnhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Barnhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bernhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dankward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dankward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Danos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Degenmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Degenmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Edelward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Edelward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gildor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gildor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Giselhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Giselhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifmuth"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greifmuth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hartuwal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hartuwal(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hartuwald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hartuwal(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helmbrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helmbrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdalf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herdalf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingrad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jandolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jandolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korobar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korobar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuerich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leuerich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leubrand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leubrand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leurik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leurik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leuward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Markwill"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Markwill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogilmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ogilmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olorand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olorand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmund"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiosmund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Reto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondradan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondradan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selindian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Selindian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumerich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sumerich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Throndwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Throndwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulmfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ungolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ungolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfhart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfhart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Alissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charissia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Charissia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Davina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Davina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garetia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Garet(h)ia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garethia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Garet(h)ia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gloriana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Gloriana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Junivera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Junivera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Larissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Larissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lutisana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Lutisana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Marba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Racalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Racalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rantalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Rantalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rovena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Rovena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Salva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Talvia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Talvia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Thalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaquiria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Yaquiria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yppolita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (w)",
+              "sourceForm": "Yppolita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aurentian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Aurentian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bosper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Bosper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brigon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Brigon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Carolan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Carolan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cordovan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Cordovan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dexter"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Dexter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmeran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Emmeran(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmeranus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Emmeran(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eugenius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Eugenius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lucardus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Lucardus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lucian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Lucian(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lucianus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Lucian(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Magnus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Magnus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melcher"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Melcher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Palinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Palinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Parinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Parinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rakolus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Rakolus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Regolan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Regolan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Storko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Storko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valpo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Valpo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valtoron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Valtoron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Voltan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Zweitnamen (m)",
+              "sourceForm": "Voltan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aarburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Aarburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bärenau"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Bärenau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vom Berg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "vom Berg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brachental"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Brachental"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dornensee"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Dornensee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkelschlund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Dunkelschlund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ehrenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Ehrenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisensteyn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Eisensteyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlenstamm"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Erlenstamm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falkenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Falkenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fronforst"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Fronforst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gareth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Gareth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldweiler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Goldweiler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greyfenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Greyfenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hartsteen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Hartsteen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hirschfurten"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Hirschfurten"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hohenholz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Hohenholz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuenberg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Leuenberg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuenfeld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Leuenfeld(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuenfelde"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Leuenfeld(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lichtenberg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Lichtenberg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Löwental"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Löwent(h)al"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Löwenthal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Löwent(h)al"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luring"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Luring"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkenschild"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Orkenschild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quintian-Quandt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Quintian-Quandt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabenmund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Rabenmund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schilfweih"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Schilfweih"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schreyenfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Schreyenfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwarztannen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Schwarztannen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Streitzig j. H"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Streitzig j. H."
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturmfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Sturmfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturzbach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Sturzbach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tannwirk"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Tannwirk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmenhain"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Ulmenhain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zweifelfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Adelsnamen",
+              "sourceForm": "Zweifelfels"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_garetien_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Garetien – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_garetien_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Garetien – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        34
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

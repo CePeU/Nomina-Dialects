@@ -1,0 +1,1396 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_perricum_adel"
+  },
+  "folks": {
+    "dsa_perricum_adel": {
+      "de": "Mittelreich: Perricum – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Bergthann"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Bergthann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brendiltal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Brendiltal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darpatbrück"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Darpatbrück"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dergelmund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Dergelmund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunslicht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Firunslicht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gluckenhang"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Gluckenhang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gnitzenkuhl"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Gnitzenkuhl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasel. hain"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Hasel. hain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuentreu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Leuentreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Paligan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Paligan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pfiffenstock"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Pfiffenstock"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturmfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Sturmfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trollforst"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Trollforst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wasserburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Wasserburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weidenhang"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Weidenhang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alhina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alhina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'khora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Al'khora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ayla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ayla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chal'andra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chal'andra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dassareth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dassareth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emer"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Emer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koralin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Koralin(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koraline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Koralin(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koriana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korian(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korian(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lah'eila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lah'eila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leudane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leudane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mir'ban"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mir'ban(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mir'bane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mir'ban(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurhan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nurhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svelinya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svelinya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yezhabel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yezhabel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'irik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al'irik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'irikh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al'irikh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'kor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al'k(h)or"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'khor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al'k(h)or"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arve"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arve"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ash'ivin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ash'ivin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aslan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aslan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chadim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Chadim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dalman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dalman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eslam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eslam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hamir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hamir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koradin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Koradin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kordan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kordan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kor'hamid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kor'hamid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korobar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korobar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korresh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korresh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Makil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Makil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mu'ammar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mu'ammar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muk'hadin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Muk'hadin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Okam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Okam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Reto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrigan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrigan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ronwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sanin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sanin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yakorban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_perricum_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yakorban"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_perricum_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Perricum – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_perricum_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Perricum – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        40
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

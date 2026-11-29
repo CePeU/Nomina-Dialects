@@ -1,0 +1,557 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "grolm-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Grolme (DSA)"
+    },
+    "folk": "dsa_grolme"
+  },
+  "folks": {
+    "dsa_grolme": {
+      "de": "Grolme"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Geld"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Geld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Münz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 2,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Münz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tausch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 3,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Tausch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ober"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 4,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Ober"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Handels"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 5,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Handels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Labor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 6,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Labor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schatz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 5,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Schatz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Verhandlungs"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 4,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Verhandlungs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlüssel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 3,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Schlüssel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonder"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 2,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Sonder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahl"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 0.5,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Zahl(ungs)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahlungs"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_prefix"
+          ],
+          "w": 0.5,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "Zahl(ungs)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "prüfer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "prüfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wechsler"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 2,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "wechsler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "händler"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 3,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "händler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vermittler"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 4,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "vermittler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "beobachter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 5,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "beobachter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "assistent"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 6,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "assistent"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "meister"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 5,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "meister"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "berater"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 4,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "berater"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "träger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 3,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "träger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "beauftragter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 2,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "beauftragter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vertreter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_grolme_title_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_grolme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Zufallstabelle Funktion (2W6)",
+              "sourceForm": "vertreter"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_grolme_title_male",
+      "displayName": {
+        "de": "Grolme: Silben – title (male/female/nonbinary)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_grolme_title_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_grolme_title_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        84
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_grolme_title_male",
+      "labels": {
+        "de": "Grolme: Silben – title (male/female/nonbinary)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_grolme_title_male"
+        ]
+      }
+    }
+  ]
+}

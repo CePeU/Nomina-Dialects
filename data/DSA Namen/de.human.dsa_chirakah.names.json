@@ -1,0 +1,810 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_chirakah"
+  },
+  "folks": {
+    "dsa_chirakah": {
+      "de": "Chirakah"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Atsanad-Ha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Atsanad-Ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsacadia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsacadia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadelia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsael-La"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsael-La"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafil-Hia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsafil-Hia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaian-Ha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaian-Ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaing-La"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaing-La"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaio-Peh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaio-Peh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaja-Na"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaja-Na"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsale-Ha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsale-Ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsa-Li-Ha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsa-Li-Ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsa-Mi-La"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsa-Mi-La"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaodora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaodora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsari-Ha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsari-Ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsayani"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsayani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaar-Hon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaar-Hon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsadan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsada-Yo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsada-Yo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagidi-Ho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsagidi-Ho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsai-Lo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsai-Lo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsajobo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsajobo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsa-Ma-Ro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsa-Ma-Ro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsamu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsandro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsandro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsara-No"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsara-No"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarel-Lo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsarel-Lo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsari-Ho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsari-Ho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavasio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsavasio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaver-Ho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaver-Ho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsa-Yan-Ho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_chirakah",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 67,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsa-Yan-Ho"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_chirakah_name_male",
+      "displayName": {
+        "de": "Chirakah: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_chirakah_name_female",
+      "displayName": {
+        "de": "Chirakah: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        67
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

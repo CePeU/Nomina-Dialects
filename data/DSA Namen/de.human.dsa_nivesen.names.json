@@ -1,0 +1,3238 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_nivesen"
+  },
+  "folks": {
+    "dsa_nivesen": {
+      "de": "Nivesen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aikku"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aikku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Airiksela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Airiksela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amuri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amuri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Auka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Auka(ju)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aukaju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Auka(ju)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baituri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Baituri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Beri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bjanju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bjanju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dakauju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dakauju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Duri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eikaju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eikaju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Emela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eskola"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eskola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falkja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Falkja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Guaäna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Guaäna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hallvi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hallvi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hauka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hauka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Helja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hikia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hikia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Janaha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "] anaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jokela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "] okela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jonuri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jonuri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kajani"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kajani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kantala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kantala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karenju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karenju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kelva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kelva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kisa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kisa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kuopi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kuopi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lauka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lauka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leenja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leenja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieskaju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lieskaju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lojmaa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lojmaa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mido"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mido"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Murula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Myrra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Myrra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naäni"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Naäni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naij"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Naij"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Näljavena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Näljavena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neli"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Neli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nirka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nirka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nivilaukaju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nivilaukaju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ojakalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ojakalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peltju"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peltju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pori"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pori"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rauma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rauma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Roika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saari"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Saari"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taiini"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Taiini"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Terhi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Terhi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiali"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tiali"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiensu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tiensu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tolsa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tolsa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Usi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Usi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Viala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vieki"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vieki"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ylista"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ylista"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zurti"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zurti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aatto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aatto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abjo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abjo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adjok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adjok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Altanan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Altanan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arjuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arjuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Banuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Banuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beranen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beranen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Binjok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Binjok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danjuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Danjuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ebnan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ebnan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eikaljok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eikaljok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eiko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eiko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eirki"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eirki(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eirkir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eirki(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Enan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Enko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Enuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erm Sen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erm Sen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finjhon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Finjhon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garnuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garnuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Genko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Genko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gurjinen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gurjinen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hanko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hanko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hautan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hautan(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hautanan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hautan(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heimanuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Heimanuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hietanen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hietanen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Honuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Honuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horganan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Horganan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iivarr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iivarr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Janjuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "janjuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jasu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jasu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jorinen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "jorinen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jurtan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jurtan(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jurtanan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jurtan(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kaikanuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kaikanuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karuukijo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karuukijo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kauno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kauno"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keinjo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Keinjo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kervo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kervo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kiamu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kiamu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kilho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kilh(j)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kilhjo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kilh(j)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kinajo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kinajo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kintan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kintan(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kintanan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kintan(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kylänjak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kylänjak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lanan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lanan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Latu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Latu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lieto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Loschim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Loschim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mada"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mada(nan)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madanan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mada(nan)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maenan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Maenan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Miko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neajo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Neajo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nejhan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nejhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurmjo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nurmjo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Poukai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Poukai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rakjo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rakjo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rasjuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rasjuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Riku"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rik(j)u"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rikju"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rik(j)u"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seinuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sein(j)uk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seinjuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sein(j)uk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Toljok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Toljok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uljok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uljok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valjok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valjok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zeino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zeino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Auka-Lie"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Auka-Lie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hokke"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Hokke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kaiku"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Kaiku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kaiyakuu-Lie"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Kaiyakuu-Lie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kettu-Lie"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Kettu-Lie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kylänjak"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Kylänjak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieska-Jaärna"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Lieska-Jaärna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieska-Kangerluk"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Lieska-Kangerluk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieska-Leddu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Lieska-Leddu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieska-Lie"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Lieska-Lie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieska-Madukju"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Lieska-Madukju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Majava-Lie"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Majava-Lie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Navalauki"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Navalauki"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rika-Lie"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Rika-Lie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Takku"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Takku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Toivoa"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Toivoa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uusipauki"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Uusipauki"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Villikauka"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nivesen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 46,
+              "list": "Sippen- und Stammesnamen der Nivesen",
+              "sourceForm": "Villikauka"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_nivesen_name_male",
+      "displayName": {
+        "de": "Nivesen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_nivesen_name_female",
+      "displayName": {
+        "de": "Nivesen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        46
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

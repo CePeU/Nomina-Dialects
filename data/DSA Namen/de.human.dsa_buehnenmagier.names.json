@@ -1,0 +1,936 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_buehnenmagier"
+  },
+  "folks": {
+    "dsa_buehnenmagier": {
+      "de": "Bühnen- & Künstlernamen: Magier"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Ashtarra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Ashtarra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Astralaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Astralaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Astralia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Astralia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bombasta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Bombasta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feenholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Feenholde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Magira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Magir(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Magiria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Magir(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Magnifica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Magnifica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Methelessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Methelessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miracula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Miracula(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miraculae"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Miracula(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nanduria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Nanduria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Prima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Rohalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saphira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Saphira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spectacula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Spectacula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeledonie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Xeledonie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zhayade"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (w)",
+              "sourceForm": "Zhayade"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Assarbad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Assarbad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Astralo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Astralo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Astralion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Astralion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Astralus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Astralus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bastrabun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Bastrabun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bombastos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Bombastos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diamanto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Diamanto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "El'Udini"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "El'U(n)dini"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "El'Undini"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "El'U(n)dini"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feenhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Feenhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hocus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Hocus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madaion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Madaion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Magnifico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Magnifico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Magurion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Magurion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandragorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Mandragor(ia)n"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandragorian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Mandragor(ia)n"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marvelli"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Marvelli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miraculo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Miraculo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Rohal(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohall"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Rohal(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohaldor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Rohaldor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Theatralo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_buehnenmagier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Namen (m)",
+              "sourceForm": "Theatralo"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_buehnenmagier_name_male",
+      "displayName": {
+        "de": "Bühnen- & Künstlernamen: Magier: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_buehnenmagier_name_female",
+      "displayName": {
+        "de": "Bühnen- & Künstlernamen: Magier: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        36
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

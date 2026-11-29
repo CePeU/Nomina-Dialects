@@ -1,0 +1,287 @@
+<form class="nd-names-module-form" data-generate-btn-placement="legacy">
+  <!-- Left Controls Panel -->
+  <div class="nd-names-module-controls-panel">
+    <!-- Grundeinstellungen Section -->
+    <div class="nd-names-module-section">
+      <h3>{{localize "nominaDialects.section.basic"}}</h3>
+
+      <div class="nd-names-module-form-group">
+        <label for="nd-names-source-select">{{localize "nominaDialects.sources.label"}}:</label>
+        <!-- Game world / name folder -->
+        <select id="nd-names-source-select" name="nd-names-source" {{#if Sourcebusy}}disabled{{/if}}
+                data-enhanced='{"theme": "nd-names-orange", "placeholder": "nominaDialects.sources.label", "searchPlaceholder": "nominaDialects.sources.search", "clearable": false, "maxVisibleItems": 8}'>
+          {{#each Sources}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{Name}}</option>{{/each}}
+        </select>
+        <small>{{localize "nominaDialects.sources.help"}}</small>
+        <!-- Load the names from this folder for the current session. -->
+      </div>
+
+      <div class="nd-names-module-form-group">
+        <label for="nd-names-language-select">{{localize "nominaDialects.lbl_language"}}:</label>
+        <select id="nd-names-language-select"
+                name="nd-names-language"
+                required
+                data-enhanced='{"theme": "nd-names-orange", "placeholder": "nominaDialects.ui.placeholder-language", "searchPlaceholder": "nominaDialects.ui.search-language", "virtualScroll": true, "clearable": false, "maxVisibleItems": 8, "itemHeight": 32}'>
+          <option value=""></option>
+          {{#each languages}}
+          <option value="{{this.code}}" {{#if (eq this.code ../defaultLanguage)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+        </select>
+      </div>
+
+      <div class="nd-names-module-form-group">
+        <label for="nd-names-species-select">{{localize "nominaDialects.lbl_species"}}:</label>
+        <select id="nd-names-species-select"
+                name="nd-names-species"
+                required
+                data-enhanced='{"theme": "nd-names-orange", "placeholder": "nominaDialects.ui.placeholder-species", "searchPlaceholder": "nominaDialects.ui.search-species", "dependsOn": "#nd-names-language-select", "virtualScroll": true, "clearable": false, "maxVisibleItems": 8, "itemHeight": 32}'>
+          <option value=""></option>
+          {{#each species}}
+          <option value="{{this.code}}" {{#if (eq this.code ../defaultSpecies)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+        </select>
+      </div>
+
+      <div class="nd-names-module-form-group">
+        <label for="nd-names-folk-select">{{localize "nominaDialects.folk.label"}}:</label>
+        <!-- Folk / Dialect -->
+        <select id="nd-names-folk-select" name="folk" disabled
+                data-enhanced='{"theme": "nd-names-orange", "placeholder": "nominaDialects.folk.label", "searchPlaceholder": "nominaDialects.folk.label", "dependsOn": "#nd-names-species-select", "clearable": false, "maxVisibleItems": 8}'>
+          {{#each folks}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{Name}}</option>{{/each}}
+        </select>
+      </div>
+
+      <div class="nd-names-module-form-group">
+        <label for="nd-names-category-select">{{localize "nominaDialects.category"}}:</label>
+        <select id="nd-names-category-select"
+                name="nd-names-category"
+                required
+                data-enhanced='{"theme": "nd-names-orange", "placeholder": "nominaDialects.ui.placeholder-category", "searchPlaceholder": "nominaDialects.ui.search-category", "dependsOn": "#nd-names-species-select", "virtualScroll": true, "clearable": false, "maxVisibleItems": 12, "itemHeight": 32}'>
+          <option value=""></option>
+          {{#each categories}}
+          {{#if this.length}}
+          {{#each this.items}}
+          <option value="{{this.code}}" class="nd-names-category-item" {{#if (eq this.code ../../defaultCategory)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+          {{/if}}
+          {{/each}}
+        </select>
+      </div>
+    </div>
+
+    <!-- Geschlechter-Auswahl Panel - wird nur für "Namen" angezeigt -->
+    <div class="nd-names-module-section nd-names-module-gender-section" style="display: none;">
+      <h3>{{localize "nominaDialects.lbl_gender"}}</h3>
+
+      <div class="nd-names-module-checkbox-grid" id="nd-gender-checkboxes-container">
+        <!-- Wird dynamisch von JavaScript gefüllt -->
+      </div>
+      <div class="nd-names-module-format-help">
+        {{localize "nominaDialects.gender-help"}}
+      </div>
+    </div>
+
+    <!-- Unterkategorien-Auswahl Panel - wird nur für kategorisierte Inhalte angezeigt -->
+    <div class="nd-names-module-section nd-names-module-subcategory-section" style="display: none;">
+      <h3>{{localize "nominaDialects.subcategories"}}</h3>
+
+      <div class="nd-names-module-checkbox-grid" id="nd-subcategory-checkboxes-container">
+        <!-- Wird dynamisch von JavaScript gefüllt -->
+      </div>
+      <div class="nd-names-module-format-help">
+        {{localize "nominaDialects.subcategory-help"}}
+      </div>
+    </div>
+
+    <!-- Namenskomponenten Panel - wird nur für "Namen" angezeigt -->
+    <div class="nd-names-module-section nd-names-module-components-section" style="display: none;">
+      <!-- Mode Toggle -->
+      <div class="nd-names-module-mode-toggle">
+        <button type="button" class="nd-names-module-mode-btn active" data-mode="components">
+          <i class="fas fa-puzzle-piece"></i>
+          <span>{{localize "nominaDialects.component-mode"}}</span>
+        </button>
+        <button type="button" class="nd-names-module-mode-btn" data-mode="recipe">
+          <i class="fas fa-scroll"></i>
+          <span>{{localize "nominaDialects.recipe-mode"}}</span>
+        </button>
+      </div>
+
+      <!-- Components Mode -->
+      <div class="nd-names-module-components-content" style="display: block;">
+        <h3>{{localize "nominaDialects.components"}}</h3>
+
+        <div class="nd-names-module-checkbox-grid">
+          <label class="nd-names-module-checkbox-item selected">
+            <input type="checkbox" name="nd-names-include-firstname" checked>
+            <span class="nd-names-module-checkmark"></span>
+            {{localize "nominaDialects.firstname"}}
+          </label>
+
+          <label class="nd-names-module-checkbox-item">
+            <input type="checkbox" name="nd-names-include-surname">
+            <span class="nd-names-module-checkmark"></span>
+            {{localize "nominaDialects.surname"}}
+          </label>
+
+          <label class="nd-names-module-checkbox-item">
+            <input type="checkbox" name="nd-names-include-title">
+            <span class="nd-names-module-checkmark"></span>
+            {{localize "nominaDialects.titles"}}
+          </label>
+
+          <label class="nd-names-module-checkbox-item">
+            <input type="checkbox" name="nd-names-include-nickname">
+            <span class="nd-names-module-checkmark"></span>
+            {{localize "nominaDialects.nickname"}}
+          </label>
+        </div>
+
+        <div class="nd-names-module-format-group">
+          <div class="nd-names-module-form-group">
+            <label for="nd-names-format-input">{{localize "nominaDialects.nameformat"}}:</label>
+            <input
+              type="text"
+              id="nd-names-format-input"
+              name="nd-names-format"
+              class="nd-names-module-format-input"
+              value=""
+              placeholder='{firstname} "{nickname}" {surname}'
+            >
+            <div class="nd-names-module-format-help">
+              {{localize "nominaDialects.placeholders"}}: <strong>{firstname}</strong>, <strong>{surname}</strong>, <strong>{title}</strong>, <strong>{nickname}</strong><br>
+              {{localize "nominaDialects.examples"}}: "{firstname} {surname}" {{localize "or"}} "{title} {firstname} "{nickname}" {surname}"
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recipe Mode -->
+      <div class="nd-names-module-recipe-content" style="display: none;">
+        <h3>{{localize "nominaDialects.recipes"}}</h3>
+
+        <div class="nd-names-module-form-group">
+          <label for="nd-names-recipe-select">{{localize "nominaDialects.recipe"}}:</label>
+          <select id="nd-names-recipe-select"
+                  name="nd-names-recipe"
+                  class="nd-names-module-recipe-select"
+                  data-enhanced='{"theme": "nd-names-orange", "placeholder": "nominaDialects.ui.placeholder-recipe", "searchPlaceholder": "nominaDialects.ui.search-recipe", "clearable": false, "maxVisibleItems": 8, "itemHeight": 48}'>
+            <option value=""></option>
+            <!-- Will be filled dynamically by JavaScript -->
+          </select>
+        </div>
+
+        <div class="nd-names-module-form-group">
+          <label for="nd-names-recipe-definition">{{localize "nominaDialects.recipe-field-label"}}:</label>
+          <textarea
+            id="nd-names-recipe-definition"
+            name="nd-names-recipe-definition"
+            class="nd-names-module-recipe-textarea"
+            rows="4"
+            disabled
+            readonly
+          ></textarea>
+          <div class="nd-names-module-recipe-buttons">
+            <button type="button" id="nd-names-recipe-copy-btn" class="nd-names-module-recipe-action-btn" disabled>
+              <i class="fas fa-copy"></i> {{localize "nominaDialects.recipe-copy"}}
+            </button>
+            <button type="button" id="nd-names-recipe-clear-btn" class="nd-names-module-recipe-action-btn" disabled>
+              <i class="fas fa-eraser"></i> {{localize "nominaDialects.recipe-clear"}}
+            </button>
+          </div>
+        </div>
+
+        <div class="nd-names-module-form-group">
+          <label for="nd-names-recipe-seed">{{localize "nominaDialects.recipe-seed"}}:</label>
+          <div class="nd-names-module-seed-input-container">
+            <input
+              type="text"
+              id="nd-names-recipe-seed"
+              name="nd-names-recipe-seed"
+              class="nd-names-module-seed-input"
+              placeholder="{{localize 'nominaDialects.recipe-seed-placeholder'}}"
+            >
+            <button type="button" id="nd-names-recipe-randomize-seed" class="nd-names-module-seed-dice-btn" title="{{localize 'nominaDialects.recipe-randomize-seed'}}">
+              <i class="fas fa-dice"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Generierung Section -->
+    <div class="nd-names-module-section">
+      <h3>{{localize "nominaDialects.generate"}}</h3>
+
+      <div class="nd-names-module-form-group">
+        <label for="nd-names-count-input">{{localize "nominaDialects.lbl_amount"}}:</label>
+        <input
+          type="number"
+          id="nd-names-count-input"
+          name="nd-names-count"
+          min="1"
+          max="20"
+          value="{{defaultNameCount}}"
+          class="nd-names-module-count-input"
+        >
+        <div class="nd-names-module-format-help">
+          {{localize "nominaDialects.max-20"}}
+        </div>
+      </div>
+
+      <!-- Legacy position: Generate button inside section -->
+      <button type="button" id="nd-names-generate-btn" class="nd-names-module-generate-btn nd-names-generate-btn-legacy" disabled>
+        <i class="fas fa-dice"></i> {{localize "nominaDialects.generate"}}
+      </button>
+    </div>
+
+    <!-- Floating position: Generate button at bottom of controls panel -->
+    <div class="nd-names-module-floating-generate">
+      <button type="button" class="nd-names-module-generate-btn nd-names-generate-btn-floating" disabled>
+        <i class="fas fa-dice"></i> {{localize "nominaDialects.generate"}}
+      </button>
+    </div>
+  </div>
+
+  <!-- Right Results Panel -->
+  <div class="nd-names-module-results-panel">
+    <div class="nd-names-module-results-header">
+      <h2 class="nd-names-module-results-title">{{localize "nominaDialects.results.title"}}</h2>
+      <button type="button" id="nd-names-history-btn" class="nd-names-module-history-icon-btn" title="{{localize 'nominaDialects.history.open'}}">
+        <i class="fas fa-history"></i>
+      </button>
+    </div>
+
+    <div class="nd-names-module-search-section">
+      <div class="nd-names-module-search-container">
+        <input type="text" class="nd-names-module-search-input" id="nd-names-search-input" placeholder="🔍 {{localize 'nominaDialects.search-placeholder'}}">
+        <div class="nd-names-module-search-results-info" id="nd-searchInfo"></div>
+      </div>
+    </div>
+
+    <div class="nd-names-module-view-toggle">
+      <button type="button" class="nd-names-module-toggle-btn active" data-view="detailed"><span>📋 {{localize "nominaDialects.view.detailed"}}</span></button>
+      <button type="button" class="nd-names-module-toggle-btn" data-view="simple"><span>📝 {{localize "nominaDialects.view.simple"}}</span></button>
+    </div>
+
+    <div id="nd-names-result-display" class="nd-names-module-result-display">
+      <div class="nd-names-module-no-result">{{localize "nominaDialects.select-options"}}</div>
+    </div>
+
+    <div class="nd-names-module-result-actions">
+      <!-- Result position: Generate button next to copy/clear -->
+      <button type="button" class="nd-names-module-generate-btn nd-names-generate-btn-result" disabled>
+        <i class="fas fa-dice"></i> {{localize "nominaDialects.generate"}}
+      </button>
+      <button type="button" id="nd-names-copy-btn" class="nd-names-module-action-btn" disabled>
+        <i class="fas fa-copy"></i> {{localize "nominaDialects.btn-copy"}}
+      </button>
+      <button type="button" id="nd-names-clear-btn" class="nd-names-module-action-btn" disabled>
+        <i class="fas fa-trash"></i> {{localize "nominaDialects.clear"}}
+      </button>
+    </div>
+    <div class="nd-names-module-copy-help">
+      {{localize "nominaDialects.copy.help"}}
+    </div>
+  </div>
+</form>

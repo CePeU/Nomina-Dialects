@@ -1,0 +1,3027 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_fjarninger"
+  },
+  "folks": {
+    "dsa_fjarninger": {
+      "de": "Fjarninger"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Angveig"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Angveig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnthrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arnthrud(ir)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnthrudir"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arnthrud(ir)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asgora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asgora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baska"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Baska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Björga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Björga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blotaxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Blot(s)axa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blotsaxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Blot(s)axa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dandagard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dandagard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Draumirga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Draumirga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fenrissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fenrissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frunvirga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frunvirga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Funudara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Funudara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fyrveig"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fyrveig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gimmahalra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gimmahalra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunnlaug"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunnlaug"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halfga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "• Halfga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halstakkara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Halstakkara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hellgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hellgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hildur"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hildur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hoelgjirda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hoelgjirda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifnirga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifnirga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irngrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irngrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isjarda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isjarda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaldrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jaldrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karherga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karherga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lotgara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lotgara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lykvuda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lykvuda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyrveig"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lyrveig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ordruna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ordruna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rangra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rangra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rannveig"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rannveig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigrundra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sigrundra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sirngrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sirngrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sisnaveld"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sisnaveld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Skarda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Skarda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Skirngard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Skirngard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Snorja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Snorja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svallveig"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svallveig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svannlaug"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svannlaug"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svellgra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svellgra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulfgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Varrag"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Varrag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walgrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Walgrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walgrimdra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Walgrimdra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wyrmtrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wyrmtrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ylwa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ylwa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yngheld"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yngheld(ir)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yngheldir"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yngheld(ir)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angardur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angardur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asgold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Asgold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Askleivir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Askleivir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balkur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Balkur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Banibeorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Banibeorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bardagimur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bardagimur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baskir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baskir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blotgrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blotgrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blotulfur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blotulfur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bodvar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bodvar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darnlaugr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Darnlaugr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darkir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Darkir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Engur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Engur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Felldur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Felldur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fenrissir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fenrissir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fjallgart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fjallgart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frungrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frungrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frunibrandt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frunibrandt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frunobar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frunobar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frunwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frunwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gjallur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gjallur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greimdrur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greimdrur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harsthor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harsthor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Havgrimur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Havgrimur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heffnard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Heffnard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herfnir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herfnir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjanir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjanir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjant"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjant"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjort"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjort"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjorvard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjorvard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilkjart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ilkjart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilvnir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ilvnir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isgrinur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Isgrinur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jölmi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jölmi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kargrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kargrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kladogant"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kladogant"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mjösgur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mjösgur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pandur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pandur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raluf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raluf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigrindur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sigrindur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Skarbeorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Skarbeorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Skjoldur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Skjoldur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Snallnard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Snallnard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Snarkir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Snarkir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Songrimur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Songrimur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinthor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Steinthor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Surthor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Surthor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svartbanir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Svartbanir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tjuntart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tjuntart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torgrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torgrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tronthor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tronthor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valbrand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valbrand(ar)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valbrandar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valbrand(ar)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waleif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waleif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Allesesser"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "der Allesesser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bärenzwinger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Bärenzwinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bluträcherin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Bluträcherin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Blutsäuferin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "die Blutsäuferin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donnerschrei"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Donnerschrei"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenschwingerin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Eisenschwingerin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisläufer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Eisläufer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fellreißerin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Fellreißerin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feuerbringer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Feuerbringer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frostherz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Frostherz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frostzunge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Frostzunge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Furchtlose"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "die Furchtlose"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimmauge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Grimmauge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keulenbrecher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Keulenbrecher(in)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keulenbrecherin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Keulenbrecher(in)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schneeschleicher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Schneeschleicher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stoßzahnbrecherin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Stoßzahnbrecherin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Todesaxt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Todesaxt/-klinge/-pfeil/-faust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "-klinge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Todesaxt/-klinge/-pfeil/-faust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "-pfeil"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Todesaxt/-klinge/-pfeil/-faust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "-faust"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Todesaxt/-klinge/-pfeil/-faust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Unbezwingbare"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "der Unbezwingbare"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vollstreckerin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Vollstreckerin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Wächter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "der Wächter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wildherz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Ehrennamen",
+              "sourceForm": "Wildherz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bluttrinker-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Bluttrinker-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doppelaxt-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Doppelaxt-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisbrecher-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Eisbrecher-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisfuchs-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Eisfuchs-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnklippen-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Firnklippen-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frostfeuer-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Frostfeuer-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Funkenglut-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Funkenglut-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimmfrost-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Grimmfrost-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schreiende-Schwerter-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Schreiende-Schwerter-Leute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturmbrüller-Leute"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_fjarninger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 17,
+              "list": "Stammesnamen der Fjarninger",
+              "sourceForm": "Sturmbrüller-Leute"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_fjarninger_name_male",
+      "displayName": {
+        "de": "Fjarninger: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_fjarninger_name_female",
+      "displayName": {
+        "de": "Fjarninger: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        17
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

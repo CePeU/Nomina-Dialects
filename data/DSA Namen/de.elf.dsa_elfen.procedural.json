@@ -1,0 +1,4937 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "elf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Elfen (DSA)"
+    },
+    "folk": "dsa_elfen"
+  },
+  "folks": {
+    "dsa_elfen": {
+      "de": "Elfen (gemeinsame Vornamen)"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Abend"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Abend"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ahorn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Ahorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Apfel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Apfel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Atem"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Atem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Au"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Au"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Auge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Auge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bach"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Bach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bär"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Bär(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bären"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Bär(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Baum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bausch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Bausch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berg"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Berg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Biene"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Biene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blau"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Blau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blitz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Blitz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blume"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Blume"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Blut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bogen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Bogen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braue"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Braue"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braun"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Braun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brombeere"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Brombeere"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Buche"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Buche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Busch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Busch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Butterblume"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Butterblume"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dämmer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Dämmer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donner"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Donner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Dorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Dunkel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efeu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Efeu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eibe"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Eibe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eiche"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Eiche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einhorn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Einhorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Eis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Elch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ente"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Ente"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erdbeere"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Erdbeere"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erde"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Erde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erle"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Erle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Erz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esche"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Esche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Espe"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Espe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eule"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Eule"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Farn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Falken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feld"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Feld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feuer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Feuer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fichte"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Fichte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fingerhut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Fingerhut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Firn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flamme"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Flamme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flieder"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Flieder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flöte"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Flöte(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flöten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Flöte(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flügel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Flügel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fluss"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Fluss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Forelle"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Forelle(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Forellen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Forelle(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frost"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Frost"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frühling"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Frühling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fuchs"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Fuchs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "funken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "funken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fuß"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Fuß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gipfel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Gipfel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gletscher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Gletscher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Gold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gras"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Gras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grille"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Grille"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grün"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Grün"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Haar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hain"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Hain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Hand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harfe"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Harfe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Hasel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hauch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Hauch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heidelbeer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Heidelbeer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hemd"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Hemd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herbst"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Herbst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Herz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Himbeer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Himbeer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Himmel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Himmel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Horn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hügel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Hügel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Käfer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Käfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Karen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kirsche"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Kirsche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klee"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Klee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kleid"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Kleid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klinge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Klinge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kralle"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Kralle(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krallen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Kralle(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kristall"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Kristall."
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kupfer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Kupfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Land"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Land"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laute"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Laute(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lauten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Laute(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lavendel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Lavendel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leier"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Leier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Libelle"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Libelle(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Libellen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Libelle(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Licht"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Licht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lilie"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Lilie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linde"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Linde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Locke"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Locke(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Locken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Locke(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lotos"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Lotos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Löwenzahn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Löwenzahn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luchs"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Luchs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luft"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Luft"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mammut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Mammut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mantel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Mantel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Minze"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Minze"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mistel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Mistel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mittag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Mittag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mohn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Mohn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mond"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Mond(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Monden"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Mond(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Moor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moos"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Moos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morgen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Morgen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nacht"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Nacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nebel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Nebel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nordlicht"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Nordlicht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ohr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Ohr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Otter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Otter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pfeil"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Pfeil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pilz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Pilz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quell"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Quell"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quelle"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Quelle(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quellen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Quelle(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rauch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Rauch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Regen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Regen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Regenbogen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Regenbogen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reh"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Reh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reif"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Reif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reiher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Reiher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rose"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Rose(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rosen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Rose(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rot"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Rot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Sand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schachtelhalm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schachtelhalm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scharlachkraut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Scharlachkraut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schatten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schatten"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schilf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schilf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schnecken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schnecken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schnee"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schnee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwalbe"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schwalbe(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwalben"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schwalbe(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwamm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schwamm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwanz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schwanz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwarz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schwarz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schweif"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schweif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwinge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schwinge(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwingen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Schwinge(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "See"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "See"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Silber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Singvogel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Singvogel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sommer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Sommer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonne"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Sonne(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonnen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Sonne(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Speer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Speer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spinne"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Spinne(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spinnen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Spinne(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Stein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stern"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Stern"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stirn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Stirn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strauch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Strauch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Sturm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tag"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Tag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tanne"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Tanne(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tannen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Tanne(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tau"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Tau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Teich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Teich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Träne"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Träne(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tränen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Träne(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Traum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulme"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Ulme(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Ulme(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Veilchen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Veilchen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wald"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldmeister"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Waldmeister"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wasser"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wasser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wasserfall"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wasserfall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weide"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Weide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weiß"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Weiß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Welle"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Welle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wiese"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wiese"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wiesel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wiesel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wind"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Winter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Winter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wolf(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfs"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wolf(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolke"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wolke(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Wolke(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Zahn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zauber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Zauber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zunge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Zunge(n)-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zungen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "Zunge(n)-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "auge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "auge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "blatt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "blatt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "blick"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "blick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "blüte"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "blüte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bringer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "bringer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "flink"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "flink"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "flug"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "flug"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "freund"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "freund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gänger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "gänger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "glanz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "glanz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gruß"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "gruß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "haar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "haar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "hüter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "hüter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "kind"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "kind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "klang"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "klang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "klaue"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "klaue"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lachen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "lachen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lauf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "lauf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "läufer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "läufer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lauscher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "lauscher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lied"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "lied"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "mut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pfad"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "pfad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pfeil"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "pfeil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "reiter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "reiter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ruf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "ruf(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rufer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "ruf(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sang"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "sang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sänger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "sänger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "schatten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "schatten"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "schein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "schein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sinn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "sinn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "spieler"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "spieler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sucher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "sucher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tanz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "tanz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tänzer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "tänzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tau"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "tau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "träumer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "träumer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wächter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "wächter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wahrer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "wahrer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "weber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "weber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "weg"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "weg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "zauber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "zauber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "zeit"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "zeit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "zweig"
+          },
+          "tags": [
+            "procedural",
+            "dsa_elfen_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Zweitnamen-Baukasten",
+              "sourceForm": "zweig"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_elfen_surname_male",
+      "displayName": {
+        "de": "Elfen (gemeinsame Vornamen): Silben – surname (male/female/nonbinary)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_elfen_surname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_elfen_surname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        79
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_elfen_surname_male",
+      "labels": {
+        "de": "Elfen (gemeinsame Vornamen): Silben – surname (male/female/nonbinary)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_elfen_surname_male"
+        ]
+      }
+    }
+  ]
+}

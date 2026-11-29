@@ -1,0 +1,306 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_ingerimm_heilige"
+  },
+  "folks": {
+    "dsa_ingerimm_heilige": {
+      "de": "Zwölfgötternamen: Ingerimm – Heilige"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Bosper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Bosper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helmbrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Helmbrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilpetta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Ilpetta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrimiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Ingrimiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Maline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odelinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Odelinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhys"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Rhys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sylvette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Sylvette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waliburia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Waliburia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ysinthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ingerimm_heilige",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Heilige",
+              "sourceForm": "Ysinthe"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_ingerimm_heilige_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Ingerimm – Heilige: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_ingerimm_heilige_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Ingerimm – Heilige: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        74
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

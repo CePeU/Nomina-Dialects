@@ -1,0 +1,5139 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_albernia_adel"
+  },
+  "folks": {
+    "dsa_albernia_adel": {
+      "de": "Mittelreich: Albernia – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Arodon"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Arodon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Crumold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Crumold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fenwasian"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Fenwasian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herlogan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Herlogan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niriansee"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Niriansee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sanin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Sanin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stepahan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Stepahan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taladan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Taladan (alte Häuser)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ui Bennain"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "(ui/ ni) Bennain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ni Bennain"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "(ui/ ni) Bennain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ui Conchobair"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "(ui/ni) Conchobair"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ni Conchobair"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "(ui/ni) Conchobair"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ui Llud"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "(ui/ni) Llud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ni Llud"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "(ui/ni) Llud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ui Niamad"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "(ui/ni) Niamad (Flussleute)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ni Niamad"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "(ui/ni) Niamad (Flussleute)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albenbluth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Albenbluth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldewen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Aldewen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eryn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Eryn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farnwart"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Farnwart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fingorn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Fingorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Galahan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Galahan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helman"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Adelsnamen",
+              "sourceForm": "Helman (jüngere Adelsfamilien)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aedha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aedha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aedith"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aedith"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aedre"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aedre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aife"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aife"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ailill"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ailill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albhe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Albhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "An(g)wen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "An(g)wen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baerwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Baerwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Betir"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Betir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Branwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cailin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cailin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caillinnis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caillinnis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cell"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cell"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ciana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ciana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ceridwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ceridwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cordaella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cordaella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cuanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cuanna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cuib"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cuib"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daire"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daire"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Danu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Deirdre"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Deirdre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diarw"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Diarw(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diarwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Diarw(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Earwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Earwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferlill"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferlill"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferys"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effraine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effraine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eillyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eillyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emer"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Emer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Enid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eswen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eswen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ewaine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ewaine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faelinn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Faelinn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fiall"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fiall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finnabir"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Finnabir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finnla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Finnla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Finris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Geala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gennofaer"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gennofaer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geselwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Geselwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gladys"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gladys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glenna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Glenna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwynna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gwynna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hylgwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hylgwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Idra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Idra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Igraine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Igraine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Illail"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Illail"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ildha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ildha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Invher"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Invher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ioraine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ioraine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jarwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jarwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Keira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kendra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kendra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kerry"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kerry"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kladdis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kladdis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laille"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Laille"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Larinu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Larinu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Linai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Llean"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Llean(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lleanne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Llean(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lyn(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lynn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lyn(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Macha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Macha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maerthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maerthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maeve"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maeve"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maire"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maire"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Margoris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Margoris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Naena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neowen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Neowen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niamh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Niamh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurinai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nurinai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oarwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oarwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Padraigin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Padraigin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodain"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolynna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolynna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phecalynn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phecalynn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rianod"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rianod"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ri(g)anna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Riganna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ri(g)anna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondirai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondirai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondraine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ruada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rudraighe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rudraighe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ruthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saingla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Saingla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saendren"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Saendren"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shaewen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shaewen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scanlail"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Scanlail"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seola"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Seola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sinjer"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sinjer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Siona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swafne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tibraide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tibraide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviynla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviynla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "• Tsaine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuadh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tuadh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uinin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uinin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vearne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vearne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yanna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ynlais"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ynlais"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ysilt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ysilt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aedan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aedan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aedin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aedin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aelfwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aelfwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aneirin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aneirin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Annlir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Annlir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Banthoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Banthoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belfionn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belfionn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bennwir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bennwir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berynn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berynn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bran(win)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bran(win)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brendan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brendan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Callan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Callan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cathal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cathal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caye"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Caye"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cet"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cet(hem)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cethem"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cet(hem)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cidris"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cidris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Conlai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Conlai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Conn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Conn(ar)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Connar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Conn(ar)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Coran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Coran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cormac"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cormac"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cuanu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cuanu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cuil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cuil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cuilyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cuilyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cynwal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cynwal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daerec"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Daerec"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dhuachall"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dhuachall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diarmait"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Diarmait"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ealgar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ealgar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effardeon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effardeon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effraen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effraen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effwyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effwyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elfwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eochaid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eochaid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faedred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faedred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faerwyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faerwyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falkris"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Falkris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fergal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fergal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Finn(ian)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finnian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Finn(ian)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Galvin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Galvin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gheam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gheam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gial"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gial"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gileach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gileach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glarik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Glarik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glennir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Glennir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gwyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwyndan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gwyndan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalbin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjalbin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iain"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Illaen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Illaen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Innon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Inn(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Innion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Inn(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ioric"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ioric"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaemesh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jaemesh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jendar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jendar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lanval"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lanval"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Larric"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Larric"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Liam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lidhwaen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lidhwaen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lienn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lienn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lomoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lomoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorcan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lorcan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lothur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lothur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melkom"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Melkom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meredin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Meredin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mor(g)an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morgan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mor(g)an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Muir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niall"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Niall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niamad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Niamad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oisin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oisin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ordhan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ordhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peranwyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peranwyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioden"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioden"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raidri"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raidri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reochaid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Reochaid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhonwian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rhonwian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhys"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rhys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roryc"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Roryc"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondric"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondric"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruadh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ruadh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Senach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Senach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shien"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shien"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sidhric"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sidhric"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sileach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sileach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stewain"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stewain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Targuin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Targuin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tibraid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tibraid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travien"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travien"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Toras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Toras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsael"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsael"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uachdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uachdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uallach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uallach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ywain"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ywain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yurris"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_albernia_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 29,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yurris"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_albernia_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Albernia – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_albernia_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Albernia – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        29
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

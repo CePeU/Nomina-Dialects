@@ -1,0 +1,2091 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_trollzacker"
+  },
+  "folks": {
+    "dsa_trollzacker": {
+      "de": "Trollzacker"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Artun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Artun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ashirut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ashirut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chulye"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chulye"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chumra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chumra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Draneth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Draneth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dur'Ghacha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dur'Ghacha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greshira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Greshira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Habiza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Habiza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hachnah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hach(i)nah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hachinah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hach(i)nah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kcharra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kcharra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kchodi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kchodi(ma)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kchodima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kchodi(ma)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khordha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khordha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lahl'a"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lahl'a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Makatta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Makatta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Manlochla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Manlochla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marchune"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marchune"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moqtah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Moqtah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perchi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perchi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'Hana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "R'Hana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhazzeshta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhazzeshta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shazzula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shazzula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shulmacha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shulmacha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tash'ahr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tash'ahr(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tash'ahra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tash'ahr(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uchazu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uchazu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zul'artun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zul'artun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zulecha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zulecha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achzul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Achzul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alzaar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alzaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arachtoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arachtoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ashur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ashur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azzadh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Azzadh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bashoth"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bashoth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bradrukh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bradrukh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dabrush"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dabrush"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drechan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Drechan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorkhach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dorkhach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faraz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faraz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gandrosh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gandrosh(aq)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gandroshaq"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gandrosh(aq)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghonech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ghonech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grachan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grachan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kcharron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kcharron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kchorech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kchorech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khorman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Khorman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moqtach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Moqtach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhazzar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rhazzar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rochan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rochan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shamsharb"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shamsharb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shinmash"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shinmash(aq)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shinmashaq"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shinmash(aq)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shulman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shulman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tashach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tashach(z)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tashachz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tashach(z)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trachan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tra(u)chan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trauchan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tra(u)chan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zerasuul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zerasuul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zuldhamach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zuldhamach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zuldar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zuldar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amad'rochan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Stammesnamen der Trollzacker",
+              "sourceForm": "Amad'rochan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charis'ramarh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Stammesnamen der Trollzacker",
+              "sourceForm": "Charis'ramarh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gor'rohashim"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Stammesnamen der Trollzacker",
+              "sourceForm": "Gor'rohashim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koro'warh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Stammesnamen der Trollzacker",
+              "sourceForm": "Koro'warh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mach'nahtul"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Stammesnamen der Trollzacker",
+              "sourceForm": "Mach'nahtul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zum'achan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Stammesnamen der Trollzacker",
+              "sourceForm": "Zum'achan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achteshta"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "die/der dem Feuer trotzt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Achteshta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achteshtar"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "die/der dem Feuer trotzt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Achteshtar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amadhcha"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "im Kampf gewaltig"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Amadhcha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amadacht"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "im Kampf gewaltig"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Amadacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ash'mudran"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "von den Geistern berührt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Ash'mudran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asht'mudran"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "von den Geistern berührt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Asht'mudran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balt"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "Herr(in) über ..."
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Balt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bal"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "Herr(in) über ..."
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Bal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dachta'al'zul"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "zu der/dem das Blut singt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Dachta'al'zul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dacht'al'zul"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "zu der/dem das Blut singt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Dacht'al'zul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grima"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "im Zorn rasend"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Grima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grim"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "im Zorn rasend"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Grim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iffri'macha"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "von Geistern/Dämonen berührt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Iffri'macha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iffri'madacht"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "von Geistern/Dämonen berührt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Iffri'madacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rôhaschta"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "unerschütterlich, mutig wie Fels"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Rôhaschta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rôhaschtu"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "unerschütterlich, mutig wie Fels"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Rôhaschtu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rôhila"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "Vieldenker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Rôhila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rôhil"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "Vieldenker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Rôhil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shochzila"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "die/der Große"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Shochzila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shochazil"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "die/der Große"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Shochazil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ter'acha"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "den Schmerz fürchtend"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Ter'acha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ter'achar"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "den Schmerz fürchtend"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Ter'achar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zerta'zul"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "blutvergessen, ehrlos"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Zerta'zul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zert'zul"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "blutvergessen, ehrlos"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Zert'zul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zul'rachta"
+          },
+          "tags": [
+            "nicknames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "f",
+            "meaning": "Blutdarbringer"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Zul'rachta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zul'rachtar"
+          },
+          "tags": [
+            "nicknames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trollzacker",
+            "gender": "m",
+            "meaning": "Blutdarbringer"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 59,
+              "list": "Zweit- & Beinamen mit Bedeutung",
+              "sourceForm": "Zul'rachtar"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_trollzacker_name_male",
+      "displayName": {
+        "de": "Trollzacker: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_trollzacker_name_female",
+      "displayName": {
+        "de": "Trollzacker: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        59
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,360 @@
+<form class="nd-names-picker-form">
+  <div class="nd-names-picker-options">
+    <div class="nd-names-picker-controls">
+      <div class="nd-names-picker-form-group">
+        <label for="nd-picker-language">{{localize "nominaDialects.lbl_language"}}:</label>
+        <select id="nd-picker-language"
+                name="language"
+                data-enhanced='{"theme": "nd-names-orange", "searchPlaceholder": "Sprache suchen...", "virtualScroll": false, "clearable": false, "maxVisible": 6}'>
+          {{#each languages}}
+          <option value="{{this.code}}" {{#if (eq this.code ../defaultLanguage)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+        </select>
+      </div>
+      
+      <div class="nd-names-picker-form-group">
+        <label for="nd-picker-species">{{localize "nominaDialects.lbl_species"}}:</label>
+        <select id="nd-picker-species"
+                name="species"
+                data-enhanced='{"theme": "nd-names-orange", "searchPlaceholder": "Spezies suchen...", "virtualScroll": false, "clearable": false, "maxVisible": 6}'>
+          {{#each species}}
+          <option value="{{this.code}}" {{#if (eq this.code ../actorSpecies)}}selected{{/if}}>{{this.name}}</option>
+          {{/each}}
+        </select>
+      </div>
+      
+      <div class="nd-names-picker-form-group">
+        <label for="nd-picker-folk">{{localize "nominaDialects.folk.label"}}:</label>
+        <!-- Folk / Dialect -->
+        <select id="nd-picker-folk" name="folk" disabled
+                data-enhanced='{"theme": "nd-names-orange", "placeholder": "nominaDialects.folk.label", "searchPlaceholder": "nominaDialects.folk.label", "dependsOn": "#nd-picker-species", "clearable": false, "maxVisibleItems": 8}'></select>
+      </div>
+
+      <div class="nd-names-picker-form-group">
+        <label for="nd-picker-category">{{localize "nominaDialects.lbl_gender"}}:</label>
+        <select id="nd-picker-category"
+                name="category"
+                data-enhanced='{"theme": "nd-names-orange", "searchPlaceholder": "Kategorie suchen...", "virtualScroll": false, "clearable": true, "maxVisible": 6}'>
+          <option value="">{{localize "nominaDialects.ui.all-genders"}}</option>
+          {{#each supportedGenders}}
+          <option value="{{this}}">{{localize (concat "nominaDialects.gender." this)}}</option>
+          {{/each}}
+        </select>
+      </div>
+    </div>
+    
+    <button type="button" class="nd-names-picker-generate">
+      <i class="fas fa-sync-alt"></i>
+      {{localize "nominaDialects.new-names"}}
+    </button>
+  </div>
+
+  <div class="nd-names-picker-names">
+    <div class="nd-names-picker-names-header">
+      <h3>{{localize "nominaDialects.choose-name"}}</h3>
+      <button type="button" id="nd-picker-history-btn" class="nd-names-picker-history-icon" title="{{localize 'nominaDialects.history.open'}}">
+        <i class="fas fa-history"></i>
+      </button>
+    </div>
+    <div class="nd-names-picker-list">
+      <div class="nd-names-picker-placeholder">
+        <i class="fas fa-dice"></i>
+        {{localize "nominaDialects.click-for-suggestions"}}
+      </div>
+    </div>
+  </div>
+  
+  <div class="nd-names-picker-help">
+    {{localize "nominaDialects.click-to-adopt"}}
+  </div>
+</form>
+
+<style>
+/* Enhanced styles for names picker */
+.nd-names-picker-form {
+  padding: 20px;
+  max-width: 100%;
+}
+
+.nd-names-picker-options {
+  margin-bottom: 24px;
+}
+
+.nd-names-picker-controls {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.nd-names-picker-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nd-names-picker-form-group label {
+  font-weight: 600;
+  color: #191813;
+  font-size: 14px;
+}
+
+/* Ensure enhanced dropdowns work well in picker */
+.nd-names-picker-form-group .enhanced-dropdown {
+  width: 100%;
+}
+
+/* Names section header with history icon */
+.nd-names-picker-names-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.nd-names-picker-names-header h3 {
+  margin: 0;
+  flex: 1;
+}
+
+.nd-names-picker-history-icon {
+  width:auto;
+  background: transparent;
+  border: none;
+  color: #999;
+  font-size: 0.75em;
+  cursor: pointer;
+  padding: 0.15em;
+  transition: all 0.2s;
+  opacity: 0.5;
+  flex-shrink: 0;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0.5em;
+}
+
+.nd-names-picker-history-icon:hover {
+  color: #ff6400;
+  opacity: 1;
+  transform: scale(1.15);
+  box-shadow:none;
+}
+
+.nd-names-picker-history-icon:active {
+  box-shadow:none;
+}
+
+/* Generate button styling */
+.nd-names-picker-generate {
+  background: linear-gradient(135deg, #ff6400 0%, #ff8533 100%);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(255, 100, 0, 0.2);
+}
+
+.nd-names-picker-generate:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 100, 0, 0.3);
+}
+
+.nd-names-picker-generate:active {
+  transform: translateY(0);
+}
+
+/* Names section */
+.nd-names-picker-names {
+  margin-bottom: 20px;
+}
+
+.nd-names-picker-names h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ff6400;
+}
+
+.nd-names-picker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 120px;
+}
+
+.nd-names-picker-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  color: #666;
+  font-style: italic;
+  text-align: center;
+  border: 2px dashed #e0e0e0;
+  border-radius: 8px;
+  background: #f8f8f7;
+}
+
+.nd-names-picker-placeholder i {
+  font-size: 24px;
+  margin-bottom: 8px;
+  opacity: 0.6;
+}
+
+/* Individual name items */
+.nd-names-picker-name {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #191813;
+}
+
+.nd-names-picker-name:hover {
+  border-color: #ff6400;
+  background: rgba(255, 100, 0, 0.05);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(255, 100, 0, 0.1);
+}
+
+.nd-names-picker-name:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(255, 100, 0, 0.1);
+}
+
+.nd-names-picker-name i {
+  color: #ff6400;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* Help text */
+.nd-names-picker-help {
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+  padding: 12px;
+  background: rgba(255, 100, 0, 0.05);
+  border-radius: 6px;
+  border: 1px solid rgba(255, 100, 0, 0.1);
+}
+
+/* Loading states */
+.nd-names-picker-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.nd-names-picker-loading i {
+  font-size: 32px;
+  color: #ff6400;
+  margin-bottom: 16px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.nd-names-picker-loading p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Responsive design */
+@media (max-width: 400px) {
+  .nd-names-picker-form {
+    padding: 16px;
+  }
+  
+  .nd-names-picker-controls {
+    gap: 12px;
+  }
+  
+  .nd-names-picker-name {
+    padding: 14px;
+    font-size: 15px;
+  }
+  
+  .nd-names-picker-generate {
+    padding: 14px 18px;
+  }
+}
+
+/* Dark mode compatibility */
+@media (prefers-color-scheme: dark) {
+  .nd-names-picker-placeholder {
+    background: #2a2a2a;
+    border-color: #444;
+    color: #ccc;
+  }
+  
+  .nd-names-picker-name {
+    background: #333;
+    border-color: #555;
+    color: #fff;
+  }
+  
+  .nd-names-picker-name:hover {
+    background: rgba(255, 100, 0, 0.1);
+  }
+  
+  .nd-names-picker-help {
+    background: rgba(255, 100, 0, 0.1);
+    color: #ccc;
+  }
+}
+
+/* Enhanced dropdown positioning for picker */
+.nd-names-picker-form .enhanced-dropdown .dropdown-panel {
+  z-index: 9999999 !important; /* Maximum z-index to ensure visibility above all UI elements */
+}
+
+/* Smooth transitions for better UX */
+.nd-names-picker-list {
+  transition: all 0.3s ease;
+}
+
+.nd-names-picker-name {
+  animation: slideInUp 0.3s ease forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.nd-names-picker-name:nth-child(1) { animation-delay: 0.1s; }
+.nd-names-picker-name:nth-child(2) { animation-delay: 0.2s; }
+.nd-names-picker-name:nth-child(3) { animation-delay: 0.3s; }
+.nd-names-picker-name:nth-child(4) { animation-delay: 0.4s; }
+.nd-names-picker-name:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes slideInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>

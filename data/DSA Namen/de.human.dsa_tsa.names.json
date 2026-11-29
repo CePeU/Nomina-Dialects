@@ -1,0 +1,3939 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_tsa"
+  },
+  "folks": {
+    "dsa_tsa": {
+      "de": "Zwölfgötternamen: Tsa"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Amatsa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amatsa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anatsasie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Anatsasie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Atsalea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Atsalea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Atsana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Atsana(dis)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Atsanadis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Atsana(dis)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Etsafania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Etsafania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itsabel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Itsabel(la)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itsabella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Itsabel(la)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itsadora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Itsadora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabelle"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabelle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaberta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaberta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabrina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsabrina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaburga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaburga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadacia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadacia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadelia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadriane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadrienne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsadrienne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsafania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsafika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsafilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsafira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagathe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsagathe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagidia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsagidia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagrit"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsagrit(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagritt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsagrit(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagulda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsagulda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagundula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsagundula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaheid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaheid(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaheide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaheid(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsahild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsahild(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsahilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsahild(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaholde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaianis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaianis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaian(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaian(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaingla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaingla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaiope"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaiope"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaja(na)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsajana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaja(na)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsajanca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsajanca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalanthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalanthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaleana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaleana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalin(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalinn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalin(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalisa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalis(s)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalis(s)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalotta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalotta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamantha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamantha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamaris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamaris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamil(j)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamilja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamil(j)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsamunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanastasia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsanastasia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsandr(e)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsandrea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsandr(e)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsanessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaneta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaneta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsanette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsanild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsanina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaphania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaphania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarabella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsarabella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsarella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsarene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsariadne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsariadne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsariane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsariane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaristea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaristea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsashina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsashina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsathea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsathea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsatrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsatrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsatrude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsatrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsavera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsavide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaviera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaviera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsavina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsavira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsawide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsawide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsayanita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsayanita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsayariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsayariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsayenne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsayenne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsilja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsilja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Atsalio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Atsalio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itsador"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Itsador(ian)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itsadorian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Itsador(ian)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itsahk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Itsahk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaaran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaaran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaaron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaaron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsab(b )ert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsabbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsab(b )ert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaberius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaberius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsacharias"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsacharias"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsachibald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsachibald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadaion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsadaion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadalbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsadalbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsadan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaddäus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaddäus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadolph"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsadolph(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadolpho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsadolph(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsador"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsador"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsael"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsael"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsafik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafilio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsafilio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafilius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsafilius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsafried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagidio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsagidio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagidius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsagidius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsago"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsago"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagobert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsagobert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsagor(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagoran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsagor(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsagoras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsagoras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsahelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsahelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaidis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaidis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsailo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsailo(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsailos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsailo(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaiob"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaiob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsajan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsajan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsajeff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsajeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsajew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsajew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsajoscha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsajoscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsakar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsakar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalemefos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsalemefos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsalios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsalius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsamar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamaro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsamar(r)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamarro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsamar(r)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamitri"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsamitri(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamitrio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsamitri(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamitrius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsamitrius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanaldo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsanaldo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsandro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsandro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsanides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsanin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsanin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaoman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaoman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaradin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaradin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsarban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarco"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsarco(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarcor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsarco(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsarek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarello"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsarello"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsariano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsariano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsarik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsario"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsario"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaristes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaristes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaristoteles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaristoteles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsarkos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsarkos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsasald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsasald(es)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsasaldes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsasald(es)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaske"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsaske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsavas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavasian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsavasian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavasio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsavasio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavasion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsavasio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavelung"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsavelung"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsavero"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavier"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsavier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsayano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsayano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsayo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_tsa",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsayo"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_tsa_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Tsa: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_tsa_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Tsa: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        74
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

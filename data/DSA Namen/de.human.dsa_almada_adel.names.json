@@ -1,0 +1,4832 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_almada_adel"
+  },
+  "folks": {
+    "dsa_almada_adel": {
+      "de": "Mittelreich: Almada – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Abundil"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Abundil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agum"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Agum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amazetti"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Amazetti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alcorta"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Alcorta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'Faran"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Al'Faran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'Kasim"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Al'Kasim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'Shirasgan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Al'Shirasgan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berg ä. H"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Berg ä. H."
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bleichenwang"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Bleichenwang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braast"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Braast"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cavazaro"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Cavazaro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Culming"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Culming"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "d'Artesa"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "d'Artesa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ernathesa"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Ernathesa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eschgeier"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Eschgeier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Franfeld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Franfeld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harmamund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Harmamund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jurios"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Jurios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "di Lacara"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "di Lacara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "di Madjani"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "di Madjani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexhilf-Rabenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Phexhilf-Rabenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ragathsquell"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Ragathsquell"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "di Rastino"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "di Rastino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rebenthal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Rebenthal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scheffelstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Scheffelstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Streitzig ä. H"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Streitzig ä. H."
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taladur ä. H"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Taladur ä. H."
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "da Vanya"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "da Vanya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viryamun"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Viryamun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zalfor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 31,
+              "list": "Adelsnamen",
+              "sourceForm": "Zalfor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ahumeda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ahumeda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aldea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldonaza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aldonaza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Almadea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Almadea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Antara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Antara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baraya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Baraya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bellameria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bellameria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caldaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caldaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caldja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caldja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caneya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caneya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Concabella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Concabella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corvara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Corvara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daroca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daroca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Debona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Debona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doloresa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Doloresa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunyaca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dunyaca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emiglia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Emiglia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Escalada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Escalada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esfera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esfera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eshilya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eshilya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eslamida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eslamida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eslamidia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eslamidia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esribeda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esribeda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farfanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farfanya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fhadime"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fhadime"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghazalita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ghazalita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gonzaga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gonzaga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gujadanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gujadanya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmice"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilmice(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmicea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilmice(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Imeria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Imeria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ismeralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ismeralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jazemina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jazemina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luciana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luciana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maqueda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maqueda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirandola"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirandola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirhaneba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirhaneba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noiona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Noiona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Novara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Novara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olenga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olenga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olivenaca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olivenaca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pasqua"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pasqua"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peliria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peliria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rabena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhajineza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhajineza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Richeza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Richeza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rifada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rifada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rinaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rinaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shahane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shahane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sefira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sefira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siguenza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Siguenza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simanca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Simanca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Solivai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Solivai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Solsona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Solsona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travanca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travanca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulzedona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulzedona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Unata"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Unata"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Usanza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Usanza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Unicornia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Unicornia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valposella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valposella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vanoza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vanoza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vibora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vibora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viminyoza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Viminyoza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vinyaza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vinyaza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yanis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yanis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaquiria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yaquiria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yedra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yedra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yegua"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yegua"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yesabella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yesabella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zafira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zafira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zalamea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zalamea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zarpa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zarpa(da)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zarpada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zarpa(da)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zefira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zefira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zorilla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zorilla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Almadeo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Almadeo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Almanzo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Almanzo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Almanzor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Almanzo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alonso"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alonso"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alric(i)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alricio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alric(i)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alri(e)go"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alri(e)go"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amando"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amando"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Assavo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Assavo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azulejo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Azulejo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balbiano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Balbiano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bardojoz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bardojoz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Batholo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Batholo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Biscarat"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Biscarat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bodar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bodar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromeo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boromeo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronathan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronathan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borondino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borondino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cahusac"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cahusac"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caldaio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Caldaio(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caldaios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Caldaio(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cambados"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cambados"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cazorlenyo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cazorlenyo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danilo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Danilo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eglamo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eglamo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eglamor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eglamo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erresto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erresto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Escalio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Escalio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eslam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eslam(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eslamo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eslam(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Espejo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Espejo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farugo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Farugo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Federigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Federigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gaftaro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gaftaro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Girolamo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Girolamo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gonzalo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gonzalo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gualdo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gualdo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gujadal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gujadal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hazanyo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hazanyo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hernando"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hernando"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hillero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hillero"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Inaro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "I(a)naro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ianaro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "I(a)naro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Igeno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Igeno"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iglorio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iglorio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrimo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingrimo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ippolito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ippolito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isonzo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Isonzo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jacopo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jacopo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Joselito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Joselito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kazanyo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kazanyo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lanvolo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lanvolo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laurenzio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Laurenzio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lerico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lerico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lessandero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lessandero"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lodovico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lodovico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ludovigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ludovigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luciano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Luciano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lucio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lucio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lumino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lumino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madrano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madrano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maquedar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Maquedar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marboriano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marboriano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moritatio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Moritatio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nazir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nazir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Obidos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Obidos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ordonyo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ordonyo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pelayo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pelayo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perinyo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perinyo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peziano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peziano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Punino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Punino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rafik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rafik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rafim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rafim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjian(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjiano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjian(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raul(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raulo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raul(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rustam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rustam(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rustamo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rustam(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salvestro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Salvestro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sansovino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sansovino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selindiano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Selindiano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selindio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Selindio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Servando"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Servando"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Talfan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Talfan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tassilo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tassilo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tennetto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tennetto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tessano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tessano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tolak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tolak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsayano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsayano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urrito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urrito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valdemoro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valdemoro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valpo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valpo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vencelao"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vencelao"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viento"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Viento"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Volapio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Volapio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaberto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yaberto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yalach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yalach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yanturio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yanturio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yelador"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yelador"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zahir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zayano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zayano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zelonso"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_almada_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 30,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zelonso"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_almada_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Almada – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_almada_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Almada – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        30,
+        31
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,2213 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_zahori"
+  },
+  "folks": {
+    "dsa_zahori": {
+      "de": "Zahori"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Avaris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avaris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bisfira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bisfira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caleya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caleya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esfera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esfera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esmeralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esmeralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farishal"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farishal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gushim"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gushim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasfira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hasfira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ippolita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ippolita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jadira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jadira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Layana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Layana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madayana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madayana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nuerta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nuerta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phelica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phelica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pherica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pherica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pirana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pirana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qitana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Qitana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raistfa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raistfa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shayla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shayla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ta'ira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ta'ira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsavera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaver(r)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaverra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaver(r)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uviala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uviala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Verrugia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Verrugia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Virashida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Virashida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xafal"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xafal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yala'say"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yala'say"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zaella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zafira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zafira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zalina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zalina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zarpa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zarpa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ziqati"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ziqati"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ayano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ayano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bahilo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bahilo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Burso"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Burso"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Carryo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Carryo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Diego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diluvio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Diluvio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ehin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ehin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fahi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fahi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garroti"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garroti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hanshi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hanshi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hartiss"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hartiss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ippolito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ippolito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jamin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jamin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ka'hashan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ka'hashan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lumiro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lumiro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Majuelo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ma(da)juelo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madajuelo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ma(da)juelo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nadir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nadir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oatir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oatir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pashkir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pashkir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phedorigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phedorigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phedro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phedro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qamal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Qamal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjacomo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjacomo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjael"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjael(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjaele"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjael(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahyad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahyad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ramon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ramon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rastafan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rastafan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Razin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Razin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Serpet"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Serpet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shafiro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shafiro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ta'ir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ta'ir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafiro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsafiro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uovolo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uovolo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vadiro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vadiro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Verrugio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Verrugi(t)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Verrugito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Verrugi(t)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xamal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xamal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ysfadir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ysfadir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zael"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zael(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaelo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zael(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zarrigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zarrigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zavero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zavero"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alfahan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Alfahan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alhamar"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Alhamar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cruento"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Cruento"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danzaro"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Danzaro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Espadfn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Espadfn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Facundfa"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Facundfa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nevasca"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Nevasca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pelagatos"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Pelagatos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Qantarah"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Qantarah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sfaraldo"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Sfaraldo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silfide"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Silfide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Soleado"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Soleado"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "V aharada"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "V aharada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ventarha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Ventarha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zhulhamor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Zhulhamor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zurriaga"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zahori"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 68,
+              "list": "Sippennamen der Zahori",
+              "sourceForm": "Zurriaga"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_zahori_name_male",
+      "displayName": {
+        "de": "Zahori: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_zahori_name_female",
+      "displayName": {
+        "de": "Zahori: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        68
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

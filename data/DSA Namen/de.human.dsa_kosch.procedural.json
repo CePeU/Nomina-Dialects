@@ -1,0 +1,1337 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_kosch"
+  },
+  "folks": {
+    "dsa_kosch": {
+      "de": "Mittelreich: Kosch"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Appel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Appel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bach"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bach(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bachen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bach(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bacher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bart"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Baum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baumel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Baumel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beutel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Beutel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bien"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bien(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bienen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bien(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bier"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Birn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Blum(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blumer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Blum(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bock"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bock"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bös"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bös(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bösen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bös(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Butter"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Butter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Eich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garnel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Garne!"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grobb"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Grobb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Halm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hang"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Hang(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hangen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Hang(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Has"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Has(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Has(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Holz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hügel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Hügel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kauz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Kauz(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kauzen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Kauz(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieb"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Lieb(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieben"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Lieb(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Moor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pflög"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Pflög"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rüb"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Rüb(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rüben"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Rüb(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sack"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Sack"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sau"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Sau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sauer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Sauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Stein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strunk"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Strunk(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strunken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Strunk(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Süß"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Süß(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Süßen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Süß(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Topf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Topf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wacker"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Wacker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zwiebel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Zwiebel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "anger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "anger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bier"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "bier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "bold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "brodt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "brodt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "busch"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "busch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "erich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "erich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "fold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "fold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "haun"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "haun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "inger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "inger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "klos"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "klos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "korn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "korn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ler"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "ler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sack"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "sack"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "saum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "saum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "stein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_kosch_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "stein"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_kosch_surname_male",
+      "displayName": {
+        "de": "Mittelreich: Kosch: Silben – surname (male/female/nonbinary)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_kosch_surname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_kosch_surname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        38
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_kosch_surname_male",
+      "labels": {
+        "de": "Mittelreich: Kosch: Silben – surname (male/female/nonbinary)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_kosch_surname_male"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,976 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_alhani"
+  },
+  "folks": {
+    "dsa_alhani": {
+      "de": "Alhani"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Agnitha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "furchtloses Mädchen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Agnitha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aluzah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die Mächtige"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Aluzah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bilkis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "weise Träumerin"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Bilkis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bitescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "im Tempel Herrschende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Bitescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dalkeshja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die das Heim Segnende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Dalkeshja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danutja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die Gerechte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Danutja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gama"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die Zweiflerin"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Gama"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hanija"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "Siebte, Glückliche"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hanija"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "edle Zauberin"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Harandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harandru"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die durch Zauberei Herrschende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Harandru"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ibrani"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "Junge Erhabene"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ibrani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kosha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die Biene"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Kosha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merishja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die lebende Nachfahrin"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Merishja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die Leuchtende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Nurja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orinakis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "weise Herrin des Windes"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Orinakis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rasescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die mit dem Kopf Herrschende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Rasescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shashinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "Erleuchtete Herrscherin"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Shashinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "Schlange, Erleuchtete"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Shinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Surja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die Strahlende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Surja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thesija"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die Fordernde"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Thesija"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yilbakis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "die alte Weise"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Yilbakis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zibilkis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "f",
+            "meaning": "Weise Traumseherin"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Zibilkis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amadin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "rächender Kämpfer"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Amadin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amagomer"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "rächender Sohn"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Amagomer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Druidin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "Zauberkämpfer"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Druidin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fedaji"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Kriegsführende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Fedaji"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hamakil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Hitzige"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hamakil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haniri"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der glücklich Geborene"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Haniri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kargemil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Weitgereiste"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Kargemil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keshmir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der daheimgebliebene Sohn"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Keshmir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laromir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Nachgeborne"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Laromir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorsijan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "Bewahrer"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Lorsijan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mermadin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der für den Sohn Kämpfende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Mermadin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mikail"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Fragende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Mikail"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Okjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der aus der Wildnis Stammende"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Okjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reshgijan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Besonnene"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Reshgijan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sildroyan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Undurchsichtige"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sildroyan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tatjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Vater"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tatjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thajan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Furchtlose"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Thajan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zhuljar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani",
+            "gender": "m",
+            "meaning": "der Blutige"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Zhuljar"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_alhani_name_male",
+      "displayName": {
+        "de": "Alhani: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_alhani_name_female",
+      "displayName": {
+        "de": "Alhani: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        49
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

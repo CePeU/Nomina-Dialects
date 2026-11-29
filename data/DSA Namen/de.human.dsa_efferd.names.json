@@ -1,0 +1,1839 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_efferd"
+  },
+  "folks": {
+    "dsa_efferd": {
+      "de": "Zwölfgötternamen: Efferd"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Effelie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effelie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferaine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferaine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdanja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdanja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdburga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdburga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdele"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdele"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdelia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdelie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdelie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdiana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdite"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdite"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdlyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdlyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdtje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdtje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdtrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdtrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effergenie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effergenie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferlil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferlil(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferlill"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferlil(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferlyl"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferlyl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effernora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effernora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effertraud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effertraud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ephelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ephelia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effan(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effan(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effebert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effebert(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effeberto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effebert(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effebertus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effebertus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effelio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effelio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdai'os"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdai'os"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdaniel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdaniel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdante"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdante"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdanto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdanto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdelio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdelio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdelius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdelius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdeo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdeo(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdeon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdeo(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdeus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdeus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdfrid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdfri(e)d"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdfri(e)d"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdhilf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdhilf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdinand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdinand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdino(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdino(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdoran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdoran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdoras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdoras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effriedrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eff(e)riedrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferiedrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eff(e)riedrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferjin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferjin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effernando"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effernando"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effernesto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effernesto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effernor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effernor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferwyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferwyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effraim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effraim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efrayim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ef(f)rayim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effrayim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ef(f)rayim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effrem"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effrem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effren"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effren"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ephelio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_efferd",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ephelio"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_efferd_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Efferd: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_efferd_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Efferd: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        72
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

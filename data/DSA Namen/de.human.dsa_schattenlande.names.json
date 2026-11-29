@@ -1,0 +1,3319 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_schattenlande"
+  },
+  "folks": {
+    "dsa_schattenlande": {
+      "de": "Schattenlande"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Agrimothea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Agrimothea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agrimothlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Agrimothlieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amazelde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amazelde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aphasmaia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aphasmaia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asdemona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asdemona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azaril"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azaril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belhalharlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belhalharlieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belharia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belharia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belharika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belharika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belkhira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belkhira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belshira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belshira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belshirella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belshirella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borbaradiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borbaradiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braggund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Braggund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braggunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Braggund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charys"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Charys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dimiona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dimiona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duglena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Duglena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghulinai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ghulinai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Globomona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Globomona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grakhvalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grakhvalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimwulfe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grimwulfe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hektabe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hektabe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ishaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ishaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laaranide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Laaranide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laaranya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Laaranya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lutisana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lutisana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mactalena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mactalena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mactana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mactana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mishkella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mishkella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morcana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morcana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morgwyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morgwyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nagrachtraut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nagrachtraut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nepharia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nepharia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Satyana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Satyana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Saya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sinistra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sinistra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tasfarella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tasfarella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tasfera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tasfera(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tasferane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tasfera(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargunfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thargunfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargunia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thargunia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargunida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thargunid(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargunidia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thargunid(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thezzia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thezzia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tijalie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tijalie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tyakradane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tyakradane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tyakrane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tyakrane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfgrima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfgrim(j)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfgrimja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfgrim(j)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xarfailieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xarfailieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xarfailiebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xarfailieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xarfide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xarfide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xarfira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xarfira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeerania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xeerania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zholvarie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zholvarie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zholveigh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zholveigh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zuula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zuula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agribert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Agribert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arngrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arngrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arnwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asmodeus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Asmodeus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Astratus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Astratus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balphemor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Balphemor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belhalmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belhalmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belhamid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belhamid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belharion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belharion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belshiran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belshiran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belshiron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belshir(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belshirion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belshir(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blakhador"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blakhador"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blakhamed"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blakhamed"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blakharon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blakhar(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blakharion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blakhar(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charyb"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Charyb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charydion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Charydion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charyptian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Charyptian(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charyptianus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Charyptian(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charyptodemos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Charyptodemos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chryptor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Chryptor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cordovan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cordovan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Damon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Damon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Darion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dharayan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dharayan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dhargon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dhargon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gaius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gaius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Globoman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Globoman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helme"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iradon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iradon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iriadh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iriadh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Irion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ishayador"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ishayador"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lolgram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lolgram(or)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lolgramor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lolgram(or)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lolgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lolgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lucardus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lucardus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marduk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marduk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marukh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marukh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morcas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morcas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nagarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nagarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nagrachfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nagrachfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pentagor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pentagor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sarastro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sarastro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sordulbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sordulbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sulman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Talfan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Talfan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tasfarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tasfarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargurd"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thargurd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thezzaro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thezzaro(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thezzaron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thezzaro(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuuram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tuuram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Udalbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Udalbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vladuran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vladuran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xarfaidon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xarfaidon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yelnan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yelnan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yptor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yptor(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yptorr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yptor(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zholvan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zholvan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zholvarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zholvarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zholvard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zholvard(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zholvardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zholvard(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abbauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Abbauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angstmann"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Angstmann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arkenser"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Arkenser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berghusen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Berghusen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blatner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Blatner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dargel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Dargel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dübelsen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Dübelsen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkelsinn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Dunkelsinn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ebering"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Ebering"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eichmoorer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Eichmoorer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmersen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Emmersen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fleischhauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Fleischhauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Funkensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Funkensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glotzenmacher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Glotzenmacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorbensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Gorbensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knochenklauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Knochenklauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ledersen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Ledersen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melber"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Melber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mührensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Mührensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nabersin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Nabersin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peresen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Peresen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rallersin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Rallersin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schäfer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Schäfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Schauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schinder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Schinder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwertdegen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Schwertdegen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tobrier"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Tobrier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trübsinn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Trübsinn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viereicher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Viereicher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfing"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_schattenlande"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 51,
+              "list": "Familiennamen",
+              "sourceForm": "Wulfing"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_schattenlande_name_male",
+      "displayName": {
+        "de": "Schattenlande: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_schattenlande_name_female",
+      "displayName": {
+        "de": "Schattenlande: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        51
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,1881 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_travia"
+  },
+  "folks": {
+    "dsa_travia": {
+      "de": "Zwölfgötternamen: Travia"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Balatravia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Balatravia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balatravis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Balatravis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travanca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travanca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travegunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travegunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travesna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traves(ch)na"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traveschna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traves(ch)na"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travesca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travesca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travfrieda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travfrieda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travhilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travhilda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travhilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travhilde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travizia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travi(n)zia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinzia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travi(n)zia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviadne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviadne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviahild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviahild(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviahilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviahild(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviahilf"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviahilf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travialin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travialin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travialyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travialyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviata"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviata"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travidane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travidane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travieke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travienborg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travienborg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travienburga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travienburga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviengard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviengard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travienholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travienholde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travienlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travienlieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travigenia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travigenia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travigenie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travigenie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travigunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travigunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travijida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travilena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travilena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travilinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travilinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travines"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travines"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travinella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinetta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travinetta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviope"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviope"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travithea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travithea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tradan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tradan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trajan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trajan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travaclav"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travaclav"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trave"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trave"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travegund"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travegund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traverich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traverich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travero"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travesco"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travesco"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travestes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travestes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travesto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travesto(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travestos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travesto(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traviard(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traviard(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviardus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traviardus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviasper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traviasper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviates"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traviates"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travidan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travidan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travideus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travideus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travienfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travienfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travienhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travienhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travignatio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travignatio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travignatz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travignatz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travigo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travigor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travigo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travihold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travihold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travileas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travileas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travillo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travillo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinatus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travinatus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travingo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travingo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travinio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinior"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travinior"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinzius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travinzius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travis(os)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travisos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_travia",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travis(os)"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_travia_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Travia: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_travia_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Travia: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        72
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

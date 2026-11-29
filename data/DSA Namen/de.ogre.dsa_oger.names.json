@@ -1,0 +1,1083 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "ogre-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Oger (DSA)"
+    },
+    "folk": "dsa_oger"
+  },
+  "folks": {
+    "dsa_oger": {
+      "de": "Oger"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Ahrkh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ahrkh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arzach"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arzach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beinkauerin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Beinkauerin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutgurgler"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Blutgurgler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bulka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bulka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fleischhauerin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fleischhauerin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fumta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fumta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gharraa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gharraa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gomwekh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gomwekh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gurza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": ". Gurza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harge"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Harge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haudrf"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Haudrf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Honngnar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Honngnar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korpa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korpa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lahuff"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lahuff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nimmersatt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nimmersatt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ograa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "0graa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Omtom"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Omtom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkentot"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Orkentot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oweh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oweh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shlach"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shlach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Usta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Usta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zhuraar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zhuraar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arrgak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arrgak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arzuch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arzuch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bagelak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bagelak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barthak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Barthak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Basuff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Basuff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutkeule"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blutkeule"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bluttrinker"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bluttrinker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brzuch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brzuch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bullg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bullg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dickwampe"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dickwampe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfenesser"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elfenesser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garrg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garrg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorpp"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gorpp"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gubbruz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gubbruz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knochenknacker"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Knochenknacker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knochenschmatzer"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Knochenschmatzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krog"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Krog"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlorgog"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Schlorgog"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Todesfaust"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Todesfaust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ullgump"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ullgump."
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urbul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urbul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urmpf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": ". Urmpf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wehkhir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wehkhir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yahrazz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_oger",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 84,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yahrazz"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_oger_name_male",
+      "displayName": {
+        "de": "Oger: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_oger_name_female",
+      "displayName": {
+        "de": "Oger: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        84
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

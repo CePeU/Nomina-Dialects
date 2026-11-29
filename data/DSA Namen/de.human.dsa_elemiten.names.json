@@ -1,0 +1,1146 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_elemiten"
+  },
+  "folks": {
+    "dsa_elemiten": {
+      "de": "Elemitische Namen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aryeh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aryeh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barlani"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Barlani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blahba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Blahba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charyhba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Charyhba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feqzhba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feqzhba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halakha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Halakha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Szintli"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "H'Szintli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kadboli"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kadboli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mahabali"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mahabali"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mhakushba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mhakushba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Molsha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Molsha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nanuli"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nanuli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sathina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sathina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sathuli"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sathuli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shadifeh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shadifeh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shagli"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shagli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shivda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shivda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szintahba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Szintahba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tatahba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tatahba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ukshema"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ukshema"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uschtamali"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uschtamali"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vampaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vampaja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Visahba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Visahba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yamorfa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yamorfa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zilishiv"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zilishiv"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aslaban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aslaban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bagiraj"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bagiraj"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barlanev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Barlanev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brajev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brajev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feqzev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feqzev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghulshev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ghulshev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goleshiv"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Goleshiv"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hidraban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hidraban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Szintev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "H'Szintev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khraion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Khraion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kragoraj"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kragoraj"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Loriban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Loriban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirshiv"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mirshiv"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nahoban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nahoban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olshlomo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olshlomo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prinh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prinh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quodazhev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Quodazhev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raslavev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raslavev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shlurmashev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shlurmashev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ssadnaev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ssadnaev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szinthev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szinthev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ukhraban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ukhraban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulshushiv"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulshushiv"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "V'sarev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "V'sarev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zulshev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elemiten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 53,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zulshev"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_elemiten_name_male",
+      "displayName": {
+        "de": "Elemitische Namen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_elemiten_name_female",
+      "displayName": {
+        "de": "Elemitische Namen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        53
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

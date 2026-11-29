@@ -1,0 +1,767 @@
+{
+    "nominaDialects": {
+        "diagnostics": {
+            "name": "Zeige Sprachdatei Fehlermeldungen",
+            "hint": "Zeigt nach dem Laden fehlende Dateien, abweichende Sprachangaben und fehlerhafte Katalog-/Rezeptverweise als Fehlermeldungen an. Erfordert Neuladen.",
+            "message": "Namensdatei {path}: {detail}",
+            "metadata": "Der Index erwartet Paket {package} und Sprache {language}. Paketangaben prüfen.",
+            "reference": "Fehlender Katalog-, Rezept- oder Collection-Verweis: {reference}"
+        },
+        "sceneConfig": {
+            "title": "Szenensteuerung",
+            "open": "Szenensteuerung konfigurieren",
+            "hint": "Generator- und Notfallnamen-Buttons in den Werkzeugleisten einstellen.",
+            "save": "Speichern",
+            "invalid": "Werkzeuggruppe und ganzzahlige Position angeben.",
+            "reload": "Szenensteuerung gespeichert. Die Spielwelt neu laden, um die Änderungen anzuwenden.",
+            "saveFailed": "Einstellungen konnten nicht gespeichert werden. Bitte erneut versuchen."
+        },
+        "sources": {
+            "label": "Spielwelt / Namensordner",
+            "search": "Namensordner suchen",
+            "help": "Lädt diesen Namensordner und merkt die Auswahl für dich in dieser Spielwelt.",
+            "root": "Standard (data)",
+            "defaultName": "Standard-Namensordner",
+            "defaultHint": "Namensordner für Benutzer ohne gespeicherte Auswahl, z. B. DSA Namen oder DnD Namen. Ein Punkt (.) verwendet den data-Hauptordner.",
+            "invalidIndex": "Der Namensordner enthält keine lesbare, gültige index.json.",
+            "loadFailed": "Der Namensordner konnte nicht vollständig geladen werden. Die bisherige Auswahl bleibt aktiv.",
+            "wizardFolder": "Exportordner (beim Öffnen dieses Assistenten festgelegt)"
+        },
+        "editor": {
+            "openHelp": "Kataloge anlegen und Regeln Schritt für Schritt aus festen Texten, Auswahlen und Filtern zusammensetzen.",
+            "error": "Fehlermeldung ausgeben",
+            "title": "Kataloge und Rezepte",
+            "intro": "1. Kataloge mit Einträgen anlegen. 2. Rezeptbausteine hinzufügen und ordnen. 3. Vorschau prüfen und übernehmen.",
+            "outputcode": "Ausgabekategorie (Code)",
+            "outputname": "Anzeigename der Kategorie",
+            "categoryHelp": "Für zusammengesetzte Namen eine eigene Kategorie verwenden, z. B. taverns. Die erste Regel erzeugt die Namen dieser Kategorie. Weitere Regeln können als Bausteine dienen.",
+            "catalogs": "1. Kataloge und Einträge",
+            "catalog": "Katalog auswählen",
+            "newcatalog": "Neuer Katalogcode, z. B. animals",
+            "addCatalog": "Katalog anlegen",
+            "removeCatalog": "Katalog entfernen",
+            "catalogname": "Katalogname",
+            "hidden": "Nur als Baustein nutzen (im Generator ausblenden)",
+            "bulk": "Einträge hinzufügen (ein Eintrag pro Zeile)",
+            "addEntries": "Einträge hinzufügen",
+            "entryHelp": "Tags und Arten mit Kommas trennen. Gewicht bestimmt die Auswahlhäufigkeit. Grammatikangaben werden für Präpositionsphrasen genutzt.",
+            "text": "Text",
+            "tags": "Alle diese Tags",
+            "entryTags": "Tags",
+            "kinds": "Mindestens eine dieser Arten",
+            "weight": "Gewicht",
+            "gender": "Grammatisches Geschlecht",
+            "article": "Artikel",
+            "male": "Maskulin",
+            "female": "Feminin",
+            "neutral": "Neutrum",
+            "plural": "Plural",
+            "none": "Keine Angabe",
+            "definite": "Bestimmter Artikel",
+            "noArticle": "Kein Artikel",
+            "recipes": "2. Rezept zusammenstellen",
+            "recipe": "Rezept auswählen",
+            "addRecipe": "Weiteres Rezept",
+            "removeRecipe": "Rezept entfernen",
+            "recipeid": "Eindeutige Rezept-ID",
+            "recipename": "Anzeigename des Rezepts",
+            "block": "Baustein",
+            "type": "Was soll dieser Baustein tun?",
+            "literal": "Festen Text einfügen",
+            "select": "Aus Katalog auswählen",
+            "ref": "Früheres Ergebnis wiederholen",
+            "pp": "Präposition mit Artikel bilden",
+            "recipeBlock": "Weiteres Rezept aufrufen",
+            "advanced": "Erweiterter Baustein (JSON-Ansicht)",
+            "literalHelp": "Text wird unverändert eingefügt, auch Leerzeichen und Satzzeichen.",
+            "reference": "Frühere Ergebniskennung",
+            "prep": "Präposition, z. B. von, bei, an",
+            "phraseHelp": "Der Artikel hängt von den Grammatikangaben des Katalogeintrags und den Sprachregeln ab. Ohne Sprachregeln wird Präposition + Text ausgegeben.",
+            "filters": "Filter und Eigenschaften",
+            "any": "Mindestens eines dieser Tags",
+            "excluded": "Keines dieser Tags",
+            "alias": "Ergebniskennung für spätere Bausteine",
+            "distinct": "Anderen Eintrag als diese Kennungen wählen",
+            "transform": "Textumwandlung",
+            "unchanged": "Unverändert",
+            "optional": "Optionale Auswahl",
+            "hiddenBlock": "Auswahl speichern, Text ausblenden",
+            "with": "Nur wenn diese Kennung existiert",
+            "agree": "Tags von diesem Ergebnis übernehmen",
+            "features": "Abzugleichende Tags, z. B. male, female",
+            "fallback": "Wenn keine Übereinstimmung gefunden wird",
+            "skip": "Baustein auslassen",
+            "relax": "Ohne zusätzliche Abstimmung auswählen",
+            "addBlock": "Baustein hinzufügen",
+            "up": "Nach oben",
+            "down": "Nach unten",
+            "remove": "Entfernen",
+            "post": "Ausgabe nachbearbeiten",
+            "TrimSpaces": "Rand-Leerzeichen entfernen",
+            "CollapseSpaces": "Mehrfache Leerzeichen zusammenfassen",
+            "TitleCase": "Wörter großschreiben",
+            "ConcatNoSpace": "Alle Leerzeichen entfernen",
+            "NormalizeUmlauts": "Umlaute umschreiben",
+            "genderAdapt": "Geschlecht anpassen",
+            "demonym": "Herkunftsbezeichnung bilden",
+            "genitive": "Genitiv bilden",
+            "possessive": "Besitzform bilden",
+            "json": "Erzeugte Daten ansehen",
+            "preview": "Vorschau erzeugen",
+            "apply": "In Assistenten übernehmen",
+            "invalid": "Bitte Kategorie- und Katalogcodes, Einträge, Rezept-IDs, Katalogverweise, frühere Ergebniskennungen und Filter prüfen. Rezepte dürfen sich nicht gegenseitig aufrufen. Die Ausgabekategorie darf keine Personennamen-Kategorie sein.",
+            "open": "Geführten Rezepteditor öffnen",
+            "composition": "Diese Kategorie wird aus Katalogen und einem Rezept zusammengesetzt. Einträge und Bausteine im Rezepteditor bearbeiten."
+        },
+        "wizard": {
+            "chooseCode": "Alle verfügbaren Codes anzeigen",
+            "createRules": "Aktuelle Regeln laden",
+            "openRules": "Regeldatei öffnen",
+            "downloadRules": "Regeldatei speichern",
+            "rules": "Rezepte und Regeln (JSON)",
+            "rulesHelp": "Optionales v4-JSON-Objekt mit recipes (Rezepte), langRules (Sprachregeln) und output (Ausgabe). Vorhandene Regeln werden beim Import geladen und sind editierbar. Das erste Rezept wird in der Vorschau ausgeführt; ein leeres Feld behält die bestehenden Regeln.",
+            "importFiles": "JSON-Dateien öffnen",
+            "importHelp": "Öffne einen oder mehrere v4-Datensätze, optional zusammen mit ihrer index.json. Bisherige Eingaben bleiben vorgemerkt.",
+            "importedFile": "Importierte Datei bearbeiten",
+            "importEntryHelp": "Ein Name pro Zeile. Doppelte Zeilen importierter Datensätze behalten ihre eigenen Metadaten.",
+            "editDataset": "Bearbeiten",
+            "firstnames": "Vornamen",
+            "surnameColumn": "Nachnamen",
+            "menuName": "JSON-Daten erstellen",
+            "menuHint": "Geführt Sprach-, Spezies-, Volks- und Kategoriedaten mit passendem Modulindex erstellen.",
+            "menuLabel": "JSON-Assistent öffnen",
+            "title": "Nomina Names — JSON-Assistent",
+            "progress": "Fortschritt",
+            "stepMetadata": "Sprache und Zuordnung",
+            "stepContent": "Namen eingeben",
+            "stepReview": "Prüfen und herunterladen",
+            "intro": "Erstelle JSON-Daten für vorhandene oder neue Sprachen, Spezies, Völker und Kategorien.",
+            "language": "Sprachcode",
+            "languageHelp": "Zwei oder drei Kleinbuchstaben, zum Beispiel de, en oder fr.",
+            "species": "Spezies-Code",
+            "speciesName": "Anzeigename der Spezies",
+            "folk": "Volks- / Dialektcode",
+            "folkName": "Anzeigename des Volkes / Dialekts",
+            "category": "Kategorie-Code",
+            "categoryName": "Anzeigename der Kategorie",
+            "codeHelp": "Wähle einen Vorschlag oder gib einen neuen Code ein. Codes beginnen mit einem Buchstaben und enthalten Kleinbuchstaben, Ziffern, Bindestriche oder Unterstriche.",
+            "categoryHelp": "names kombiniert Vor- und Nachnamen. Andere Kategorien verwenden eine Liste; eigene Kategorie-Codes sind möglich.",
+            "entryHelp": "Gib einen Namen pro Zeile ein. Leerzeilen und doppelte Einträge innerhalb derselben Liste werden ignoriert.",
+            "male": "Männliche Vornamen",
+            "female": "Weibliche Vornamen",
+            "nonbinary": "Nichtbinäre Vornamen",
+            "surnames": "Nachnamen (optional)",
+            "firstnamesHelp": "Fülle mindestens eine Vornamenliste. Nichtbinäre Namen folgen der vorhandenen Moduleinstellung.",
+            "gender": "Geschlecht",
+            "anyGender": "Alle Geschlechter",
+            "entries": "Namen / Einträge",
+            "index": "Modulindex",
+            "example": "Generiertes Beispiel",
+            "installHelp": "Entpacke das ZIP in Data/modules/nomina-dialects, sodass der Ordner data zusammengeführt wird. Es enthält deine Datensätze und einen ergänzten Index. Lade Foundry anschließend neu.",
+            "replaceHelp": "Eine Datei mit demselben Pfad wird beim Kopieren ersetzt. Der ergänzte Index behält vorhandene Datensätze bei.",
+            "downloadJson": "Diese JSON herunterladen",
+            "basket": "Vorgemerkte Datensätze für diesen Export",
+            "remove": "Entfernen",
+            "reviewBasket": "Vorgemerkte Datensätze prüfen",
+            "back": "Zurück",
+            "addDataset": "Weiteren Datensatz hinzufügen",
+            "downloadZip": "Alle JSON-Dateien als ZIP herunterladen",
+            "next": "Weiter",
+            "retry": "Index erneut laden",
+            "categories": {
+                "names": "Personennamen",
+                "firstnames": "Vornamen",
+                "surnames": "Nachnamen",
+                "titles": "Titel",
+                "nicknames": "Spitznamen",
+                "settlements": "Siedlungen",
+                "taverns": "Tavernen",
+                "ships": "Schiffe",
+                "shops": "Geschäfte",
+                "books": "Bücher"
+            },
+            "errors": {
+                "invalidRules": "Ungültige Regeln: v4-JSON und Rezept-IDs, Muster sowie Katalogverweise prüfen.",
+                "invalidJson": "Eine ausgewählte Datei enthält kein gültiges JSON.",
+                "unsupportedImport": "Unterstützt werden v4-Datensätze mit einer Sprache, einem Katalog und einem Volk sowie einzeiligen Namen ohne äußere Leerzeichen.",
+                "invalidFilename": "Wähle eine JSON-Datendatei mit einem gültigen Dateinamen.",
+                "multipleIndexes": "Wähle höchstens eine index.json zusammen mit den Datendateien.",
+                "noDataFiles": "Wähle mindestens eine Datendatei zusätzlich zum Index.",
+                "readError": "Eine ausgewählte Datei konnte nicht gelesen werden.",
+                "invalidCode": "Gib einen gültigen Code im unten beschriebenen Format ein.",
+                "labelRequired": "Gib einen Anzeigenamen ein.",
+                "invalidGender": "Wähle eines der aufgeführten Geschlechter.",
+                "entriesRequired": "Gib mindestens einen Namen ein; Personennamen-Kategorien benötigen mindestens einen Vornamen.",
+                "invalidIndex": "Der Modulindex ist unvollständig oder hat ein nicht unterstütztes Format.",
+                "sourceError": "Der aktuelle Modulindex konnte nicht gelesen werden. Versuche erneut, ihn zu laden.",
+                "duplicateDataset": "Diese Kombination aus Sprache, Spezies, Volk und Kategorie ist bereits vorgemerkt. Ändere die Zuordnung oder entferne den vorgemerkten Datensatz.",
+                "previewFailed": "Die erzeugten Daten lieferten keinen Namen. Prüfe die Einträge."
+            }
+        },
+        "folk": {
+            "label": "Volk / Dialekt",
+            "default": "Standard",
+            "filter": "Völker / Dialekte",
+            "unselectAll": "Alle abwählen",
+            "speciesResetHint": "Behält Menschen oder die erste verfügbare Spezies als Standardauswahl.",
+            "folkResetHint": "Behält das erste verfügbare Volk als Standardauswahl.",
+            "noResults": "Für die ausgewählten Spezies und Völker sind keine Namen verfügbar."
+        },
+        "title": "Nomina Names",
+        "window-title": "Nomina Names - Namen Generator",
+        "picker-window-title": "Nomina Names - Namen Picker",
+        "// ===== BASIC UI ELEMENTS =====": "",
+        "language": "Sprache",
+        "lbl_language": "Sprachklang",
+        "lbl_species": "Spezies",
+        "lbl_gender": "Geschlecht",
+        "category": "Kategorie",
+        "generate": "Generieren",
+        "btn-copy": "Kopieren",
+        "clear": "Löschen",
+        "copied": "Name kopiert!",
+        "or": "oder",
+        "// ===== UI DROPDOWN LABELS =====": "",
+        "ui": {
+            "choose-species": "Spezies wählen...",
+            "choose-category": "Kategorie wählen...",
+            "all-genders": "Alle Geschlechter (zufällig)",
+            "search-language": "Sprache suchen...",
+            "search-species": "Spezies suchen...",
+            "search-category": "Kategorie suchen...",
+            "search-recipe": "Rezept suchen...",
+            "placeholder-language": "Sprachklang wählen...",
+            "placeholder-species": "Spezies wählen...",
+            "placeholder-category": "Kategorie wählen...",
+            "placeholder-recipe": "Rezept wählen..."
+        },
+        "// ===== NAMES & COMPONENTS =====": "",
+        "names": "Namen",
+        "components": "Komponenten",
+        "recipe": "Rezept",
+        "recipes": "Rezepte",
+        "recipe-mode": "Rezepte",
+        "component-mode": "Komponenten",
+        "custom-recipe": "Selbst definieren",
+        "recipe-copy": "Kopieren",
+        "recipe-clear": "Leeren",
+        "recipe-field-label": "Rezept-Definition",
+        "recipe-seed": "Seed",
+        "recipe-seed-placeholder": "Optional: Seed für deterministische Generierung",
+        "recipe-randomize-seed": "Zufälligen Seed generieren",
+        "example-prefix": "z.B.:",
+        "gender": {
+            "label": "Geschlecht",
+            "male": "Männlich",
+            "female": "Weiblich",
+            "nonbinary": "Nicht-binär",
+            "neutral": "Neutral",
+            "random": "Zufällig"
+        },
+        "firstname": "Vorname",
+        "surname": "Nachname",
+        "titles": "Titel",
+        "nickname": "Beiname",
+        "nameformat": "Namensformat",
+        "placeholders": "Verfügbare Platzhalter",
+        "examples": "Beispiele",
+        "// ===== CATEGORIZED CONTENT =====": "",
+        "subcategories": "Unterkategorien",
+        "settlements": "Siedlungen",
+        "// ===== GENERATION CONTROLS =====": "",
+        "max-20": "Erstelle 1-20 Namen gleichzeitig",
+        "lbl_amount": "Anzahl Namen",
+        "new-names": "Neue Namen",
+        "choose-name": "Namen wählen:",
+        "select-options": "Wähle Optionen und klicke 'Generieren'",
+        "select-all": "Bitte wähle Sprache und Spezies aus",
+        "select-components": "Bitte wähle mindestens eine Namenskomponente aus",
+        "search-hint": "Tipp: Nutze die Suchfunktion um weitere Optionen zu finden",
+        "search-placeholder": "Namen durchsuchen...",
+        "no-search-results": "Keine Namen gefunden",
+        "// ===== HELP & INSTRUCTIONS =====": "",
+        "gender-help": "Nicht-binäre Vornamen sind nur verfügbar, wenn die ausgewählte Spezies dies unterstützt.",
+        "subcategory-help": "Wähle mindestens eine Unterkategorie aus, oder lasse alle unausgewählt für zufällige Auswahl.",
+        "click-for-suggestions": "Klicke \"Neue Namen\" um 3 Vorschläge zu erhalten",
+        "click-to-adopt": "Klicke auf einen Namen um ihn für den Charakter zu übernehmen",
+        "// ===== NEW UI ELEMENTS =====": "",
+        "section": {
+            "basic": "Grundeinstellungen"
+        },
+        "results": {
+            "title": "Generierte Namen",
+            "count": "{count} Ergebnisse",
+            "count-zero": "0 Ergebnisse"
+        },
+        "view": {
+            "detailed": "Detailliert",
+            "simple": "Kompakt"
+        },
+        "type": {
+            "name": "Name"
+        },
+        "copy": {
+            "hint": "Klick zum Kopieren",
+            "help": "💡 Klicke auf einen Namen um ihn zu kopieren"
+        },
+        "// ===== USER INTERACTION =====": "",
+        "name-adopted": "Name \"{name}\" wurde übernommen!",
+        "select-one-token": "Bitte wähle genau einen Token aus.",
+        "no-permission": "Du hast keine Berechtigung, den Namen-Generator zu verwenden.",
+        "permissions-saved": "Rollenberechtigungen wurden gespeichert!",
+        "copied-to-clipboard": "in die Zwischenablage kopiert",
+        "click-disabled-hint": "Name-Klick-Aktionen sind deaktiviert. Aktiviere sie in den Modul-Einstellungen.",
+        "generated-name": "Generierter Name",
+        "// ===== ERRORS & WARNINGS =====": "",
+        "no-names-found": "Keine Namen gefunden für",
+        "generation-error": "Fehler beim Generieren: {error}",
+        "name-error": "Fehler beim Übernehmen des Namens",
+        "copy-error": "Kopieren fehlgeschlagen",
+        "no-names-generated": "Keine Namen konnten generiert werden",
+        "// ===== LANGUAGES =====": "",
+        "languages": {
+            "de": "Deutsch",
+            "en": "Englisch",
+            "fr": "Französisch",
+            "es": "Spanisch",
+            "it": "Italienisch"
+        },
+        "// ===== SPECIES =====": "",
+        "species": {
+            "human": "Mensch",
+            "elf": "Elf",
+            "dwarf": "Zwerg",
+            "halfling": "Halbling",
+            "orc": "Ork",
+            "goblin": "Goblin",
+            "dragonborn": "Drachengeborener",
+            "tiefling": "Tiefling",
+            "aasimar": "Aasimar",
+            "gnome": "Gnom"
+        },
+        "// ===== CATEGORIES =====": "",
+        "categories": {
+            "male": "Männliche Vornamen",
+            "female": "Weibliche Vornamen",
+            "nonbinary": "Nicht-binäre Vornamen",
+            "surnames": "Nachnamen",
+            "titles": "Titel/Adelstitel",
+            "nicknames": "Beinamen"
+        },
+        "// ===== CATEGORY GROUPS =====": "",
+        "category-groups": {
+            "places": "Orte",
+            "atmospheric": "Atmosphärisch"
+        },
+        "// ===== SUBCATEGORY TRANSLATIONS =====": "",
+        "subcategory-translations": {
+            "pets": {
+                "hunde": "Hunde",
+                "katzen": "Katzen",
+                "voegel": "Vögel",
+                "fische": "Fische",
+                "tressym": "Tressym"
+            }
+        },
+        "// ===== SETTINGS =====": "",
+        "settings": {
+            "interfaceLanguage": {
+                "name": "Interface-Sprache",
+                "hint": "Die Sprache der Benutzeroberfläche (unabhängig vom Sprachklang der Namen)",
+                "auto": "Automatisch (Foundry-Sprache)"
+            },
+            "defaultContentLanguage": {
+                "name": "Standard-Sprachklang",
+                "hint": "Der Standard-Sprachklang für generierte Namen (deutsch, englisch, etc.)",
+                "auto": "Automatisch (Interface-Sprache)"
+            },
+            "showInTokenControls": {
+                "name": "Button in Scene Controls anzeigen",
+                "hint": "Zeigt den Namen-Generator Button in der linken Toolbar an"
+            },
+            "sceneControlPlacement": {
+                "name": "Nomina-Icon: Platzierung",
+                "hint": "Legt fest, ob Nomina als Haupticon oder in einer Werkzeuggruppe erscheint. Änderungen erfordern ein Neuladen.",
+                "sub": "Werkzeug in bestehender Gruppe",
+                "main": "Haupticon (Generator direkt öffnen)",
+                "mainSub": "Haupticon mit Untermenü"
+            },
+            "sceneControlParent": {
+                "name": "Nomina-Icon: Werkzeuggruppe",
+                "hint": "Nur für die Platzierung in einer bestehenden Gruppe: ID wie tokens, tiles, drawings, walls, lighting, sounds, notes oder regions. Auch Gruppen anderer Module sind möglich. Fehlt die Gruppe, erscheint Nomina als Haupticon."
+            },
+            "sceneControlOrder": {
+                "name": "Nomina-Icon: Position",
+                "hint": "Ganzzahlige Position innerhalb der Hauptleiste oder Werkzeuggruppe: 0 = zuerst, 1 = zweite Position, -1 = zuletzt. Zu große Werte platzieren das Icon am Ende."
+            },
+            "showInCharacterSheet": {
+                "name": "Button im Character Sheet anzeigen",
+                "hint": "Zeigt einen Namen-Picker Button neben dem Namensfeld im Character Sheet an"
+            },
+            "showInTokenContextMenu": {
+                "name": "Token HUD & Kontextmenü",
+                "hint": "Zeigt einen Namen-Button im Token HUD und fügt eine 'Name ändern' Option zum Rechtsklick-Menü hinzu"
+            },
+            "showEmergencyButton": {
+                "name": "Notfall-NSC-Namen im Chat anzeigen",
+                "hint": "Zeigt den Button für Notfall-NSC-Namen im ausgeklappten und kompakten Chat."
+            },
+            "emergencyChatPosition": {
+                "name": "Position des Notfall-Buttons im Chat",
+                "hint": "Platziert den Button über oder unter dem Chat-Eingabebereich.",
+                "top": "Oben",
+                "bottom": "Unten"
+            },
+            "showEmergencySceneButton": {
+                "name": "Notfall-NSC-Namen in der linken Werkzeugleiste anzeigen",
+                "hint": "Fügt der linken Werkzeugleiste ein Symbol mit zwei Personen hinzu."
+            },
+            "showEmergencySidebarButton": {
+                "name": "Notfall-NSC-Namen in der rechten Werkzeugleiste anzeigen",
+                "hint": "Fügt der Tab-Leiste der Seitenleiste ein Symbol mit zwei Personen hinzu."
+            },
+            "includeNonbinaryNames": {
+                "name": "Nicht-binäre Namen einbeziehen",
+                "hint": "Ermöglicht die Auswahl von nicht-binären Vornamen, wenn die Spezies dies unterstützt"
+            },
+            "roleConfig": {
+                "name": "Rollenberechtigungen konfigurieren",
+                "hint": "Bestimme, welche Benutzerrollen den Namen-Generator verwenden dürfen",
+                "label": "Rollen konfigurieren"
+            },
+            "logLevel": {
+                "name": "Log Level",
+                "hint": "Bestimmt wie viele Konsolen-Meldungen angezeigt werden. Debug zeigt alle Meldungen, Error nur Fehler.",
+                "error": "Nur Fehler",
+                "warn": "Warnungen",
+                "info": "Informationen",
+                "debug": "Alle Details"
+            },
+            "availableSpecies": {
+                "name": "Verfügbare Spezies",
+                "hint": "Wähle welche Spezies im Generator verfügbar sein sollen"
+            },
+            "speciesConfig": {
+                "name": "Spezies verwalten",
+                "hint": "Konfiguriere welche Spezies verfügbar sein sollen",
+                "label": "Spezies konfigurieren"
+            },
+            "defaultView": {
+                "name": "Standard-Ansicht",
+                "hint": "Die Ansicht, die beim Öffnen des Namen-Generators automatisch ausgewählt wird",
+                "detailed": "Detailliert",
+                "simple": "Kompakt"
+            },
+            "generateButtonPlacement": {
+                "name": "Generieren-Button Position",
+                "hint": "Position des Generieren-Buttons in der Generator-App",
+                "legacy": "Klassisch (unter den Optionen)",
+                "floating": "Schwebend (am unteren Rand der Optionen)",
+                "result": "Ergebnisbereich (neben Kopieren-Button)"
+            },
+            "defaultNameCount": {
+                "name": "Standard-Anzahl Namen",
+                "hint": "Die Anzahl der Namen, die standardmäßig generiert werden sollen (1-20)"
+            },
+            "historyMaxEntries": {
+                "name": "Maximale History-Einträge",
+                "hint": "Die maximale Anzahl generierter Namen, die in der Historie gespeichert werden (10-200)"
+            },
+            "enableMetadata": {
+                "name": "Erweiterte Metadaten anzeigen",
+                "hint": "Zeigt zusätzliche Informationen wie Inhaber, Lage und Spezialitäten bei generierten Orten und Gebäuden an"
+            },
+            "nameClickAction": {
+                "Left": {
+                    "name": "Linksklick-Aktion",
+                    "hint": "Legt fest, was beim Linksklick auf einen Namen passiert."
+                },
+                "Right": {
+                    "name": "Rechtsklick-Aktion",
+                    "hint": "Legt fest, was beim Rechtsklick auf einen Namen passiert."
+                },
+                "clipboard": "Zwischenablage",
+                "chat": "Chat",
+                "both": "Chat und Zwischenablage",
+                "none": "Nichts"
+            },
+            "nameClickPostWhisper": {
+                "name": "Chat-Vertraulichkeit",
+                "hint": "Bestimmt die Sichtbarkeit der Chat-Nachricht beim Posten von Namen",
+                "inherit": "Aktuelle Stufe übernehmen",
+                "whisper": "Nur für GM sichtbar (WHISPER)",
+                "public": "Öffentlich (PUBLIC)"
+            },
+            "rememberSelections": {
+                "name": "Auswahlen merken",
+                "hint": "Speichert alle Formular-Auswahlen (Sprache, Spezies, Kategorie, Geschlechter, Komponenten, etc.) beim Schließen und stellt sie beim nächsten Öffnen wieder her"
+            },
+            "enableGenderColors": {
+                "name": "Geschlechter-Farben aktivieren",
+                "hint": "Zeigt generierte Namen farblich nach Geschlecht unterschieden an"
+            },
+            "genderColorsConfig": {
+                "name": "Geschlechter-Farben konfigurieren",
+                "hint": "Lege individuelle Farben für jedes Geschlecht fest",
+                "label": "Farben konfigurieren"
+            },
+            "enableEmergencyGenderColors": {
+                "name": "Emergency Geschlechter-Farben",
+                "hint": "Zeigt Emergency-Namen farblich nach Geschlecht unterschieden an"
+            },
+            "emergencyGenderColors": {
+                "name": "Emergency Geschlechter-Farben",
+                "hint": "Farbkonfiguration für jedes Geschlecht im Emergency Generator"
+            }
+        },
+        "// ===== GENDER COLORS CONFIG =====": "",
+        "genderColorsConfig": {
+            "title": "Geschlechter-Farben",
+            "enable": "Geschlechter-Farben aktivieren",
+            "description": "Wähle für jedes Geschlecht eine Akzentfarbe. Die Farbe wird dezent als Hintergrund-Gradient und Border-Akzent verwendet.",
+            "male": "Männlich",
+            "female": "Weiblich",
+            "nonbinary": "Nicht-binär",
+            "preview": "Vorschau",
+            "reset": "Zurücksetzen",
+            "save": "Speichern",
+            "cancel": "Abbrechen",
+            "saved": "Farben wurden gespeichert!"
+        },
+        "emergencyGenderColorsConfig": {
+            "sectionTitle": "Emergency Generator Farben",
+            "enable": "Geschlechter-Farben im Emergency Generator aktivieren",
+            "description": "Separate Farbeinstellungen für den Emergency Namen-Generator.",
+            "copyFromAbove": "Farben vom Hauptgenerator kopieren",
+            "copiedSuccess": "Farben vom Hauptgenerator übernommen"
+        },
+        "// ===== SPECIES CONFIG =====": "",
+        "speciesConfig": {
+            "title": "Spezies verwalten",
+            "description": "Die Spezies sind nach Namensordner gruppiert. Die Einstellung einer Spezies gilt für alle Ordner dieser Spielwelt.",
+            "search": "Suchen:",
+            "searchPlaceholder": "Spezies suchen...",
+            "enableAll": "Alle aktivieren",
+            "disableAll": "Alle deaktivieren",
+            "reset": "Zurücksetzen",
+            "coreSpecies": "Kern-Spezies",
+            "extensionSpecies": "Erweiterungs-Spezies",
+            "coreModule": "Kern-Modul",
+            "enableAllInModule": "Alle aktivieren",
+            "disableAllInModule": "Alle deaktivieren",
+            "noExtensions": "Keine Erweiterungs-Module mit zusätzlichen Spezies gefunden.",
+            "extensionHint": "Installiere Module mit zusätzlichen Spezies, um mehr Auswahl zu haben.",
+            "totalAvailable": "Verfügbare Spezies:",
+            "saved": "Spezies-Konfiguration gespeichert: {enabled}/{total} aktiviert",
+            "saveFailed": "Die Spezies-Einstellungen konnten nicht gespeichert werden.",
+            "save": "Speichern",
+            "cancel": "Abbrechen"
+        },
+        "// ===== ROLE CONFIG =====": "",
+        "roleConfig": {
+            "title": "Namen-Generator Rollenberechtigungen",
+            "description": "Wähle aus, welche Benutzerrollen den Namen-Generator verwenden dürfen. Benutzer ohne entsprechende Rolle sehen keine Namen-Generator Buttons und können die Chat-Befehle nicht verwenden.",
+            "allowedRoles": "Erlaubte Rollen:",
+            "save": "Speichern",
+            "reset": "Zurücksetzen",
+            "roles": {
+                "PLAYER": "Spieler",
+                "TRUSTED": "Vertrauensvoller Spieler",
+                "ASSISTANT": "Assistent",
+                "GAMEMASTER": "Spielleiter"
+            }
+        },
+        "// ===== PERMISSION CHANGE =====": "",
+        "permissionChange": {
+            "title": "Berechtigung geändert",
+            "content": "Deine Namen-Generator Berechtigung wurde vom Spielleiter geändert. Ein Reload der Seite ist erforderlich, damit die Änderungen wirksam werden.",
+            "reload": "Seite neu laden",
+            "later": "Später"
+        },
+        "// ===== EMERGENCY NAMES =====": "",
+        "emergency": {
+            "selectionHint": "Klick wählt einen Eintrag. Strg+Klick schaltet weitere Einträge an oder ab.",
+            "title": "Notfall NSC Namen",
+            "button": "Notfall NSC Namen",
+            "description": "Klicke auf einen Namen um ihn zu kopieren.",
+            "tooltip": "Schnelle NSC Namen für den Notfall",
+            "reroll": "Neue Namen",
+            "generating": "Generiere...",
+            "clickToCopy": "Links- und Rechtsklick folgen deinen Moduleinstellungen",
+            "nameCopied": "'{name}' kopiert!",
+            "openGenerator": "Namen-Generator öffnen",
+            "quickNames": "Schnelle NPC Namen",
+            "instructions": "Klicke auf einen Namen um ihn zu kopieren",
+            "noNames": "Keine Namen verfügbar",
+            "hint": "Namen basieren auf der aktuellen Foundry-Sprache",
+            "error": "Fehler beim Generieren der Namen",
+            "errorOpenGenerator": "Fehler beim Öffnen des Haupt-Generators",
+            "speciesFilter": "Spezies-Filter",
+            "searchSpecies": "Spezies suchen",
+            "searchFolks": "Volk oder Dialekt suchen",
+            "openError": "Notfall-NSC-Namen konnten nicht geöffnet werden.",
+            "speciesFilterExpanded": "Spezies auswählen",
+            "selectAll": "Alle auswählen",
+            "selectHumans": "Menschen",
+            "allSpeciesSelected": "Alle Spezies",
+            "minOneSpecies": "Mindestens eine Spezies muss ausgewählt sein"
+        },
+        "// ===== META DATA LABELS =====": "",
+        "meta": {
+            "owner": "Inhaber/in",
+            "location": "Lage",
+            "price": "Preis",
+            "specialization": "Spezialisierung",
+            "atmosphere": "Atmosphäre",
+            "clientele": "Klientel",
+            "features": "Besonderheiten",
+            "services": "Dienste",
+            "quality": "Qualität",
+            "size": "Größe",
+            "age": "Alter",
+            "type": "Art",
+            "description": "Beschreibung"
+        },
+        "// ===== HISTORY =====": "",
+        "history": {
+            "title": "Namen-Historie",
+            "open": "Historie öffnen",
+            "entries": "Einträge",
+            "empty": "Keine Namen in der Historie",
+            "empty-hint": "Generiere Namen in einer der Apps, um sie hier zu sehen.",
+            "already-empty": "Die Historie ist bereits leer",
+            "search-placeholder": "Namen durchsuchen...",
+            "select-all": "Alle auswählen",
+            "no-selection": "Keine Namen ausgewählt",
+            "click-to-copy": "Links- und Rechtsklick folgen deinen Moduleinstellungen",
+            "name-copied": "\"{name}\" wurde kopiert!",
+            "copied-selected": "{count} Namen kopiert",
+            "copied-all": "{count} Namen kopiert",
+            "clear": "Historie löschen",
+            "clear-title": "Historie löschen?",
+            "clear-confirm": "Möchtest du wirklich alle {count} Einträge aus der Historie löschen? Dies kann nicht rückgängig gemacht werden.",
+            "cleared": "Historie wurde gelöscht",
+            "export": "Exportieren",
+            "exported": "Historie als JSON exportiert",
+            "copy-selected": "Ausgewählte kopieren",
+            "copy-all": "Alle kopieren",
+            "help": "Klicke auf einen Namen zum Kopieren. Nutze Checkboxen für Mehrfachauswahl.",
+            "filter": {
+                "all": "Alle",
+                "generator": "Generator",
+                "picker": "Picker",
+                "emergency": "Notfall"
+            },
+            "source": {
+                "generator": "Generator",
+                "picker": "Picker",
+                "emergency": "Notfall"
+            },
+            "column": {
+                "name": "Name",
+                "species": "Spezies",
+                "category": "Kategorie",
+                "subcategory": "Unterkategorie",
+                "source": "Quelle",
+                "time": "Zeit"
+            },
+            "time": {
+                "just-now": "Gerade eben",
+                "minutes-ago": "vor {minutes} Min.",
+                "hours-ago": "vor {hours} Std."
+            }
+        },
+        "// ===== CONSOLE MESSAGES =====": "",
+        "console": {
+            "module-init": "Names Modul init",
+            "loading-index": "Lade Datenindex...",
+            "index-not-found": "index.json nicht gefunden, verwende Fallback",
+            "index-loaded": "Index geladen, {count} Dateien gefunden",
+            "index-error": "Fehler beim Laden der Index-Datei:",
+            "available-languages": "Verfügbare Sprachen:",
+            "available-species": "Verfügbare Spezies:",
+            "available-categories": "Verfügbare Kategorien:",
+            "file-unavailable": "{filename} nicht verfügbar ({status})",
+            "grammar-loaded": "Grammatik-Regeln geladen für {key}",
+            "file-loaded": "✓ {filename} ({count} Einträge)",
+            "file-failed": "✗ {filename} - {error}",
+            "no-data-found": "Keine Daten gefunden für {key}",
+            "no-gender-data": "Keine {gender} {category} gefunden für {key}",
+            "no-titles-found": "Keine {gender} Titel gefunden für {language}.{species}",
+            "component-generation-failed": "Konnte {component} nicht generieren:",
+            "generation-error": "Fehler beim Generieren:",
+            "name-setting-error": "Fehler beim Setzen des Namens:",
+            "clipboard-fallback": "Clipboard API nicht verfügbar, verwende Fallback"
+        },
+        "// ===== DETAILED ERROR MESSAGES =====": "",
+        "errors": {
+            "catalog": {
+                "empty": "Keine Namen in dieser Kategorie verfügbar",
+                "empty-hint": "Diese Kategorie enthält noch keine Namen. Versuche eine andere Kategorie oder Spezies.",
+                "no-match": "Keine Namen entsprechen deinen Filterkriterien",
+                "no-match-hint": "Entferne einige Filter oder wähle andere Optionen.",
+                "not-found": "Datenkatalog '{catalog}' nicht gefunden",
+                "missing-required": "Fehlende Datenkataloge: {catalogs}",
+                "no-distinct": "Konnte keine einzigartigen Namen nach {attempts} Versuchen finden",
+                "no-distinct-hint": "Es sind nicht genug unterschiedliche Namen verfügbar. Versuche weniger Namen auf einmal zu generieren."
+            },
+            "package": {
+                "not-found": "Namensdaten für {species} in {language} nicht verfügbar",
+                "not-found-hint": "Diese Kombination aus Spezies und Sprache ist derzeit nicht verfügbar.",
+                "invalid-format": "Ungültiges Datenformat: {format}",
+                "missing-data": "Erforderliche Namensdaten fehlen"
+            },
+            "recipe": {
+                "not-found": "Rezept '{recipe}' nicht gefunden",
+                "not-found-hint": "Diese Namensvorlage ist nicht verfügbar. Versuche eine andere Option.",
+                "invalid-json": "Ungültiges Rezept-Format",
+                "invalid-json-hint": "Die Rezeptdefinition enthält Fehler. Überprüfe die Syntax und versuche es erneut.",
+                "missing": "Mindestens ein Rezept muss angegeben werden",
+                "execution-failed": "Fehler beim Generieren des Namens mit Vorlage",
+                "execution-failed-hint": "Es gab ein Problem bei der Namensgenerierung. Versuche es erneut oder wähle eine andere Vorlage."
+            },
+            "generation": {
+                "failed": "Namen konnten nicht generiert werden",
+                "failed-hint": "Bitte überprüfe deine Einstellungen und versuche es erneut.",
+                "partial": "Nur {count} von {requested} Namen konnten generiert werden",
+                "partial-hint": "Nicht genug einzigartige Namen verfügbar. Versuche weniger Namen zu generieren.",
+                "no-components": "Keine Namenskomponenten konnten generiert werden",
+                "no-components-hint": "Bitte wähle mindestens eine Komponente (Vorname, Nachname, etc.) und versuche es erneut.",
+                "species-unavailable": "Spezies '{species}' nicht verfügbar für {language}",
+                "unsupported-gender": "Geschlecht '{gender}' wird nicht unterstützt",
+                "no-subcategories": "Keine Unterkategorien für diese Auswahl verfügbar",
+                "no-data": "Keine Daten für {subcategory} verfügbar",
+                "template-failed": "Vorlage fehlt benötigte Komponenten: {components}"
+            },
+            "selection": {
+                "select-language-species": "Bitte wähle sowohl Sprache als auch Spezies",
+                "select-components": "Bitte wähle mindestens eine Namenskomponente",
+                "select-category": "Bitte wähle eine Kategorie"
+            },
+            "api": {
+                "invalid-language": "Ungültige Sprache: '{language}'",
+                "invalid-language-hint": "Verfügbare Sprachen: {available}",
+                "invalid-folk": "Ungültiges Volk / Dialekt: {folk}. Verfügbar: {available}",
+                "invalid-species": "Ungültige Spezies: '{species}'",
+                "invalid-species-hint": "Verfügbare Spezies: {available}",
+                "invalid-gender": "Ungültiges Geschlecht: '{gender}'",
+                "invalid-gender-hint": "Verfügbare Geschlechter: {available}",
+                "invalid-components": "Ungültige Namenskomponenten: {components}",
+                "invalid-components-hint": "Komponenten müssen gültige Namensbestandteile sein (z.B. 'firstname', 'surname', 'title')",
+                "invalid-format": "Ungültiges Format: '{format}'",
+                "invalid-format-hint": "Format muss eine gültige Namensvorlage sein",
+                "invalid-count": "Ungültige Anzahl: {count}",
+                "invalid-count-hint": "Anzahl muss eine Zahl zwischen 1 und 100 sein",
+                "invalid-package-code": "Ungültiger Paketcode: '{code}'",
+                "invalid-package-code-hint": "Paketcode muss das Format 'sprache.spezies' haben (z.B. 'de.human')",
+                "invalid-catalog": "Ungültiger Katalog: '{catalog}'",
+                "invalid-catalog-hint": "Katalog muss ein gültiger Datenkatalog-Bezeichner sein",
+                "invalid-tags": "Ungültige Tags: {tags}",
+                "invalid-tags-hint": "Tags müssen als Array von Strings angegeben werden",
+                "missing-required-param": "Fehlender erforderlicher Parameter: '{param}'",
+                "module-not-ready": "Modul ist noch nicht bereit",
+                "module-not-ready-hint": "Der Namen-Generator wird noch initialisiert. Bitte warte einen Moment und versuche es erneut."
+            }
+        }
+    }
+}

@@ -1,0 +1,3416 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_gjalsker"
+  },
+  "folks": {
+    "dsa_gjalsker": {
+      "de": "Gjalsker"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aesa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aesa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andraga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Andraga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aruleyd"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aruleyd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bebann"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bebann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "BlOtlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "B!Ot(u)lind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "BlOtulind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "B!Ot(u)lind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borrgach"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borrgach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brucha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brucha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caltha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caltha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cirnach"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cirnach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corrja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Corrja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dairdra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dairdra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dundana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dundana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunyabra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dunyabra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durrcha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Durrcha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eirnid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eirni(r)d"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eirnird"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eirni(r)d"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frunira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frunira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Froya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Froya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gardrha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gardrha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gharya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gharya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gjayka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gjayka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grainne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grainne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griadhra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griadhra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimheyd"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grimheyd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griwer"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griwer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hachwa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hachwa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hagwa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hagwa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harrwa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Harrwa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "I-iasda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "I-iasda(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "I-iasdar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "I-iasda(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hiltli"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hiltli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalbeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjalbeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjurrgat"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjurrgat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hulgä"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hulgä"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifnar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifnar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifrunna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifrunna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irdath"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irdath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irfraid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irfraid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keirnath"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Keirnath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lurga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lurga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madhreth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madhreth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Margraidh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Margraidh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marthai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marthai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marrwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marrwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marzagh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marzagh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Megrim"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Megrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Milbeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Milbeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miharra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Miharra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moirya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Moirya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mordag"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mordag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morrga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morrga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murraya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Murraya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oighred"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oighred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rachnaid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rachnaid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saryja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Saryja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Savai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Savai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sidheag"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sidheag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shindarr"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shindarr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shinnath"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shinnath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Skrayana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Skrayana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sorcha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sorcha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorhalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thorhalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thorra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thron"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thron(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Throna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thron(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uthra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uthra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yrrwa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yrrwa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yuchgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yuchgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yurrgira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yurrgira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ywen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ywen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zurakka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zurakka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anargh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anargh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anchas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anchas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Artach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Artach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balfoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Balfoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bartakh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bartakh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barwad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Barwad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bearach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bearach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bradruch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bradruch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braighdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Braighdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branchan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Branchan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branduch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Branduch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Breac"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Breac"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brein"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caerfynh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Caerfynh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cainnoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cainnoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cammru"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cammru(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cammrur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cammru(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cianu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cianu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cormach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cormach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daragh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Daragh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Derwech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Derwech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Druan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Druan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donnachadh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Donnachadh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dundoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dundoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Etzel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Etzel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnwär"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firnwär"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Friedu(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Friedu(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gabran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gabran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gaschnig"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gaschnig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gedwed"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gedwed"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hagwar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hagwar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haru"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haru"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harveg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harveg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalldur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjalldur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifrunndoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ifrunndoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Islogh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Islogh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kazan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kazan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lannach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lannach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lurasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lurasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madadhskoth"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madadhskoth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madhru"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madhru"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marzagh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marzagh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meku"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Meku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mjesgold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mjesgold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morghinach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morghinach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morved"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morved"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murchad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Murchad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murdoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Murdoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ohdru"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ohdru"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orunu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orunu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Partach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Partach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rastar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rastar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roslagh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Roslagh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siegmoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Siegmoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Struan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Struan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strunlog"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Strunlog(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strunlogh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Strunlog(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tormud"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tormud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turdoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Turdoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsharbak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsharbak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulraigh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulraigh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wartech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wartech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wladuch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wladuch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wuran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wuran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yahrrad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yahrrad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yarrodh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yarrodh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yorged"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yorged"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yuchdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yuchdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yurrgold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yurrgold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrudh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Alrudh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dhartaech"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Dhartaech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyrgach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Lyrgach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mortakh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Mortakh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niellyn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Niellyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rayyadh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Rayyadh (Ur-Haeradi)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ur-Haeradi"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Rayyadh (Ur-Haeradi)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ArryachMur"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "ArryachMur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Benbhälur"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Benbhälur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Benskoth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Benskoth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cregg-Yolir"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Cregg-Yolir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ishtar-Barr"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Ishtar-Barr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oshthar-Sloch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gjalsker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 19,
+              "list": "Sippennamen der Gjalsker",
+              "sourceForm": "Oshthar-Sloch (weitere Haeradi)"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_gjalsker_name_male",
+      "displayName": {
+        "de": "Gjalsker: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_gjalsker_name_female",
+      "displayName": {
+        "de": "Gjalsker: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        19
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

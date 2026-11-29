@@ -1,0 +1,280 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_zyklopeninseln"
+  },
+  "folks": {
+    "dsa_zyklopeninseln": {
+      "de": "Zyklopeninseln"
+    }
+  },
+  "catalogs": {
+    "settlements": {
+      "displayName": {
+        "de": "Ortsnamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aryios"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Aryios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Athyros"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Athyros"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ayodon"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Ayodon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balträa"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Balträa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferein"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Ferein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garen"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Garen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laryios"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Laryios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lyios"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Lyios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mura"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Mura"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Palakar"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Palakar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Putras"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Ortsnamen",
+              "sourceForm": "Putras"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_zyklopeninseln_settlements",
+      "displayName": {
+        "de": "Zyklopeninseln: Ortsnamen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "settlements",
+            "where": {
+              "tags": [
+                "settlements"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        70
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

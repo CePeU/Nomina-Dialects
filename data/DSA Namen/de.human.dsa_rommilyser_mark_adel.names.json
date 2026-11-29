@@ -1,0 +1,2001 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_rommilyser_mark_adel"
+  },
+  "folks": {
+    "dsa_rommilyser_mark_adel": {
+      "de": "Mittelreich: Rommilyser Mark – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Baernfarn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Baernfarn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bregelsaum"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Bregelsaum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darpatstrom"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Darpatstrom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dergelbrück"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Dergelbrück"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlenfang"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Erlenfang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunslicht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Firunslicht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gernatfurten"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Gernatfurten"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mersingen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Mersingen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Natternfurt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Natternfurt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Natterwacht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Natterwacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ochs"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Ochs"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ochsenwasser"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Ochsenwasser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ockenheld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Ockenheld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oppstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Oppstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabenmund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Rabenmund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rosshagen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Rosshagen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturmfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Sturmfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darpatia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Darpatia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diethlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Diethlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fredegard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fr(i)edegard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedegard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fr(i)edegard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedegunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Friedegunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedhilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Friedhilde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedrieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Friedrieke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fromute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fro(h)mute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frohmute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fro(h)mute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gänsegard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gänsegard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gansela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gansela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ganselda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ganselda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gänselind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gänselind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gänselinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gänselind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gansje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gansje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdtraut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdtraut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdfrieda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdfrieda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdwiga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdwiga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdwinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herdwinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herzlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herzlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hildegund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hildegund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hildelind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hildelind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ismena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ismena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lindegard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lindegard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svelinya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svelinya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swantje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swantje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviata"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviata"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trautgund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trautgund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trautgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trautgund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treuleude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Treuleude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldtraute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Waldtraute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Answin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Answin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barnhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Barnhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Buchlieb"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Buchlieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cordovan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cordovan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Egilmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Egilmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Friedbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedebald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Friedebald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedebrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Friedebrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedeman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Friedeman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Friedensreich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Friedensreich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frieder"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frieder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gansbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gansbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gänsebald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gänsebald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gänsebrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gänsebrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gansefred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gansefred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gansel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gansel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gansrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gansrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geldor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Geldor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerindor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerindor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hagen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hagen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herdfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herdin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herdmann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herdmann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isegrein"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Isegrein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lindebrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lindebrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ludeger"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ludeger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oldewin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oldewin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Randolph"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Randolph"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Redenhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Redenhardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siegmann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Siegmann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traudemar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traudemar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trautmann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trautmann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trautmund"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trautmund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviahold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traviahold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travidan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travidan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treubert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rommilyser_mark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Treubert"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_rommilyser_mark_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Rommilyser Mark – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_rommilyser_mark_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Rommilyser Mark – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        41
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

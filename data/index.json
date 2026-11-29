@@ -1,0 +1,1516 @@
+{
+  "format": "4.0.0",
+  "version": "1.0.0",
+  "locales": {
+    "default": "en",
+    "fallbacks": {
+      "en": [
+        "de"
+      ],
+      "de": [
+        "en"
+      ]
+    }
+  },
+  "species": {
+    "aasimar": {
+      "en": "Aasimar",
+      "de": "Aasimar"
+    },
+    "dragonborn": {
+      "en": "Dragonborn",
+      "de": "Drachengeborene"
+    },
+    "dwarf": {
+      "en": "Dwarves",
+      "de": "Zwerge"
+    },
+    "elf": {
+      "en": "Elves",
+      "de": "Elfen"
+    },
+    "gnome": {
+      "en": "Gnomes",
+      "de": "Gnome"
+    },
+    "halfling": {
+      "en": "Halflings",
+      "de": "Halblinge"
+    },
+    "human": {
+      "en": "Humans",
+      "de": "Humans"
+    },
+    "tiefling": {
+      "en": "Tieflings",
+      "de": "Tieflinge"
+    },
+    "orc": {
+      "en": "Orcs",
+      "de": "Orks"
+    },
+    "goblin": {
+      "en": "Goblins",
+      "de": "Goblins"
+    }
+  },
+  "packages": [
+    {
+      "species": "aasimar",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.aasimar.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.aasimar.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "aasimar",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.aasimar.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.aasimar.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "aasimar",
+      "category": "nonbinary",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.aasimar.nonbinary.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.aasimar.nonbinary.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "aasimar",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.aasimar.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.aasimar.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "aasimar",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.aasimar.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.aasimar.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "aasimar",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.aasimar.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.aasimar.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "aasimar",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.aasimar.titles.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.aasimar.titles.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dragonborn",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dragonborn.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dragonborn.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dragonborn",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dragonborn.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dragonborn.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dragonborn",
+      "category": "nonbinary",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dragonborn.nonbinary.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dragonborn.nonbinary.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dragonborn",
+      "category": "names",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dragonborn.names.json",
+          "language": "de",
+          "enabled": false
+        },
+        {
+          "path": "modules/nomina-names/data/en.dragonborn.names.json",
+          "language": "en",
+          "enabled": false
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dragonborn",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dragonborn.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dragonborn.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dragonborn",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dragonborn.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dragonborn.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dragonborn",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dragonborn.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dragonborn.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dragonborn",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dragonborn.titles.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dwarf.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dwarf.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "nonbinary",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.nonbinary.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dwarf.nonbinary.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "names",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.names.json",
+          "language": "de",
+          "enabled": false
+        },
+        {
+          "path": "modules/nomina-names/data/en.dwarf.names.json",
+          "language": "en",
+          "enabled": false
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dwarf.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dwarf.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dwarf.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "breweries",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.breweries.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.dwarf.breweries.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "dwarf",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.dwarf.titles.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "books",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.books.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.elf.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.elf.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "nonbinary",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.nonbinary.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.elf.nonbinary.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "names",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.names.json",
+          "language": "de",
+          "enabled": false
+        },
+        {
+          "path": "modules/nomina-names/data/en.elf.names.json",
+          "language": "en",
+          "enabled": false
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.elf.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.elf.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "ships",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.ships.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "shops",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.shops.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.elf.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "taverns",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.taverns.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "elf",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.elf.titles.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "gnome",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.gnome.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.gnome.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "gnome",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.gnome.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.gnome.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "gnome",
+      "category": "nonbinary",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/en.gnome.nonbinary.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "gnome",
+      "category": "accidents",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.gnome.accidents.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.gnome.accidents.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "gnome",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.gnome.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.gnome.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "gnome",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.gnome.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.gnome.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "gnome",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.gnome.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.gnome.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "gnome",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.gnome.titles.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.halfling.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.halfling.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.halfling.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.halfling.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "nonbinary",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/en.halfling.nonbinary.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "names",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.halfling.names.json",
+          "language": "de",
+          "enabled": false
+        },
+        {
+          "path": "modules/nomina-names/data/en.halfling.names.json",
+          "language": "en",
+          "enabled": false
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.halfling.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.halfling.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.halfling.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.halfling.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.halfling.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.halfling.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "taverns",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.halfling.taverns.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.halfling.taverns.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "halfling",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.halfling.titles.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "books",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.books.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.books.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.names.json",
+          "language": "de",
+          "enabled": false
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.names.json",
+          "language": "en",
+          "enabled": false
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.titles.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "nonbinary",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.nonbinary.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.nonbinary.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "ships",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.ships.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.ships.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "shops",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.shops.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.shops.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "recipes",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.recipes.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.recipes.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "taverns",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.taverns.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.human.taverns.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "pets",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/human.pets.json",
+          "language": "de",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "tiefling",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.tiefling.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.tiefling.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "tiefling",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.tiefling.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.tiefling.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "tiefling",
+      "category": "names",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.tiefling.names.json",
+          "language": "de",
+          "enabled": false
+        },
+        {
+          "path": "modules/nomina-names/data/en.tiefling.names.json",
+          "language": "en",
+          "enabled": false
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "tiefling",
+      "category": "nonbinary",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/en.tiefling.nonbinary.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "tiefling",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.tiefling.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.tiefling.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "tiefling",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.tiefling.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.tiefling.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "tiefling",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.tiefling.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.tiefling.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "tiefling",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.tiefling.titles.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.tiefling.titles.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "orc",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.orc.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.orc.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "orc",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.orc.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.orc.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "orc",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.orc.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.orc.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "orc",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.orc.titles.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.orc.titles.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "orc",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.orc.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.orc.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "orc",
+      "category": "procedural",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.orc.procedural.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.orc.procedural.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "orc",
+      "category": "settlements",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.orc.settlements.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.orc.settlements.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "goblin",
+      "category": "male",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.goblin.male.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.goblin.male.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "goblin",
+      "category": "female",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.goblin.female.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.goblin.female.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "goblin",
+      "category": "surnames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.goblin.surnames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.goblin.surnames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "goblin",
+      "category": "titles",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.goblin.titles.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.goblin.titles.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "goblin",
+      "category": "procedural",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/en.goblin.procedural.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "goblin",
+      "category": "nicknames",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.goblin.nicknames.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.goblin.nicknames.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "goblin",
+      "category": "recipes",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.goblin.recipes.json",
+          "language": "de",
+          "enabled": true
+        },
+        {
+          "path": "modules/nomina-names/data/en.goblin.recipes.json",
+          "language": "en",
+          "enabled": true
+        }
+      ],
+      "folk": "default"
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "garetien",
+      "files": [
+        {
+          "path": "modules/nomina-names/data/de.human.garetien.names.json",
+          "language": "de",
+          "folk": "garetien",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "folks": {
+    "default": {
+      "de": "Standard",
+      "en": "Standard"
+    }
+  }
+}

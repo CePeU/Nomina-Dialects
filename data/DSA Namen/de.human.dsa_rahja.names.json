@@ -1,0 +1,1734 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_rahja"
+  },
+  "folks": {
+    "dsa_rahja": {
+      "de": "Zwölfgötternamen: Rahja"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Rahjabeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjabeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjadane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadee"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjadee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjades"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjades"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjadette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjadine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjadis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjagunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjagunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjaina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjaina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalanthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalanthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjaliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalind(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalinda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalind(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjaline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjaline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalynn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalynn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjamanda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjamand(r)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjamandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjamand(r)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjamena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjamena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjanda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjanda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjanira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjanira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjanne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjanne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjanthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjanthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjaphanie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjaphanie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjar(r)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjarra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjar(r)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjasmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjasmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjatreu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjatreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjienne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjienne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjin(d)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjinda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjin(d)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahyatis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahyatis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rajanilla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "• Rajanilla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rashalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ras(c)halia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raschalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ras(c)halia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raschanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raschanna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rayawen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rayawen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reshalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Reshalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sarahjanja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sarahjanja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjacomo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjacomo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjadan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjadin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjado"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjado"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalieb"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjalieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjalyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjamir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjamir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjamiro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjamiro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjamo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjamo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjandrei"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjandrei"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjanides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjanides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjanios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjanios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjannek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjannek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjannes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjannes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjanor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjanor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjaromir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjaromir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjarro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjarro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjasco"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjasco"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjatreu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjatreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjazar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjazar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjesus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjesus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjiano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjiano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjiv"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjiv"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjoscha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rahjoscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rayad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rahja",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (!11)",
+              "sourceForm": "Rayad"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_rahja_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Rahja: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_rahja_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Rahja: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        75
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

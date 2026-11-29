@@ -1,0 +1,32 @@
+<section>
+  <p>{{localize "nominaDialects.sceneConfig.hint"}}</p>
+  <!-- Configure the generator and emergency name buttons in the toolbars. -->
+  <p data-settings-issue role="alert">{{Issue}}</p>
+  <label class="nn-scene-check"><input name="Enabled" type="checkbox" {{#if Values.Enabled}}checked{{/if}}>{{localize "nominaDialects.settings.showInTokenControls.name"}}</label>
+  <!-- Show button in scene controls -->
+  <label>{{localize "nominaDialects.settings.sceneControlPlacement.name"}}
+    <!-- Nomina icon placement -->
+    <select name="Placement">
+      <option value="sub" {{#if (eq Values.Placement "sub")}}selected{{/if}}>{{localize "nominaDialects.settings.sceneControlPlacement.sub"}}</option>
+      <!-- Tool in an existing group -->
+      <option value="main" {{#if (eq Values.Placement "main")}}selected{{/if}}>{{localize "nominaDialects.settings.sceneControlPlacement.main"}}</option>
+      <!-- Main control -->
+      <option value="main-sub" {{#if (eq Values.Placement "main-sub")}}selected{{/if}}>{{localize "nominaDialects.settings.sceneControlPlacement.mainSub"}}</option>
+      <!-- Main control with submenu -->
+    </select>
+  </label>
+  <label>{{localize "nominaDialects.settings.sceneControlParent.name"}}<input name="Parent" value="{{Values.Parent}}"></label>
+  <!-- Tool group -->
+  <p class="nn-wizard-help">{{localize "nominaDialects.settings.sceneControlParent.hint"}}</p>
+  <!-- Group ID. If unavailable, Nomina appears as a main control. -->
+  <label>{{localize "nominaDialects.settings.sceneControlOrder.name"}}<input name="Order" type="number" step="1" value="{{Values.Order}}" required></label>
+  <!-- Position -->
+  <p class="nn-wizard-help">{{localize "nominaDialects.settings.sceneControlOrder.hint"}}</p>
+  <!-- 0 = first, 1 = second, -1 = last. -->
+  <label class="nn-scene-check"><input name="Emergencyleft" type="checkbox" {{#if Values.Emergencyleft}}checked{{/if}}>{{localize "nominaDialects.settings.showEmergencySceneButton.name"}}</label>
+  <!-- Show emergency names in the left toolbar -->
+  <label class="nn-scene-check"><input name="Emergencyright" type="checkbox" {{#if Values.Emergencyright}}checked{{/if}}>{{localize "nominaDialects.settings.showEmergencySidebarButton.name"}}</label>
+  <!-- Show emergency names in the right toolbar -->
+  <button type="button" data-action="saveSettings" {{#if Busy}}disabled{{/if}}>{{localize "nominaDialects.sceneConfig.save"}}</button>
+  <!-- Save -->
+</section>

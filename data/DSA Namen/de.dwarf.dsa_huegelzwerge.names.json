@@ -1,0 +1,4584 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "dwarf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Zwerge (DSA)"
+    },
+    "folk": "dsa_huegelzwerge"
+  },
+  "folks": {
+    "dsa_huegelzwerge": {
+      "de": "Hügelzwerge"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Angroschlob"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Angrosch(s)lob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angroschslob"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Angrosch(s)lob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Apfelhalm"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Apfelhalm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beutelsaum"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Beutelsaum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bösfold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Bösfold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Breitenklein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Breitenklein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Breitpfann"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Breitpfann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dumpfbrodt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Dumpfbrodt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenbart"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Eisenbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenhütt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Eisenhütt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenpfann"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Eisenpfann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flinkfuß"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Flinkfuß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Funkenflug"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Funkenflug"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glimmherd"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Glimmherd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grambax"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Grambax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimsbart"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Grimsbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grumling"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Grumling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hopfenwart"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Hopfenwart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hüglinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Hüglinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klappertopf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Klappertopf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kleinenbreit"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Kleinenbreit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Köchelbart"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Köchelbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kupferblatt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Kupferblatt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Labkraudt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Labkraudt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meckerhas"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Meckerhas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sandsteiner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Sandsteiner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sauerklos"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Sauerklos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmiedefreund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Schmiedefreund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schotterkies"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Schotterkies"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siebenrüb"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Siebenrüb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silberhaar"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Silberhaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sirbensack"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Sirbensack"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sternhagel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Sternhagel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wackerstrunk"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Wackerstrunk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zwiebelbock"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Sippennamen der Hügelzwerge",
+              "sourceForm": "Zwiebelbock"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Agescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aghira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aghira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agrescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Agrescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angraxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Angraxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Angrella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Angrescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Argloscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Argloscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aurescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aurescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borgime"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borgime"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Branda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Curima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Curima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darischa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Darisch(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darischna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Darisch(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diamante"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Diamante"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Draxnescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Draxnescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Durga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dwarmasche"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dwarmasche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elnaxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elnaxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferrascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ferrascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gandla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gandla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gandrescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gandrescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Garxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grischka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grischka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gubara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gubara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hogescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hogescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ibra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ibra(scha)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ibrascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ibra(scha)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilgrimma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilgrimma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingrala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingrascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irasch(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iraschna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irasch(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irgascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irgascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jandrascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jandrascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lavascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lavascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lorescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Malmascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Malmascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mogdascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mogdascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muraxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Muraxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Narescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norgalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Norgalda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogelne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ogelne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ombroscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ombroscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raraxe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raraxe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rogoscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rogoscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roschka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Roschka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salgrima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Salgrima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saphira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Saphira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schatoscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Schatoscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sorscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sorscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taloscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Taloscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Theruka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Theruka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torgima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "T(h)orgima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorgima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "T(h)orgima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "T(h)urescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thurescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "T(h)urescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tortoscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tortoscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Turda(scha)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turdascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Turda(scha)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turmaline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Turmaline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugrilne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ugrilne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Varnascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Varnascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xorda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xorda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zarescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zarescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adamantosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adamantosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Agam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albrax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Albrax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ambrosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ambrosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andrasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Andrasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angrax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arbosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arbosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardorag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardorag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arombolosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arombolosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arthag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arthag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Auralm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Auralm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aurelosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aurelosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ballasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ballasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bolrosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bolrosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brimosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brimosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cendrasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cendrasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cobaltosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cobaltosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drogosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Drogosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duglim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Duglim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dungobalosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dungobalosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duratosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Duratosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dwarusch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dwarusch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eratosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eratosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fergolosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fergolosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferolax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ferolax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fobosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fobosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Forrax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Forrax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gandrasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gandrasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gantrak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gantrak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gramosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gramosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greifax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grubosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grubosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gundar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gundar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gurthar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gurthar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hangor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hangor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harmalosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harmalosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Himbi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Himbi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ibralosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ibralosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingramosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingramosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jandrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jandrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalamox"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kalamox"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kirgam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kirgam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korgrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korgrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kurax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kurax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marnax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marnax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mokel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mokel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muragolosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Muragolosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Narax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nortgram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nortgram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nugrod"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nugrod"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Obolosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Obolosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ombrosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ombrosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ordamon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ordamon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pogolosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pogolosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rambosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rambosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roglom"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Roglom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rugrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rugrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sogrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sogrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sordolax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sordolax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Surgosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Surgosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torgrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "T(h)orgrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorgrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "T(h)orgrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tlutasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tlutasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tordim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tordim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Turim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuwar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tuwar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vargasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vargasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Worgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Worgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Worhak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Worhak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xandresch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xandresch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xenos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xenos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xerbosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xerbosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xoldarim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xoldarim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xotosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xotosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bierschlucker"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Bierschlucker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donnerhau"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Donnerhau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donnerstein"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Donnerstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doppelaxt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Doppelaxt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drachenfeuer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Drachenfeuer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drachenglut"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Drachenglut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drachenjäger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Drachenjäger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drachenschreck"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Drachenschreck"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eidbrecher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Eidbrecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenbart"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Eisenbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenfaust"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Eisenfaust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenfinder"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Eisenfinder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenruf"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Eisenruf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenschlag"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Eisenschlag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenschmelzer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Eisenschmelzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfenfreund"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Elfenfreund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erzbrecher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Erzbrecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Felsenschulter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Felsenschulter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Felsspalter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Felsspalter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feuerbart"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Feuerbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flammenseher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Flammenseher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flinkfinger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Flinkfinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Funkenschläger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Funkenschläger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gemmenschneider"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Gemmenschneider"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gluttrinker"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Gluttrinker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldhand"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Goldhand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hammerschlag"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Hammerschlag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkhasser"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Orkhasser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Runendeuter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Runendeuter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlagtreu"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Schlagtreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmiedetreu"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Schmiedetreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silberhelm"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Silberhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stahlblut"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Stahlblut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinhau"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Steinhau(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinhaut"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Steinhau(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinspalter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_huegelzwerge"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 88,
+              "list": "Beinamen",
+              "sourceForm": "Steinspalter"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_huegelzwerge_name_male",
+      "displayName": {
+        "de": "Hügelzwerge: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_huegelzwerge_name_female",
+      "displayName": {
+        "de": "Hügelzwerge: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        88
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

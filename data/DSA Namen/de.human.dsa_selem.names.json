@@ -1,0 +1,2860 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_selem"
+  },
+  "folks": {
+    "dsa_selem": {
+      "de": "Selem"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Chli'Bah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chli'Bah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daszzareth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daszzareth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emerensziha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Emerensziha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erszz'Beth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erszz'Beth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esmalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esmalda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "E'Zshila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "E'Zshila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ezzmerald'ha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ezzmerald'ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferusz'Han"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ferusz'Han"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heyeszhan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heyeszhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Liantha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "H'Liantha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Inarezzh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Inarezzh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Izz'Hmelde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Izz'Hmelde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jezz'Hbella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jezz'Hbella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "K'horraszzón"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "K'horraszzón"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ks'Antilha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ks'Antilha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ks'Imena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ks'Imena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'Hiban"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "M'Hiban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'Lhbeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "M'Lhbeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'Rszhan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "M'Rszhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'Bra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "N'Bra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'Hma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "N'Hma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'han"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "N'han"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'Sliha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "N'Sliha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'Zzmeya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "N'Zzmeya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oncha'Bth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oncha'Bth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "P'Rrishan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "P'Rrishan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "P'Rrizzl"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "P'Rrizzl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rach'Hjadezz"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rach'Hjadezz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhnah'ban"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhnah'ban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'Shmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "R'Shmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sh'hane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sh'hane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Hanja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Hanja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Harssad"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Harssad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sh'Hazzadra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sh'Hazzadra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szajidah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Szajidah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szaranya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Szaranya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szarjabhan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Szarjabhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "SzefHira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "SzefHira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Hbra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Hbra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szhenny"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Szhenny"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Herizzeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Herizzeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Heydan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Heydan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Hlibeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Hlibeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Hlime"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Hlime"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Huhelja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Huhelja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Hulam"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Hulam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sz'Mirhija"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sz'Mirhija"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szilla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Szilla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tomasszina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tomasszina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Veszsandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Veszsandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yeszhinna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yeszhinna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yezzemin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yezzemin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Z'Llhamin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Z'Llhamin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzhalines"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zzhalines"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzhephirina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zzhephirina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzheradiha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zzheradiha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zz'Hiban"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zz'Hiban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzhar'Hrabellha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zzhar'Hrabellha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zz'Hrabeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zz'Hrabeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "G'Hshev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "G'Hshev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghulsev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ghuls(h)ev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghulshev"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ghuls(h)ev"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hach'Nhbah"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hach'Nhbah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Azzrabal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "H'Azzrabal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'rmanoszza"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "H'rmanoszza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hszinthiego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hszinthiego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Je'Hsszafer"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Je'Hsszafer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kazsim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kazsim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Khrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "K'Shban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "K'Shban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ks'henofero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ks'henofero"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'Hdul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "M'Hdul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'Hkkadin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "M'Hkkadin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'Hmud"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "M'Hmud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'Hnach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "M'Hnach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'Hrabal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "M'Hrabal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "M'lekh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "M'lekh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meszz'Hek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Meszz'Hek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "N'Hapreszza"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "N'Hapreszza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naszirh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Naszirh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naszzr'Heddin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Naszzr'Heddin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neb'Hath"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Neb'Hath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neszt'hario"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Neszt'hario"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nezz'Haet"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nezz'Haet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Om'Hrr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Om'Hrr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pak'Hizzal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pak'Hizzal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "P'Hzorro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "P'Hzorro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prh'man"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Prh'man"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rafisz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rafisz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raszman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raszman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raszt'Fan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raszt'Fan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'Ban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "R'Ban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'Chan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "R'Chan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rezzan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rezzan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'Hal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "R'Hal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'Hayad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "R'Hayad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'Hukeyf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "R'Hukeyf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "R'Shim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "R'Shim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szahid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szahid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szahil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szahil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szalpico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szalpico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szedhef"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szedhef"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szelhim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szelhim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szhaiman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szhaiman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szimodo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szimodo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szulhaman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Szulhaman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yelmisz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yelmisz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yuszufh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yuszufh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Z'Hal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Z'Hal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Z'Hir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Z'Hir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Z'hurberan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Z'hurberan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Z'lhamid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Z'lhamid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zz'chabn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zz'chabn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zzandrho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zzandrho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Azzar"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "al'Azzar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Chadim"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "al'Chadim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Uruch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "al'Uruch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Delassa"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Delassa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Denaresz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Denaresz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hassanesz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Hassanesz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harlamuq"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Harlamuq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Lem"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "H'Lem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khajszir"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Khajszir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Musten'Cha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Musten'Cha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Razzim"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Razzim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sayaladam"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Sayaladam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shr'szar"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Shr'szar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szaguaro"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Szaguaro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szelemati"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Szelemati(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Szelematih"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Szelemati(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zeszhayad"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Zeszhayad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zurshazs"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_selem"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Familiennamen",
+              "sourceForm": "Zurshazs"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_selem_name_male",
+      "displayName": {
+        "de": "Selem: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_selem_name_female",
+      "displayName": {
+        "de": "Selem: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        52
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

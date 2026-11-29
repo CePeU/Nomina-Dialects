@@ -1,0 +1,4832 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_kosch"
+  },
+  "folks": {
+    "dsa_kosch": {
+      "de": "Mittelreich: Kosch"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Algarte"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Algarte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alvide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alvide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anglinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Anglinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Angunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bachede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bachede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balbine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Balbine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Barine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birsel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Birsel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belisa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belisa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boltsa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boltsa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Celissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Celissa (Cella)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Celissa (Cella)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doride"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Doride"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firuna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firuna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gidiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gidiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunelde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunelde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hamwiede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hamwiede (Hamme oder Wiede)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hamme"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hamwiede (Hamme oder Wiede)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wiede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hamwiede (Hamme oder Wiede)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Harika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnia (Firnia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnia (Firnia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrimma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingrimma (Grimma)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingrimma (Grimma)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Iralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jadwine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jadwine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Janne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Janne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jasina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jasina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Josmene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Josmene (Jossele)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jossele"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Josmene (Jossele)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lorine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Losiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Losiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Matissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Matissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mechtessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mechtessa (Mechte)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mechte"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mechtessa (Mechte)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morena (Mora)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morena (Mora)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nale"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nale"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Neralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niam"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Niam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Padora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Padora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Palina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Palina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perdita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perdita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Selissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sephira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sephira (Sepha)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sepha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sephira (Sepha)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalessia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thalessia (Thalia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thalessia (Thalia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travine (Trave)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trave"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travine (Trave)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulmia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Utsinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "utsinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vieska"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vieska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Winelda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Winelda (Nelda)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nelda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Winelda (Nelda)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zekla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zekla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al(e)rich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alerich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al(e)rich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alphak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alphak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ambros"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ambros"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angbart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angwart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angwart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angfold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angfold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anshold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anshold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arbel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arbel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardan (Ardo)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardan (Ardo)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baduar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baduar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Balinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berndrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berndrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Binsbart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Binsbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blasius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blasius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bogumil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bogumil (Bomil)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bomil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bogumil (Bomil)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bolzer"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bolzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bork"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bosper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bosper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brauwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brauwin (Win)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Win"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brauwin (Win)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brunhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brunhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cordo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cordo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dappert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dappert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Darian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dingel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dingel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberhalm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eberhalm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Edelbrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Edelbrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eichbart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eichbart (Eichert)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eichert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eichbart (Eichert)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Enno"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erlan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erzian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erzian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ettel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ettel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eulrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eulrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Falk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferling"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ferling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ferk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firundal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firundal (Firndal)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firndal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firundal (Firndal)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firutin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firutin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fork"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garubald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garubald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gelphart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gelphart (Geppert)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geppert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gelphart (Geppert)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gero"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gobrom"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gobrom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grambold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grambold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grantel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grantel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Growin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Growin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halmdahl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halmdahl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasmut"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hasmut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helkor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helkor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holdwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Holdwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hummel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hummel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ibrom"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ibrom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Idamil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Idamil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jakus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jakus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jallik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jallik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jalosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jalosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jargold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jargold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalmun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kalmun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kerling"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kerling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knurrbold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Knurrbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korbrandt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korbrandt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kordan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kordan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kunhag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kunhag (Kuno)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kuno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kunhag (Kuno)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leubold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leubold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leumar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leumar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linnert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Linnert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Malzan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Malzan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melcher"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Melcher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nirwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nirwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nottel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nottel (Nöttel)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nöttel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nottel (Nöttel)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ontho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ontho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pergrin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pergrin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perval"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perval"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Polter"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Polter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rank"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rank"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Reto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Roban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rumpel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rumpel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rumpo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rumpo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Runkel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Runkel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Salm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sindar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stitus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stitus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tarosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tradan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tradan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trest"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trest"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfing"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfing"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfried (Ulfert)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfried (Ulfert)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Umme"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Umme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valpo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valpo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vitus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vitus (Vittel)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vittel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vitus (Vittel)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wengel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wengel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wilbur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wilbur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wilfing"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wilfing"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolfhardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ackerknecht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Ackerknecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Algerein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Algerein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrauninger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Alrauninger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Altschuh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Altschuh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Apfelbrandt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Apfelbrandt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Appelstrunk"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Appelstrunk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ballenbinder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Ballenbinder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beinhauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Beinhauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bienenbusch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bienenbusch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bierbrodt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bierbrodt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bockfold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bockfold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bösbold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Bösbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Buchenschlag"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Buchenschlag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diegeler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Diegeler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dinkelkorn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Dinkelkorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dumpfbrodt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Dumpfbrodt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eicherich"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Eicherich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einsäckler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Einsäckler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Findeis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Findeis(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Findeisen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Findeis(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Funkenschein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Funkenschein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garnelsaum"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Garnelsaum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glockenschlag"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Glockenschlag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gscheidtner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Gscheidtner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasenfuß"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Hasenfuß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heimbürger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Heimbürger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heuhufer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Heuhufer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kannenbäcker"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Kannenbäcker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klinghammer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Klinghammer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leitgeb"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Leitgeb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Markwardt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Markwardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mohnsack"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Mohnsack"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moorstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Moorstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pfeifenbold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Pfeifenbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rappenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Rappenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rechenmacher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Rechenmacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saueringer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Saueringer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schotterbier"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Schotterbier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindelsaum"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Sindelsaum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zwirnbusch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kosch"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 38,
+              "list": "Familiennamen",
+              "sourceForm": "Zwirnbusch"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_kosch_name_male",
+      "displayName": {
+        "de": "Mittelreich: Kosch: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_kosch_name_female",
+      "displayName": {
+        "de": "Mittelreich: Kosch: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        38
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

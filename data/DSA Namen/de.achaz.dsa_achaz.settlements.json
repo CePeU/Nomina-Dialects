@@ -1,0 +1,413 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "achaz-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Achaz (DSA)"
+    },
+    "folk": "dsa_achaz"
+  },
+  "folks": {
+    "dsa_achaz": {
+      "de": "Achaz"
+    }
+  },
+  "catalogs": {
+    "settlements": {
+      "displayName": {
+        "de": "Ortsnamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Azzln"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Azzln"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azl'Tzirtassach"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Azl'Tzirtassach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ciszk'Hr"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Ciszk'Hr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ch'Rys Szinth"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Ch'Rys Szinth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Css'Kr'Ssuq"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Css'Kr'Ssuq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dracrr'Zchch"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Dracrr'Zchch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ffyj'dh'Yssr"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Ffyj'dh'Yssr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ha'Uruch"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Ha'Uruch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Rabaal"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "H'Rabaal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "H'Rezxem"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "H'Rezxem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lrr'Zzkrot"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Lrr'Zzkrot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saz'adzz"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Saz'adzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ssd'L"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Ssd'L"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsh'Awah"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Tsh'Awah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tzirtassach Tkartkr"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Tzirtassach Tkartkr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zch'Zchat"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Zch'Zchat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zsakssh'Ksh"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Zsakssh'Ksh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zshorrkh"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_achaz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 77,
+              "list": "Ortsnamen",
+              "sourceForm": "Zshorrkh"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_achaz_settlements",
+      "displayName": {
+        "de": "Achaz: Ortsnamen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "settlements",
+            "where": {
+              "tags": [
+                "settlements"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        77
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

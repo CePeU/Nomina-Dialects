@@ -1,0 +1,1869 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_greifenfurt"
+  },
+  "folks": {
+    "dsa_greifenfurt": {
+      "de": "Mittelreich: Greifenfurt"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Argoldia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Argoldia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belgrifa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belgrifa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branigolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Branigolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Branike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daradia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daradia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gertraudis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gertraudis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Goldane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Goldara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Greifwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griffa(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griffa(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffberga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griffberga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heiltraudis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heiltraudis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hergriffa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hergriffa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irmenella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irmenella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irmfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irmfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Misira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Misira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiadne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiadne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prai(os)holde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prai(os)holde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prainike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prainike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiogolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosliebe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praosmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praosmin(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praosmina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praosmin(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonnentraud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sonnentraud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trautlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trautlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treugunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Treugunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ucuri(e)ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ucuri(e)ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yadwiga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yadwiga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ygolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ygolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wiltrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wiltrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldec"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aldec"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Answin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Answin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branabas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Branabas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branibart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Branibart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmeran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Emmeran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fürchtepraios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fürchtepraios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garamold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garamold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golbur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Golbur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldwart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Goldwart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greiffried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greiffried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greifwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Güldman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Güldman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huldrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Huldrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lancorian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lancorian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marcian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marcian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Philopraios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Philopraios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiobert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiobert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogriff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiogriff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioslob"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioslob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raulwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raulwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonnward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sonnward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ucurian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uriens"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uriens"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wahrfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wahrfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Altenauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Altenauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Auerbach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Auerbach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Auermund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Auermund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Breitenauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Breitenauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Breitner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Breitner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dergeler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Dergeler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eslamsrodener"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Eslamsrodener"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gnitzenspleiß"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Gnitzenspleiß"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldenbacher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Goldenbacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifenfurter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Greifenfurter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifentreu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Greifentreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kohlbauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Kohlbauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lichthagen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Lichthagen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pausbäcker"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Pausbäcker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosberger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Praiosberger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkschläger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Orkschläger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonnenschauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Sonnenschauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinschläger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Steinschläger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Webner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "Webner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weißbleichner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Familiennamen",
+              "sourceForm": "W eißbleichner"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_greifenfurt_name_male",
+      "displayName": {
+        "de": "Mittelreich: Greifenfurt: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_greifenfurt_name_female",
+      "displayName": {
+        "de": "Mittelreich: Greifenfurt: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        37
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

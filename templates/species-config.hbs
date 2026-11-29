@@ -1,0 +1,39 @@
+<section class="nd-species-layout">
+  <div class="nd-species-scroll">
+    <p>{{localize "nominaDialects.speciesConfig.description"}}</p>
+    <!-- Select which species should be available in the name generator. -->
+    <label class="nd-species-search">
+      <span>{{localize "nominaDialects.speciesConfig.search"}}</span>
+      <!-- Search -->
+      <input type="search" data-species-search placeholder="{{localize 'nominaDialects.speciesConfig.searchPlaceholder'}}">
+      <!-- Search species... -->
+    </label>
+    <div class="nd-species-actions">
+      <button type="button" data-action="enableAll">{{localize "nominaDialects.speciesConfig.enableAll"}}</button>
+      <!-- Enable All -->
+      <button type="button" data-action="disableAll">{{localize "nominaDialects.speciesConfig.disableAll"}}</button>
+      <!-- Disable All -->
+      <button type="button" data-action="resetSpecies">{{localize "nominaDialects.speciesConfig.reset"}}</button>
+      <!-- Reset -->
+    </div>
+    {{#each Groups}}
+    <section data-species-group>
+      <h3>{{Name}} <small>({{Species.length}})</small></h3>
+      <div class="nd-species-grid">
+        {{#each Species}}
+        <label>
+          <input type="checkbox" data-species-code="{{Code}}" {{checked Enabled}}>
+          <span>{{Name}} <small>{{Code}}</small></span>
+        </label>
+        {{/each}}
+      </div>
+    </section>
+    {{/each}}
+  </div>
+  <footer class="nd-species-actions">
+    <button type="button" data-action="saveSpecies">{{localize "nominaDialects.speciesConfig.save"}}</button>
+    <!-- Save -->
+    <button type="button" data-action="close">{{localize "nominaDialects.speciesConfig.cancel"}}</button>
+    <!-- Cancel -->
+  </footer>
+</section>

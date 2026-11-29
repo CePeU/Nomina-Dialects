@@ -1,0 +1,4869 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_nostria"
+  },
+  "folks": {
+    "dsa_nostria": {
+      "de": "Nostria"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Ada"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ada(ri)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adari"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ada(ri)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Al(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alg"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Al(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ala"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ala(ra)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alara"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ala(ra)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ara"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asmo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asmo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bal"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bele"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bele(na)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belena"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bele(na)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brin"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caris"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dali"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dali(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dalid"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dali(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Deich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Deich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Delu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Delu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effer(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferd"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effer(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eli"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elys"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fenn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fenn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Finn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fran"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fran(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frani"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fran(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ger(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gert"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ger(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gir"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gyl"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gyl(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gylt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gyl(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hara"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hela"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingva"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isla"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jels"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kas"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kas(my)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasmy"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kas(my)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lys"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mis(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Misa"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mis(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nora"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nori"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nori"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nos"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nos(tri)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nostri"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nos(tri)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nuri"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nuri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pera"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pera(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peran"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pera(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sene"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sene(bi)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Senebi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sene(bi)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thala"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tomme"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tomme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travi(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travie"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travi(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tr(i)um"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trium"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tr(i)um"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urme"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Urme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wili"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wili"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yan"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yan(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yann"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yan(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yas"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yn-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ai"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "ai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ane"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "ane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bet"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "bet(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "beth"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "bet(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "da"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "dette"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "dette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "dis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "dis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "fine"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "fine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ike"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "ike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "je"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "je"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lais"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lais"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "landa"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "landa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lanta"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lant(h)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lantha"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lant(h)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "leth"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "leth(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "letha"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "leth(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "liae"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lia(n)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "liane"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lia(n)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "linde"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "linde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "linda"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lind(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lindia"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lind(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "line"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lin(k)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "linke"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "lin(k)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "loth"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "loth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ke"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mai"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "mai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mina"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "mina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mine"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "mine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "nai"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "nai(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "naia"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "nai(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "nia"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "nia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "nette"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "nette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "nke"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "nke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pet"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "pet(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "peth"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "pet(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ra"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "ra(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rai"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "ra(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rike"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "rike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sa"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "s(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sia"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "s(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sin"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "sin(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sine"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "sin(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "thea"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "thea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tje"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "tje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tris"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "tris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "via"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "vi(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vina"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "vi(n)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ab"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ab(la)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abla"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ab(la)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al(rik)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrik"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al(rik)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anda"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "An"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "An(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ans"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "An(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belen(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beleno"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belen(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bla"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bös"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bös"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cordo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cordo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Deich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Deich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dro(de)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drode"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dro(de)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "El"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "El"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fenn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fenn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferd"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ferd(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ferdi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ferd(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fren"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fren(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Freng"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fren(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frin"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frin(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fring"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frin(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gaspa"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gaspa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haldo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haldo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingva"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kas"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kas(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kas(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kaspar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kaspar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Linn(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linne"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Linn(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nio"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ora"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ora(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oras"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ora(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orni"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Per"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Per"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prain"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "P(e)rain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perain"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "P(e)rain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rig"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rod"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rod(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rode"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rod(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rud"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rude"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salvy"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Salvy"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saper"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Saper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "To"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "To"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tomme"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tomme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urfa"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urfa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valto"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wald"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wald-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bald"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "bald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bian"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "bian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bio"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "bio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bion"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "bio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "eryn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "eryn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "finion"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "finion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "fold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "fold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "gar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "grimm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "grimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "las"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "las"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lian"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "lian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lion"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "lion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mir"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "mir(yn)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "miryn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "mir(yn)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "mo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "myrin"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "myr(d)in"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "myrdin"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "myr(d)in"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "no"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "no"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ran"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "r(i)an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rian"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "r(i)an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rik"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "ri(c)k"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rick"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "ri(c)k"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rigion"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "rigion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ron"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "r(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rion"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "r(i)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ryn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "ryn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "silas"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "silas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sion"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "sion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sius"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "sius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tyn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "tyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "val"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "val"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "van"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "van"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vert"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "vert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "win"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "win"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brach"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Brach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bram"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Bram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darb"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Darb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Deick"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Deick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elg"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Elg(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Elg(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Gar(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gars"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Gar(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hugen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Hugen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Köpen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Köpen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krennel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Krennel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lieken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Lieken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Riet"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Riet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rik"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Rik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Try"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Try"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wilm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "Wilm-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "dam"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "dam(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "damm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "dam(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "hart"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "hart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "holt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "holt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "hork"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "hork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "husen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "husen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "inger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "inger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ming"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "ming(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "minger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "ming(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "moler"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "moler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ryn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "ryn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "siek"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "siek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "stek"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "stek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vard"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "vard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vind"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "vind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wind"
+          },
+          "tags": [
+            "procedural",
+            "dsa_nostria_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Familiennamen",
+              "sourceForm": "wind"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_nostria_firstname_female",
+      "displayName": {
+        "de": "Nostria: Silben – firstname (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_nostria_firstname_female_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_nostria_firstname_female_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_nostria_firstname_male",
+      "displayName": {
+        "de": "Nostria: Silben – firstname (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_nostria_firstname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_nostria_firstname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_nostria_surname_male",
+      "displayName": {
+        "de": "Nostria: Silben – surname (male/female/nonbinary)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_nostria_surname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_nostria_surname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        50
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_nostria_firstname_female",
+      "labels": {
+        "de": "Nostria: Silben – firstname (female)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_nostria_firstname_female"
+        ]
+      }
+    },
+    {
+      "key": "dsa_nostria_firstname_male",
+      "labels": {
+        "de": "Nostria: Silben – firstname (male)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_nostria_firstname_male"
+        ]
+      }
+    },
+    {
+      "key": "dsa_nostria_surname_male",
+      "labels": {
+        "de": "Nostria: Silben – surname (male/female/nonbinary)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_nostria_surname_male"
+        ]
+      }
+    }
+  ]
+}

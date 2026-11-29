@@ -1,0 +1,4862 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_bornland"
+  },
+  "folks": {
+    "dsa_bornland": {
+      "de": "Bornland"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alwinje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alwinje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baernja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Baernja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernischa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bernischa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Danja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorlin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dorlin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Duna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunjascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dunjascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eljascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eljascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elkwine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elkwine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elmjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elmjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firunja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gari"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gari"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geertja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Geertja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grimje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gritten"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gritten"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gudwinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gudwinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helvja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Helvja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilmjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isidra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isidra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jadvige"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jadvige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Janne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Janne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jassia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jassia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jedwinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jedwinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kundra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kundra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leudara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leudara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Libussa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Libussa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lysminja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lysminja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marissja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marissja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moschane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Moschane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nadjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nadjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nadschenka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nadschenka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nuschinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nuschinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Paale"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Paale"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraenja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraenja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peranka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peranka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rabescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rassia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rassia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rihinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rihinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rowena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rowena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rowinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rowinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rudwischa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rudwischa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selwine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Selwine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sewjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sewjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sulja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tesbinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tesbinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thesia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thesia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tineke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tineke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tjeika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tjeika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turiken"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Turiken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulmjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urjelke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Urjelke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vanjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vanjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Verisja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Verisja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vestissja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vestissja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Warja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Warja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Winja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Winja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolpjane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wolpjane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfjascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfjascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yadwinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yadwinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zidonje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zidonje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Albin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anshag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anshag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arvid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arvid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baerjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baerjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baerow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baerow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berschin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berschin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Birjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bornjeff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bornjeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bosjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bosjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boutsen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boutsen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daanje"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Daanje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dabbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dabbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Damian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Damian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Danow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duchjo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Duchjo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dulgjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dulgjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dunjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunjoscha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dunjoscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elkjow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elkjow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elkwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elkwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ertzel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ertzel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firnjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fredo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fredo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Galjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Galjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goljew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Goljew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hane"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helmjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helmjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hurdo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hurdo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ilmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Irjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ischtan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ischtan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaakon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jaakon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jarlow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jarlow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jasper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jasper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Joost"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "]oost"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Joschin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Joschin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jucho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "]ucho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kolkja"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kolkja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Larjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Larjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Linjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Littjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Littjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ljasew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ljasew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ljubow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ljubow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maris"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Maris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Matajew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Matajew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meljow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Meljow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miljan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Miljan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mjesko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mjesko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nasjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nasjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neerjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Neerjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neesdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Neesdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orschin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orschin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oswin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oswin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Panek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Panek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pedder"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pedder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraenjow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peraenjow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pettar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pettar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pitjow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pitjow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pjerow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pjerow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rowin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rowin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rudjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rudjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Semkin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Semkin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stane"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Suschin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Suschin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tannjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tannjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thezmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thezmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tirulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tirulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torjin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torjin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulmjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulm(j)ew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulm(j)ew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urnislaw"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urnislaw"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wassjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wassjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolpje"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wolpje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xebbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xebbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alatzer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Alatzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alwinnen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Alwinnen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arauken"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Arauken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baerensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Baerensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baerow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Baerow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bornski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Bornski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brinnske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Brinnske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dappersjen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Dappersjen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dobelsteen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Dobelsteen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donsemkin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Donsemkin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drulgosch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Drulgosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ebersen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Ebersen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eelkinnen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Eelkinnen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elkensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Elkensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elmsjen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Elmsjen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Firnske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunkis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Firunkis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gartimpski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Gartimpski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerbensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Gerbensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerberow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Gerberow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grumpen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Grumpen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hinske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Hinske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hollerow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Hollerow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Ilmensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilumkis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Ilumkis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jannerloff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Jannerloff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jannske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Jannske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Juchski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Juchski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karenkis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Karenkis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karjensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Karjensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kruschin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Kruschin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kunzke"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Kunzke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laikis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Laikis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Larinow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Larinow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luminoff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Luminoff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meskinske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Meskinske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miljes"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Miljes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muselken"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Muselken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nagragski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Nagragski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Notjes"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Notjes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ouvensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Ouvensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Parenkis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Parenkis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peddersen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Peddersen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peddersjepen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Peddersjepen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perschoff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Perschoff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Puschinske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Puschinske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Puspersen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Puspersen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rodensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Rodensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruderow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Ruderow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salderken"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Salderken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schorkin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Schorkin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sewerski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Sewerski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Surjeloff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Surjeloff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siveling"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Siveling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sjepensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Sjepensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stipkow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Stipkow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stoerrebrandt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Stoerrebrandt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Timpski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Timpski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuljow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Tuljow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turjeleff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Turjeleff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Ulmensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Ulmski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walroder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Walroder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walsareff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Walsareff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walsjakow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Walsjakow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolpjes"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Wolpjes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bornland"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 14,
+              "list": "Familiennamen",
+              "sourceForm": "Wulfski"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_bornland_name_male",
+      "displayName": {
+        "de": "Bornland: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_bornland_name_female",
+      "displayName": {
+        "de": "Bornland: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        14
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,277 @@
+<form class="nd-names-module-form">
+  <!-- Left Controls Panel -->
+  <div class="nd-names-module-controls-panel">
+
+    <!-- Language Selection -->
+    <div class="nd-names-module-section">
+      <h3>{{localize "nominaDialects.language"}}</h3>
+      <div class="nd-names-module-form-group">
+        <select name="nd-names-language" id="nd-names-language-select">
+          {{#each languages}}
+            <option value="{{this}}" {{#if (eq this ../currentLocale)}}selected{{/if}}>
+              {{upper this}}
+            </option>
+          {{/each}}
+        </select>
+      </div>
+    </div>
+
+    <!-- Species Selection -->
+    <div class="nd-names-module-section">
+      <h3>{{localize "nominaDialects.species"}}</h3>
+      <div class="nd-names-module-form-group">
+        <select name="nd-names-species" id="nd-names-species-select" {{#unless currentLocale}}disabled{{/unless}}>
+          <option value="">-- {{localize "names.select-species"}} --</option>
+          {{#each species}}
+            <option value="{{this}}" {{#if (eq this ../currentPackage)}}selected{{/if}}>
+              {{ndCapitalize this}}
+            </option>
+          {{/each}}
+        </select>
+      </div>
+    </div>
+
+    <!-- Recipe Selection -->
+    {{#if recipes}}
+    <div class="nd-names-module-section">
+      <h3>{{localize "nominaDialects.recipes"}}</h3>
+      <div class="nd-names-module-checkbox-grid">
+        {{#each recipes}}
+          <label class="nd-names-module-checkbox-item {{#if (ndIncludes ../currentRecipes this.id)}}selected{{/if}}">
+            <input type="checkbox" name="recipe" value="{{this.id}}" {{#if (ndIncludes ../currentRecipes this.id)}}checked{{/if}}>
+            <span class="nd-names-module-checkmark"></span>
+            <span>{{this.displayName}}</span>
+          </label>
+        {{/each}}
+      </div>
+    </div>
+    {{/if}}
+
+    <!-- Generate Button -->
+    <div class="nd-names-module-section">
+      <button type="button" name="generate" class="nd-names-module-generate-btn" {{#unless currentPackage}}disabled{{/unless}}>
+        <i class="fas fa-dice"></i>
+        {{localize "nominaDialects.generate"}}
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Right Results Panel -->
+  <div class="nd-names-module-results-panel">
+
+    <!-- Results Header -->
+    <div class="nd-names-module-results-header">
+      <h3>{{localize "nominaDialects.results"}}</h3>
+      <div class="nd-names-module-results-actions">
+        <button type="button" id="nd-names-copy-btn" class="nd-names-module-action-btn" {{#unless generatedNames}}disabled{{/unless}}>
+          <i class="fas fa-copy"></i>
+          {{localize "names.copy-all"}}
+        </button>
+        <button type="button" id="nd-names-clear-btn" class="nd-names-module-action-btn" {{#unless generatedNames}}disabled{{/unless}}>
+          <i class="fas fa-trash"></i>
+          {{localize "nominaDialects.clear"}}
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Section -->
+    <div class="nd-names-module-search-section">
+      <input
+        type="text"
+        id="nd-names-search-input"
+        class="nd-names-module-search-input"
+        placeholder="🔍 {{localize 'nominaDialects.search-placeholder'}}"
+      >
+    </div>
+
+    <!-- Results Display -->
+    <div id="nd-names-result-display" class="nd-names-module-results-list">
+      {{#if generatedNames}}
+        {{#each generatedNames}}
+          <div class="nd-names-module-generated-name">
+            <div class="name-content">
+              <div class="name-title">{{this.text}}</div>
+              <div class="name-recipe">{{this.recipe}}</div>
+            </div>
+            <div class="name-actions">
+              <button class="copy-name nd-names-module-action-btn-small" data-name="{{this.text}}" title="{{localize 'nominaDialects.copy'}}">
+                <i class="fas fa-copy"></i>
+              </button>
+              <button class="add-to-history nd-names-module-action-btn-small" data-name="{{this.text}}" title="{{localize 'names.add-to-history'}}">
+                <i class="fas fa-history"></i>
+              </button>
+              <button class="create-actor nd-names-module-action-btn-small" data-name="{{this.text}}" title="{{localize 'names.create-actor'}}">
+                <i class="fas fa-user-plus"></i>
+              </button>
+            </div>
+          </div>
+        {{/each}}
+      {{else}}
+        <div class="nd-names-module-no-result">
+          {{localize "nominaDialects.select-options"}}
+        </div>
+      {{/if}}
+    </div>
+
+  </div>
+</form>
+
+<style>
+/* Results Header */
+.nd-names-module-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e67e22;
+}
+
+.nd-names-module-results-header h3 {
+  color: #e67e22;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.nd-names-module-results-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Results List */
+.nd-names-module-results-list {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Generated Name Cards */
+.nd-names-module-generated-name {
+  background: #3a3a3a;
+  border: 2px solid #555;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.4s ease-out;
+}
+
+.nd-names-module-generated-name:hover {
+  border-color: #e67e22;
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(230, 126, 34, 0.2);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.name-content {
+  flex: 1;
+}
+
+.name-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #e0e0e0;
+  margin-bottom: 0.25rem;
+}
+
+.name-recipe {
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+}
+
+.name-actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.nd-names-module-action-btn-small {
+  background: #4a4a4a;
+  border: 2px solid #555;
+  border-radius: 6px;
+  padding: 6px 10px;
+  color: #cccccc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.nd-names-module-action-btn-small:hover {
+  border-color: #e67e22;
+  background: #e67e22;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Search Section */
+.nd-names-module-search-section {
+  margin-bottom: 1rem;
+}
+
+.nd-names-module-search-input {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  background: #3a3a3a;
+  border: 2px solid #555;
+  border-radius: 6px;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.nd-names-module-search-input:focus {
+  outline: none;
+  border-color: #e67e22;
+  box-shadow: 0 0 8px rgba(230, 126, 34, 0.3);
+}
+
+.nd-names-module-search-input::placeholder {
+  color: #888;
+  font-style: italic;
+}
+
+/* No Results State */
+.nd-names-module-no-result,
+.nd-names-module-no-search-results {
+  text-align: center;
+  padding: 2rem;
+  color: #999;
+  font-size: 1.1rem;
+  font-style: italic;
+  background: #2a2a2a;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* Disabled State */
+.nd-names-module-generate-btn:disabled,
+.nd-names-module-action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.nd-names-module-generate-btn:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(230, 126, 34, 0.4);
+}
+
+.nd-names-module-generate-btn:not(:disabled):hover::before {
+  left: 100%;
+}
+</style>

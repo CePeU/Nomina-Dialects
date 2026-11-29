@@ -1,0 +1,5706 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_thorwal"
+  },
+  "folks": {
+    "dsa_thorwal": {
+      "de": "Thorwal"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Akja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Akja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alfhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "A(e)lfhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aelfhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "A(e)lfhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Algrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Algrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alvida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alvida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Andra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Anga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Anhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asgerd"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asgerd(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asgerda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asgerd(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asgrima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asgrima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Askra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Askra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beornhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Beornhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bjarnilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bjarnilda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blodgrima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Blodgrima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Branda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bridgera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bridgera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bryda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bryda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eilif"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eilif (auch m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eindara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eindara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eirnid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eirnid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eldgrima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eldgrima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Estrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Estrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eyvin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eyvin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firunja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fjaellgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fjaellgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frenja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frenja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Freya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fre(i)ya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Freiya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fre(i)ya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fridger"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fridger(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fridgera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fridger(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garhelt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Garhelt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garhilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Garhilda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunbritt"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunbritt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gundrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gundrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hallbera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hallbera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hardsgera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hardsgera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Helma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hilda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjalda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjaldis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjaldis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalfrida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjalfrida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjalka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjalma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjelgira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjelgira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjordis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hjordis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hrafnhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hrafnhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Idun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Idun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirniane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirniane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnslinda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnslinda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilkja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilkja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isliv"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isliv(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isliva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isliv(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jadra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jadra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Janda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jand(r)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jand(r)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jurga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jurga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Katla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Katla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kjaska"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kjaska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lialin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lialin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liflind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liflind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lingard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lingard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Livka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Livka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nellgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nellgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Norhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Odda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olburga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olburga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olgerda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olgerda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olverja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olverja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ragna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ragna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rangnid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rangnid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ragnild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ragnild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raska"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rötlinee"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rötline(d)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rötlinede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rötline(d)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rorlif"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rorlif(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rorlifa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rorlif(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Salda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sigrid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigrida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sigrid(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigrun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sigrun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Solva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Solva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Solveig"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Solveig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svenja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svenja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svenna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svenna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swafgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafnild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swafnild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swangard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swangard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swanja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swanja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thordis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thordis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorfinna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thorfinna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorhalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thorhalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tjalva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tjalva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torgrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Torgrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Torlind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfgard(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfgarda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfgard(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfhild(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfhilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfhild(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulflind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulflind(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulflinda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulflind(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Agdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aki"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aki"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ansgar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ansgar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ansir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ansir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arngrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arngrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arvid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arvid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Asgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Askir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Askir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asleif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Asleif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Atli"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Atli"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Atmaskott"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Atmaskott"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beowulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beowulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bjarni"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bjarni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bjeri"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bjeri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bjorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bjorn(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bjorne"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bjorn(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brynar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brynar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dongrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dongrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Egil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Egil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eindrin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eindrin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eirik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eirik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eldgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eldgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faenwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faenwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunjar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunjar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fjolnir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fjolnir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fjonn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fjonn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frenjar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frenjar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frodi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frodi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Geir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerskir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerskir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gunn(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunni"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gunn(i)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hakon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hakon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halfdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halfdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hallar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hallar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hardger"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hardger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hardred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hardred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasgar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hasgar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helgi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helgi(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helgir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helgi(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herleif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herleif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herrn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Herrn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "H(j)erolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjerolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "H(j)erolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjall"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjall(di)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalldi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjall(di)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "H(j)almar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "H(j)almar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haldar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "H(j)aldar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjaldar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "H(j)aldar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjore"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingirid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingirid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingibjörg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingibjörg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iskir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iskir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Islif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Isl(e)if"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isleif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Isl(e)if"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jora"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jora(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Joran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jora(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jurge"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jurge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kari"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kari"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karven"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karven"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ketil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ketil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kjaskar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kjaskar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laskar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Laskar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laske"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Laske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "L(e)if"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "L(e)if"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liskolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Liskolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maednir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Maednir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noerre"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Noerre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norri"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Norri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olav"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olav"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olgard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olgi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olgi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olvir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olvir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orgen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orgen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orozar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orozar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ragnar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ragnar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raskir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raskir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rekki"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rekki"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rodi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rodi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Röngvald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Röngvald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rorlif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rorl(e)if"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rorleif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rorl(e)if"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Runolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Runolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigridur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sigridur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigrud"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sigrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Solvi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Solvi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Starkad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Starkad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Steinar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stirbjörn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stirbjörn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sven"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sven"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafgard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Swafgard (auch w)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swaflif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Swafl(e)if"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafleif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Swafl(e)if"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafnan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Swafnan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tevil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tevil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thinmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thinmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thivar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thivar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorgun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorgun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorkar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorkar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thorwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thurbold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thurbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thure"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thure"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tjalf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tjalf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torben"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torbrand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torbrand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tore"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torfin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torfin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torgal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torgal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torkil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torkil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torlif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torlif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torstor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torstor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trollwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trollwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tronde"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tronde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vandrad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vandrad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walkir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Walkir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfgrimm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yngvar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yngvar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donnerkeil"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Donnerkeil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eiszwinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Eiszwinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eldgrimm"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Eldgrimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fjordzwinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Fjordzwinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geraldssons"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Geraldssons"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gischtreiter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Gischtreiter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haitaucher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Haitaucher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hammerfaust"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Hammerfaust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjörnen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Hjörnen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klippenzwinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Klippenzwinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lassirer Drachen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Lassirer Drachen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nordlicht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Nordlicht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkschläger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Orkschläger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seewölfe"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Seewölfe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturmkinder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Sturmkinder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturmmöwen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Sturmmöwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturmspeere"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Sturmspeere"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorfinn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Thorfinn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walsinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Walsinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wellenbrecher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Wellenbrecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Windlästerer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Windlästerer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Windzwinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Windzwinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wogenreiter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thorwal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 58,
+              "list": "Thorwalsche Ottajaskos",
+              "sourceForm": "Wogenreiter"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_thorwal_name_male",
+      "displayName": {
+        "de": "Thorwal: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_thorwal_name_female",
+      "displayName": {
+        "de": "Thorwal: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        58
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

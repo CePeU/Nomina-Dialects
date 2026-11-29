@@ -1,0 +1,3733 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "orc-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Orks (DSA)"
+    },
+    "folk": "dsa_orks"
+  },
+  "folks": {
+    "dsa_orks": {
+      "de": "Orks"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Airakh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Airakh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrork"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arbachzeg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arbachzeg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aregz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aregz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ashim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ashim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ashrraz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ash(i)rraz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ashirraz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ash(i)rraz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azparuch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Azparuch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azzek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Azzek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brazoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brazoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Burchai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Burchai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Buiruzz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Buiruzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Byakkrak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Byakkrak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dradgk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dradgk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drasok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Drasok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drugh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Drugh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elgork"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elgork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ertugulk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ertugulk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garvash"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garvash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garzlokh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garzlokh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gharrai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gharrai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghartai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ghartai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ghairazz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ghairazz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gharrz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gharrz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Girkush"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Girkush"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorromp"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gorromp"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gospodorkreg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gospodorkreg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Graksch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Graksch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grakshazz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grakshazz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gryazhai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gryazhai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gurshai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gurshai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gushrogh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gushrogh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harkhash"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harkhash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hugur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hugur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hulgharuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hulgharuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jurran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jurran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kempreg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kempreg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kerschoi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kerschoi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khaidach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Khaidach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kharrechzek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kharrechzek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kholzzsha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kholzzsha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khurrach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Khurrach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kliurraz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kliurraz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krurkatunga"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Krurkatunga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kurruz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kurruz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kurugoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kurugoch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mardugh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mardugh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mardukh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mardukh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marfogh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marfogh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mohork"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mohork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morghinak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morghinak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morrok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morrok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naggai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Naggai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nargazz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nargazz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Netragh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Netragh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ochozzog"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ochozzog"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ogrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oigrunz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oigrunz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Okorork"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Okorork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olruk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olruk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orchegg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orchegg(z)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orcheggz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orchegg(z)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orezzar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orezzar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orgrosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orgrosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raszech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raszech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rulgargop"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rulgargop"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sadrak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sadrak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sarkhai"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sarkhai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schindzilarz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Schindzilarz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shardur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shardur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sharkak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sharkak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sharraz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sharraz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sholocham"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sholocham"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shurrak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shurrak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tairon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tairon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thukraz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thukraz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thurraz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thurraz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trufagh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trufagh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuzzugh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tuzzugh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugurkan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugurkan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uigar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uigar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Upaatl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Upaatl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Varrakh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Varrakh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldoch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waldoch(z)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldochz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waldoch(z)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walduch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Walduch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wosz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wosz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yagrikzek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yagrikzek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yagu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yagu(ch)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaguch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yagu(ch)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yorrak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yorrak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yrram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yrram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ziraitach"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ziraitach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zurok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 85,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zurok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aschepelz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Aschepelz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutauge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Blutauge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutaxt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Blutaxt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutfaust"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Blutfaust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bluttrinker"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Bluttrinker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brandschild"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Brandschild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkelhand"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Dunkelhand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einohr"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Einohr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisauge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Eisauge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenhammer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Eisenhammer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eispelz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Eispelz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faulzahn"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Faulzahn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feuerfänger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Feuerfänger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feuerpelz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Feuerpelz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feuerspeer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Feuerspeer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Funkenleser"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Funkenleser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geisterklaue"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Geisterklaue"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gelbzahn"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Gelbzahn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gifttrinker"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Gifttrinker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glutherz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Glutherz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glutsucher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Glutsucher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldzahn"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Goldzahn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hornpfeil"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Hornpfeil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kettenreißer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Kettenreißer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knochenbrecher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Knochenbrecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogerschelle"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Ogerschelle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogerschlächter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Ogerschlächter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rauchbringer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Rauchbringer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rostklinge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Rostklinge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schädelspalter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Schädelspalter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schattenpelz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Schattenpelz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmerzsinger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Schmerzsinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmerzsucher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Schmerzsucher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmiedeglut"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Schmiedeglut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schneidzahn"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Schneidzahn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seidenpelz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Seidenpelz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silberaxt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Silberaxt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spurenleser"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Spurenleser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stahlbrecher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Stahlbrecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinhand"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Steinhand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wutklinge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Kriegs- & EhrenŁamen",
+              "sourceForm": "Wutklinge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Assai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Assai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gravachai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Gravachai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murgashai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Murgashai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orianhash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Orianhash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siburash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Siburash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tochai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Tochai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahachtai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Zahachtai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Girikh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Girikh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hyarrik"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Hyarrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kergai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Kergai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Komorish"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Komorish"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Omokhan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Omokhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pakoor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Pakoor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sorrish"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Sorrish"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Utasch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Utasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yallor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Yallor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Burrkuzk"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Burrkuzk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dharrach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Dharrach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drugash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Drugash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garyakai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Garyakai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gharrachai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Gharrachai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorlochai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Gorlochai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karkaguresh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Karkaguresh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keschuwai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Keschuwai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kurkharrash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Kurkharrash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marrikai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Marrikai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mokolash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Mokolash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurashai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Nurashai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olochtai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Olochtai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ramuchai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Ramuchai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruazash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Ruazash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schurachai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Schurachai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarkairash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Tarkairash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Truanzhai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Truanzhai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tscharshai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_orks"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 86,
+              "list": "Stammesnamen",
+              "sourceForm": "Tscharshai"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_orks_name_male",
+      "displayName": {
+        "de": "Orks: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        85,
+        86
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

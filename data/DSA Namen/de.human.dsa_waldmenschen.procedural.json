@@ -1,0 +1,2297 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_waldmenschen"
+  },
+  "folks": {
+    "dsa_waldmenschen": {
+      "de": "Waldmenschen"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "ai"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ha"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ha(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "han"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ha(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "mo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sa"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "sa(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "san"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "sa(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ak"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "he"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "he"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "mu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "se"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "se"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "an"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ho"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "na"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "na"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "si"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "si"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ang"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "io"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "io(k)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "iok"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "io(k)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ne"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "so"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "so"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ao"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ao"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ja"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ni"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "su"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "su(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sun"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "su(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "au"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "au"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "je"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "je"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "no"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "no"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "sum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ba"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "jo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "jo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "nu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "nu(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "num"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "nu(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ta"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ta(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tan"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ta(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bal"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "bal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ju"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pa"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "pa(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pam"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "pa(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tak"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "tak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "bi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ka"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ka(u)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "kau"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ka(u)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pe"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "pe(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "peh"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "pe(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tam"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "tam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "bo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "kao"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "kao"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "pi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "te"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "te(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "teh"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "te(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "po"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "po"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ca"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ca(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "can"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ca(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ko"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "pu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "to"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "to"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "cat"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "cat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "la"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "la"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ra"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "tu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "tu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "da"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "le"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "le"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "re"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "re"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wa"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "wa(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wan"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "wa(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "di"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "di"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "li"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "li"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ri"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "we"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "we"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "do"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "do"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "lo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "wo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "du"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "du"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "lu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ru"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ru"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "wu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "eng"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "eng"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ma"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ma(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mam"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ma(m)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sha"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "s(c)ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "scha"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "s(c)ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ya"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "go"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "g(u)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "guo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "g(u)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "me"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "me"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "she"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "s(c)he"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sche"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "s(c)he"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ye"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ye"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ga"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "ga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "mi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sho"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "s(c)ho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "scho"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "s(c)ho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "yu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_waldmenschen_syllable"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 66,
+              "list": "Silbenbaukasten Waldmenschen",
+              "sourceForm": "yu"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_waldmenschen_silben_2",
+      "displayName": {
+        "de": "Waldmenschen: 2 Silben"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces",
+        "TitleCase"
+      ]
+    },
+    {
+      "id": "dsa_waldmenschen_silben_2_bindestrich",
+      "displayName": {
+        "de": "Waldmenschen: 2 Silben mit Bindestrichen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces",
+        "TitleCase"
+      ]
+    },
+    {
+      "id": "dsa_waldmenschen_silben_3",
+      "displayName": {
+        "de": "Waldmenschen: 3 Silben"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces",
+        "TitleCase"
+      ]
+    },
+    {
+      "id": "dsa_waldmenschen_silben_3_bindestrich",
+      "displayName": {
+        "de": "Waldmenschen: 3 Silben mit Bindestrichen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces",
+        "TitleCase"
+      ]
+    },
+    {
+      "id": "dsa_waldmenschen_silben_4",
+      "displayName": {
+        "de": "Waldmenschen: 4 Silben"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces",
+        "TitleCase"
+      ]
+    },
+    {
+      "id": "dsa_waldmenschen_silben_4_bindestrich",
+      "displayName": {
+        "de": "Waldmenschen: 4 Silben mit Bindestrichen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_waldmenschen_syllable"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces",
+        "TitleCase"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        66
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_waldmenschen_silben_2",
+      "labels": {
+        "de": "Waldmenschen: 2 Silben"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_waldmenschen_silben_2"
+        ]
+      }
+    },
+    {
+      "key": "dsa_waldmenschen_silben_2_bindestrich",
+      "labels": {
+        "de": "Waldmenschen: 2 Silben mit Bindestrichen"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_waldmenschen_silben_2_bindestrich"
+        ]
+      }
+    },
+    {
+      "key": "dsa_waldmenschen_silben_3",
+      "labels": {
+        "de": "Waldmenschen: 3 Silben"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_waldmenschen_silben_3"
+        ]
+      }
+    },
+    {
+      "key": "dsa_waldmenschen_silben_3_bindestrich",
+      "labels": {
+        "de": "Waldmenschen: 3 Silben mit Bindestrichen"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_waldmenschen_silben_3_bindestrich"
+        ]
+      }
+    },
+    {
+      "key": "dsa_waldmenschen_silben_4",
+      "labels": {
+        "de": "Waldmenschen: 4 Silben"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_waldmenschen_silben_4"
+        ]
+      }
+    },
+    {
+      "key": "dsa_waldmenschen_silben_4_bindestrich",
+      "labels": {
+        "de": "Waldmenschen: 4 Silben mit Bindestrichen"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_waldmenschen_silben_4_bindestrich"
+        ]
+      }
+    }
+  ]
+}

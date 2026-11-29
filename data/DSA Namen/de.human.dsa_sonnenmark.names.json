@@ -1,0 +1,2221 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_sonnenmark"
+  },
+  "folks": {
+    "dsa_sonnenmark": {
+      "de": "Mittelreich: Sonnenmark"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alatheia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alatheia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Algrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Algrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amelthona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amelthona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aureliana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aureliana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branibora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Branibora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Clarita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Clarita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dimione"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dimione"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glenna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Glenna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gryphonia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gryphonia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gurva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gurva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gusella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gusella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwiduhenna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gwiduhenna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwynna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gwynna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Helia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilumina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilumina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iusterna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Iusterna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jalinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jalinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lechmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lechmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Linai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luitperga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luitperga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lumina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lumina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Obarana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Obarana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pomona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pomona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiadne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiadne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiobura"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiobura"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiogund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiolil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiotina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiowara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Usvine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Usvine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vilmja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vilmja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasinth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasinth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alatheio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alatheio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alatheion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alatheio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldec"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aldec"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anselm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anselm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anselmo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anselmo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anselt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anselt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Claridor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Claridor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dignatius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dignatius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmeran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Emmeran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilborn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gilborn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorbal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gorbal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Griff(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Griff(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gryffor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gryffor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gurvan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gurvan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helborn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helborn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilberian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hilberian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holdec"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Holdec"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jobdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jobdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Justo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Justo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kathay"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kathay"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lechdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lechdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Losan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Losan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lumino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lumino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Malzan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Malzan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noralec"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Noralec"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Owilmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Owilmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiobur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiobur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiofold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiofold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogalm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiogalm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogriff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiogriff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiohilm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiohilm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiolan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiolan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiopold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiopold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiotin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiotin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quanion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Quanion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sildor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sildor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silem"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Silem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Solrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Solrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stipen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stipen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yarum"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yarum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yeto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yeto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bedofeld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Bedofeld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beilbergen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Beilbergen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beilunker"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Beilunker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernigandh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Bernigandh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eschberg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Eschberg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lichtblick"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Lichtblick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radromsauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Radromsauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radromtaler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Radromtaler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Starkentrutz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Starkentrutz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuchner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Tuchner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vildromtaler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Vildromtaler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waltich"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_sonnenmark"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 42,
+              "list": "Familiennamen",
+              "sourceForm": "Waltich"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_sonnenmark_name_male",
+      "displayName": {
+        "de": "Mittelreich: Sonnenmark: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_sonnenmark_name_female",
+      "displayName": {
+        "de": "Mittelreich: Sonnenmark: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        42
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

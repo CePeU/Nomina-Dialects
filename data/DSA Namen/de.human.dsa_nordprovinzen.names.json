@@ -1,0 +1,4183 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_nordprovinzen"
+  },
+  "folks": {
+    "dsa_nordprovinzen": {
+      "de": "Bosparanische Nordprovinzen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aliana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aliana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Andra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Angrina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Artema"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Artema"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beylfrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Beylfrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birkhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Birkhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brangolda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brangolda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brazira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brazira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Celda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Celda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dyrada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dyrada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Franella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Franella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gitta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gitta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Godera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Godera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hitta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hitta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Idra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Idra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isundra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isundra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khorena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khorena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lechmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lechmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leonore"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leonore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luitgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luitgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luminella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luminella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marsilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marsilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Melwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Myrva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Myrva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nantwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nantwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nettel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nette!"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurdania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nurdania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ondinai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ondinai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Periana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Periana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peranjasca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peranjasca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quelda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Quelda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Racalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Racalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rantalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rantalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reingard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Reingard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Roana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rovena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rovena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salbarga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Salbarga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sephira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sephira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siegwaldis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Siegwaldis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sukra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sukra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svelinya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svelinya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalinda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalinda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vanjescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vanjescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldrada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Waldrada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yindra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yindra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zalgolda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zalgolda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angfold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angfold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aranol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aranol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Argos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Argos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arvin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arvin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baduar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baduar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Barno"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belamir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Belamir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beldenor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beldenor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beowein"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beowein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beylhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Beylhardt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branidahl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Branidahl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dardulan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dardulan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darpatio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Darpatio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Debrek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Debrek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Egtor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Egtor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enarch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Enarch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erlan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falgund"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Falgund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Falk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fangol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fangol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faralan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faralan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feyderich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feyderich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fringlas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fringlas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Galbo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Galbo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Godehard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Godehard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grabuter"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grabuter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Griffon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grumo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grumo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gundra"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gundra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hadrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hadrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hagenbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hagenbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halwart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halwart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helburt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helburt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hlûthar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hlûthar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isegrein"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Isegrein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jolen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jolen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karyd"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karyd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marvelon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marvelon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melcher"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Melcher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Miron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Myrdin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Myrdin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narbod"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Narbod"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nardes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nardes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narres"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Narres"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nasildir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nasildir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Occam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Occam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olorand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olorand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orgil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orgil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Padir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Padir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pallo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pallo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rakulus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rakulus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Regolan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Regolan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrogad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrogad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rudegar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rudegar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saturo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Saturo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scranian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Scranian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigrain"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sig(e)rain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigerain"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sig(e)rain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sighelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sighelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sigman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tairona"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tairona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torben"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valtoron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valtoron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendelmir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wendelmir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendolyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wendolyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Werion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Werion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wilmerich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wilmerich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arlovan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Arlovan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arresta"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Arresta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bader"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Bader(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baderer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Bader(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barbek"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Barbek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belketal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Belketal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branugion"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Branugion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bugenhog"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Bugenhog"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corfaia"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Corfaia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Debreker"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Debreker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doredan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Doredan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Draustein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Draustein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fenwasian"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Fenwasian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geltor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Geltor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haverdan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Haverdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hiligon"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Hiligon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasmyrin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Kasmyri(o)n"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasmyrion"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Kasmyri(o)n"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kurfeld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Kurfeld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melkom"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Melkom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mercator"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Mercator"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tlarun"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Tlarun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulaman"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Ulaman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfaran"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Familiennamen",
+              "sourceForm": "Ulfaran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achtbare"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Achtbare"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aufrechte"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Aufrechte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aussätzige"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Aussätzige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Axtschwinger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Axtschwinger(in)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Axtschwingerin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Axtschwinger(in)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bauernfreund"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Bauernfreund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutige"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Blutige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Breite"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Breite"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dicke"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Dicke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eitle"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Eitle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faule"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Faule"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Große"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Große"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hochgewachsene"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Hochgewachsene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jäger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Jäger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kahle"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Kahle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kleine"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Kleine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kluge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Kluge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kühne"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Kühne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kurze"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Kurze"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Langhaar"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Langhaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Legionär"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Legionär(in)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Legionärin"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Legionär(in)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Priesterfeind"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Priesterfeind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rauhe"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Rauhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schöne"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Schöne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stolze"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Stolze"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treue"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Treue"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trinker"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Trinker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Untreue"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Untreue"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vernarbte"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Vernarbte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wahnsinnige"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Wahnsinnige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zänkische"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Zänkische"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zornbold"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordprovinzen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Beinamen (mit der/die)",
+              "sourceForm": "Zornbold"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_nordprovinzen_name_male",
+      "displayName": {
+        "de": "Bosparanische Nordprovinzen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_nordprovinzen_name_female",
+      "displayName": {
+        "de": "Bosparanische Nordprovinzen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        24
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

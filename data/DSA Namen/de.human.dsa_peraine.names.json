@@ -1,0 +1,1503 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_peraine"
+  },
+  "folks": {
+    "dsa_peraine": {
+      "de": "Zwölfgötternamen: Peraine"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Peraenja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraenja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perahja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perahja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainata"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainata"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainetreue"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainetreue"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainhild( e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainhilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainhild( e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainhuld"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainhuld(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainhulda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainhuld(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainidea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainidea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainieke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainielde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainielde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainienne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainienne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraintraud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraintraud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraintraude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraintraud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraintraut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraintraut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainwyne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainwyne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peranka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peranka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraylla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraylla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Permine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Permine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perlissia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perlissia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Parainor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Parainor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Parinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Parinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraenjow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peraenjow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraidinian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peraidinian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraimos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peraimos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainaldo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainaldo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainbart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainbrand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainbrand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraineas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peraineas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainer"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainerich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainerich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainerik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainerik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraintreu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perain(e)treu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainetreu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perain(e)treu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainhilf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainhilf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainidal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainidal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainidan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainidan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainideus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainideus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainidis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainidis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainidor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainidor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainio(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainior"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainio(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainislaus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainislaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainiwan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainiwan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraimund"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perai(n)mund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainmund"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perai(n)mund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peranikles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peranikles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perinyo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_peraine",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perinyo"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_peraine_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Peraine: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_peraine_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Peraine: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        74
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,1713 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_phex"
+  },
+  "folks": {
+    "dsa_phex": {
+      "de": "Zwölfgötternamen: Phex"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Feqzara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feqzar(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feqzaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feqzar(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phecaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phecaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phegunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phegunde(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phegundel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phegunde(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phejanca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phejanca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phekerike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phekerike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phektoria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phektoria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phelia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phenelika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phenelika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pherga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pherga(ra)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phergara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pherga(ra)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pheriga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pheriga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexantje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexantje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexburga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexburga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexenia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexenia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexenne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexenne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexenslieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexenslieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexensliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexenslieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexheid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexheid(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexheide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexheid(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexienne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexienne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexionne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexionne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexlicitas"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexlicitas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexlynn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexlynn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexrica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexrica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phextraude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phextraude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phextrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phextrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexwaldis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexwaldis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feqesh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feqesh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feqzhan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feqzhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phecas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phecas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phederigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phederigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phedro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phedro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phektor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phektor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phelix"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phelix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phelizzio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phelizzio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phenando"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phenando"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phenardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phenardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexario"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexario(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexario(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexdorf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexdorf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexej"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexej"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexelio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexelio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexeluis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexeluis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexger"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexgeschwind"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexgeschwind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexgrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexgrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pheximus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pheximus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexjoscha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexjosch(k)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexjoschka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexjosch(k)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexlyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexlyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexorro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexorro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexric"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexric(k)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexrick"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexric(k)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexrico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexrico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexvald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexvald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexwalt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexwalt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexwulf(f)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexwulff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexwulf(f)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexxarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_phex",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 74,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexxarion"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_phex_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Phex: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_phex_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Phex: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        74
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

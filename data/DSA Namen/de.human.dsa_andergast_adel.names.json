@@ -1,0 +1,2209 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_andergast_adel"
+  },
+  "folks": {
+    "dsa_andergast_adel": {
+      "de": "Andergast – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Bärental"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Bärental"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Billingen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Billingen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borkenquell"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Borkenquell"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Buchenhain"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Buchenhain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Egeling"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Egeling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kolburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Kolburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Langfurt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Langfurt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuengrund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Leuengrund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Otternpfot"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Otternpfot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reichenstieg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Reichenstieg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rotbaum"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Rotbaum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rothschild"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Rothschild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schönburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Schönburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steineichenwacht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Steineichenwacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tatzenhain"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Tatzenhain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiefenklamm"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Tiefenklamm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zitterfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Zitterfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zornbold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Adelsnamen",
+              "sourceForm": "Zornbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Andela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Andra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arnhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asumudette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asumudette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Berga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birsel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Birsel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Domela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Domela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorota"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dorota"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlgard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erlgard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farnlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farnlieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Freilinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Freilinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerswide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gerswide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gundel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gundel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hadwiga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hadwiga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hilda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holdtraude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Holdtraude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirngund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirngund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ildaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ildaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irmela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irmela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kunhuta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kunhuta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Larja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Larja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ludmila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ludmila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marmelunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marmelunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirnhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirnhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silvana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Silvana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumiana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Suminella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Suminella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treshka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Treshka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trautgold"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trautgold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Traviane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rusena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rusena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Varena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Varena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldegund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "W aldegund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendeline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "W endeline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andraus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Andraus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arnbold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arnbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bogumil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bogumil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bogumislaus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bogumislaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borkfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borkfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Depold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Depold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Detter"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Detter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eichbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eichbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eichward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eichward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlmann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erlmann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eulrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eulrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunislaus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunislaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gartwald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gartwald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gilm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gosthelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gosthelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwinnling"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gwinnling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Havel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Havel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Holmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jagoslaus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jagoslaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jindrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jindrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krusold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Krusold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ludewich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ludewich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mispert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mispert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odoring"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odoring"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ogo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olderich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "O!derich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Osgar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Osgar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oswald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oswald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seffl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Seff(e)l"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seffel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Seff(e)l"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Steinrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strammgert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Strammgert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumudan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sumudan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumudor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sumudor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trogar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trogar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "U!fried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urichslaus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urichslaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendemar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wendemar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendolyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wendolyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wengelyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wengelyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wenzeslaus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wenzeslaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zoltan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zoltan"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_andergast_adel_name_male",
+      "displayName": {
+        "de": "Andergast – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_andergast_adel_name_female",
+      "displayName": {
+        "de": "Andergast – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        12
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

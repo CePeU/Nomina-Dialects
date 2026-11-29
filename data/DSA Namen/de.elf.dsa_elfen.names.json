@@ -1,0 +1,3541 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "elf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Elfen (DSA)"
+    },
+    "folk": "dsa_elfen"
+  },
+  "folks": {
+    "dsa_elfen": {
+      "de": "Elfen (gemeinsame Vornamen)"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Adailana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adailana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adaloe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ada(i)loe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adailoe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ada(i)loe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ailiniel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ailiniel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alaniel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alaniel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alari"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alari"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Allacaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Allacaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Allechandriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Allechandriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arallian"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arallian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asamandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asamandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belimone"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belimone"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Biundrala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Biundrala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Calaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calenleya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Calenleya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ciryanil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ciryanil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daleone"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daleone"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dariala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dariala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dariavida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dariavida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darindel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Darindel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dialya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dialya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dimeloe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dimeloe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eiliniel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eiliniel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elayoe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elayoe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eldalie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eldalie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esdirai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esdirai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faelindel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Faelindel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feyaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Feyaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fiannon"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fiannon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Filyina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Filyina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Florindel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Florindel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwendala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gwendala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwendel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gwendel(la)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gwendella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gwendel(la)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haleone"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Haleone"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Himiyana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Himiyana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilmariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ivrinel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ivrinel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kilanrana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kilanrana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lauriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lauriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Layariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Layariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leyloen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leyloen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liasanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liasanya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lielil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lielil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liloe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liloe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorindel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lorindel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorindie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lorindie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lynissel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lynissel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lysira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lysira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mandara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mayaharia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mayaharia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mayana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mayana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melaone"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Melaone"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Milailee"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Milailee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Milmiria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Milmiria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Miriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miriyama"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Miriyama"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naheniel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Naheniel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nindariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nindariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Odania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ohaia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ohaia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oionil"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oionil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olimone"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olimone"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Racalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Racalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhena(ya)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhenaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhena(ya)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhianhon"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhianhon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rileona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rileona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Safiriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Safiriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sahanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sahanya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salinyome"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Salinyome"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sanray"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sanray"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sanyadriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sanyadriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sanyara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sanyara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shanaha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shanaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shayariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shayariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silmariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Silmariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sirinda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sirinda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Teleria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Teleria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ufindel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ufindel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valeriana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 78,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valeriana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aelindir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aelindir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alanel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alanel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Albion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alirion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alirion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amaryllion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amaryllion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aranel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aranel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aratahon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aratahon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardarell"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardarell"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arikarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arikarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ariolan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ariolan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asralion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Asralion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avalarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avalarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Biundralar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Biundralar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calhenheri"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Calhenheri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calomiriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Calomiriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ciryanil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ciryanil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Delama"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Delama"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Delayar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Delayar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dendayar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dendayar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diundriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Diundriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eber(e)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ebereon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eber(e)on"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elbrenell"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elbrenell"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eldariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eldariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eldarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eldarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elestir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elestir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elinar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elinar(on)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elinaron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elinar(on)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elsurion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elsurion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faelandel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faelandel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faelindel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faelindel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fanaion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fanaion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fankoen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fankoen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fanloen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fanloen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farnion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Farnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farviriol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Farviriol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Felerian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Felerian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feysiriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feysiriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firlionel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firlionel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Floriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Floriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gilion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golodion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Golodion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hanyariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hanyariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilcoron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ilcoron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilmariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ilmariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Imalayan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Imalayan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Imion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Imion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Imrayon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Imrayon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jyvindar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jyvindar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lamandrion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lamandrion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laryllan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Laryllan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lellindor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lellindor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lindariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lindariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lindion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lindion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorindion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lorindion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lorion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lorion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandrion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mand(a)rion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mand(a)rion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandavar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mandavar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marnion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mer(d)arion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merdarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mer(d)arion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nadyawin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nadyawin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Navarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Navarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nindariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nindariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oiodin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oiodin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olidir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olidir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oluvindar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oluvindar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ranarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ranarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sanyadriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sanyadriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sanyarin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sanyarin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Talayar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Talayar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuleirin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tuleirin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valandriel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valandriel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valayar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valayar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Varlaran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Varlaran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vindariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vindariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Visalyar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_elfen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 79,
+              "list": "Vornamen (m)",
+              "sourceForm": "Visalyar"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_elfen_name_male",
+      "displayName": {
+        "de": "Elfen (gemeinsame Vornamen): Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_elfen_name_female",
+      "displayName": {
+        "de": "Elfen (gemeinsame Vornamen): Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        78,
+        79
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

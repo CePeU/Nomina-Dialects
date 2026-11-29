@@ -1,0 +1,978 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_uthuria"
+  },
+  "folks": {
+    "dsa_uthuria": {
+      "de": "Uthurische Modenamen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Acatla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Acatla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asral"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asral"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chiyo"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chiyo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hiulaxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hiulaxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hualzin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hualzin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itakall"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Itakall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaxarona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jaxarona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lutu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lutu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mexazin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mexazin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nakaha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nakaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nathania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nathania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nidara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nidara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pachatka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pachatka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pradoru"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pradoru"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sintarxia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sintarxia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tezatia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tezati(c)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tezatica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tezati(c)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Usuthu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Usuthu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vylara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vylara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yolozin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yolozin(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yolozina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yolozin(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zerelka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zerelka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anajo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anajo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Atlarax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Atlarax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bal'Inda"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bal'Inda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Catlaxo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Catlaxo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haranu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haranu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Honoran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Honoran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jokom"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jokom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalimba"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kalimba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kayule"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kayule"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Matlaco"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Matlaco"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merxeras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Merxeras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odumbor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odumbor(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odumboro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odumbor(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Osarax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Osarax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rayatico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rayatico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sar'Zuko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sar'Zuko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sukaron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sukaron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tarax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xatico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xatico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zokopac"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_uthuria",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 24,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zokopac"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_uthuria_name_male",
+      "displayName": {
+        "de": "Uthurische Modenamen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_uthuria_name_female",
+      "displayName": {
+        "de": "Uthurische Modenamen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        24
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

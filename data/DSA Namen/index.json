@@ -1,0 +1,1918 @@
+{
+  "format": "4.0.0",
+  "version": "1.0.0",
+  "locales": {
+    "default": "de",
+    "fallbacks": {
+      "de": [
+        "en"
+      ],
+      "en": [
+        "de"
+      ]
+    }
+  },
+  "species": {
+    "human": {
+      "de": "Menschen (DSA)"
+    },
+    "elf": {
+      "de": "Elfen (DSA)"
+    },
+    "dwarf": {
+      "de": "Zwerge (DSA)"
+    },
+    "achaz": {
+      "de": "Achaz (DSA)"
+    },
+    "goblin": {
+      "de": "Goblins (DSA)"
+    },
+    "grolm": {
+      "de": "Grolme (DSA)"
+    },
+    "ogre": {
+      "de": "Oger (DSA)"
+    },
+    "orc": {
+      "de": "Orks (DSA)"
+    },
+    "troll": {
+      "de": "Trolle (DSA)"
+    }
+  },
+  "packages": [
+    {
+      "species": "achaz",
+      "category": "names",
+      "folk": "dsa_achaz",
+      "files": [
+        {
+          "path": "de.achaz.dsa_achaz.names.json",
+          "language": "de",
+          "folk": "dsa_achaz",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "achaz",
+      "category": "settlements",
+      "folk": "dsa_achaz",
+      "files": [
+        {
+          "path": "de.achaz.dsa_achaz.settlements.json",
+          "language": "de",
+          "folk": "dsa_achaz",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_al_anfa",
+      "files": [
+        {
+          "path": "de.human.dsa_al_anfa.names.json",
+          "language": "de",
+          "folk": "dsa_al_anfa",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_al_anfa_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_al_anfa_adel.names.json",
+          "language": "de",
+          "folk": "dsa_al_anfa_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_albernia",
+      "files": [
+        {
+          "path": "de.human.dsa_albernia.names.json",
+          "language": "de",
+          "folk": "dsa_albernia",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_albernia_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_albernia_adel.names.json",
+          "language": "de",
+          "folk": "dsa_albernia_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_alchimisten",
+      "files": [
+        {
+          "path": "de.human.dsa_alchimisten.names.json",
+          "language": "de",
+          "folk": "dsa_alchimisten",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_alhani",
+      "files": [
+        {
+          "path": "de.human.dsa_alhani.names.json",
+          "language": "de",
+          "folk": "dsa_alhani",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "settlements",
+      "folk": "dsa_alhani",
+      "files": [
+        {
+          "path": "de.human.dsa_alhani.settlements.json",
+          "language": "de",
+          "folk": "dsa_alhani",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_almada",
+      "files": [
+        {
+          "path": "de.human.dsa_almada.names.json",
+          "language": "de",
+          "folk": "dsa_almada",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_almada_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_almada_adel.names.json",
+          "language": "de",
+          "folk": "dsa_almada_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_alrik",
+      "files": [
+        {
+          "path": "de.human.dsa_alrik.names.json",
+          "language": "de",
+          "folk": "dsa_alrik",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_andergast",
+      "files": [
+        {
+          "path": "de.human.dsa_andergast.names.json",
+          "language": "de",
+          "folk": "dsa_andergast",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "procedural",
+      "folk": "dsa_andergast",
+      "files": [
+        {
+          "path": "de.human.dsa_andergast.procedural.json",
+          "language": "de",
+          "folk": "dsa_andergast",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_andergast_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_andergast_adel.names.json",
+          "language": "de",
+          "folk": "dsa_andergast_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_aranien",
+      "files": [
+        {
+          "path": "de.human.dsa_aranien.names.json",
+          "language": "de",
+          "folk": "dsa_aranien",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_aranien_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_aranien_adel.names.json",
+          "language": "de",
+          "folk": "dsa_aranien_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "names",
+      "folk": "dsa_auelfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_auelfen.names.json",
+          "language": "de",
+          "folk": "dsa_auelfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "procedural",
+      "folk": "dsa_auelfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_auelfen.procedural.json",
+          "language": "de",
+          "folk": "dsa_auelfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_befreite_schattenlande",
+      "files": [
+        {
+          "path": "de.human.dsa_befreite_schattenlande.names.json",
+          "language": "de",
+          "folk": "dsa_befreite_schattenlande",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "dwarf",
+      "category": "names",
+      "folk": "dsa_bleichlinge",
+      "files": [
+        {
+          "path": "de.dwarf.dsa_bleichlinge.names.json",
+          "language": "de",
+          "folk": "dsa_bleichlinge",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_bornland",
+      "files": [
+        {
+          "path": "de.human.dsa_bornland.names.json",
+          "language": "de",
+          "folk": "dsa_bornland",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_bornland_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_bornland_adel.names.json",
+          "language": "de",
+          "folk": "dsa_bornland_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_boron",
+      "files": [
+        {
+          "path": "de.human.dsa_boron.names.json",
+          "language": "de",
+          "folk": "dsa_boron",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_boron_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_boron_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_boron_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_bosparaner",
+      "files": [
+        {
+          "path": "de.human.dsa_bosparaner.names.json",
+          "language": "de",
+          "folk": "dsa_bosparaner",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "settlements",
+      "folk": "dsa_bosparaner",
+      "files": [
+        {
+          "path": "de.human.dsa_bosparaner.settlements.json",
+          "language": "de",
+          "folk": "dsa_bosparaner",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_bosparaner_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_bosparaner_adel.names.json",
+          "language": "de",
+          "folk": "dsa_bosparaner_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "dwarf",
+      "category": "names",
+      "folk": "dsa_brobim",
+      "files": [
+        {
+          "path": "de.dwarf.dsa_brobim.names.json",
+          "language": "de",
+          "folk": "dsa_brobim",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_buehnenmagier",
+      "files": [
+        {
+          "path": "de.human.dsa_buehnenmagier.names.json",
+          "language": "de",
+          "folk": "dsa_buehnenmagier",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_bukanier",
+      "files": [
+        {
+          "path": "de.human.dsa_bukanier.names.json",
+          "language": "de",
+          "folk": "dsa_bukanier",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "procedural",
+      "folk": "dsa_bukanier",
+      "files": [
+        {
+          "path": "de.human.dsa_bukanier.procedural.json",
+          "language": "de",
+          "folk": "dsa_bukanier",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_chirakah",
+      "files": [
+        {
+          "path": "de.human.dsa_chirakah.names.json",
+          "language": "de",
+          "folk": "dsa_chirakah",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_cyclopen",
+      "files": [
+        {
+          "path": "de.human.dsa_cyclopen.names.json",
+          "language": "de",
+          "folk": "dsa_cyclopen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_efferd",
+      "files": [
+        {
+          "path": "de.human.dsa_efferd.names.json",
+          "language": "de",
+          "folk": "dsa_efferd",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_efferd_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_efferd_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_efferd_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_elemiten",
+      "files": [
+        {
+          "path": "de.human.dsa_elemiten.names.json",
+          "language": "de",
+          "folk": "dsa_elemiten",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "names",
+      "folk": "dsa_elfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_elfen.names.json",
+          "language": "de",
+          "folk": "dsa_elfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "procedural",
+      "folk": "dsa_elfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_elfen.procedural.json",
+          "language": "de",
+          "folk": "dsa_elfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_ferkina",
+      "files": [
+        {
+          "path": "de.human.dsa_ferkina.names.json",
+          "language": "de",
+          "folk": "dsa_ferkina",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "goblin",
+      "category": "names",
+      "folk": "dsa_festumer_goblins",
+      "files": [
+        {
+          "path": "de.goblin.dsa_festumer_goblins.names.json",
+          "language": "de",
+          "folk": "dsa_festumer_goblins",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "names",
+      "folk": "dsa_firnelfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_firnelfen.names.json",
+          "language": "de",
+          "folk": "dsa_firnelfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "procedural",
+      "folk": "dsa_firnelfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_firnelfen.procedural.json",
+          "language": "de",
+          "folk": "dsa_firnelfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_firun",
+      "files": [
+        {
+          "path": "de.human.dsa_firun.names.json",
+          "language": "de",
+          "folk": "dsa_firun",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_firun_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_firun_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_firun_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_fjarninger",
+      "files": [
+        {
+          "path": "de.human.dsa_fjarninger.names.json",
+          "language": "de",
+          "folk": "dsa_fjarninger",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_freie_staedte",
+      "files": [
+        {
+          "path": "de.human.dsa_freie_staedte.names.json",
+          "language": "de",
+          "folk": "dsa_freie_staedte",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_freie_staedte_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_freie_staedte_adel.names.json",
+          "language": "de",
+          "folk": "dsa_freie_staedte_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_garetien",
+      "files": [
+        {
+          "path": "de.human.dsa_garetien.names.json",
+          "language": "de",
+          "folk": "dsa_garetien",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_garetien_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_garetien_adel.names.json",
+          "language": "de",
+          "folk": "dsa_garetien_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "procedural",
+      "folk": "dsa_garetien_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_garetien_adel.procedural.json",
+          "language": "de",
+          "folk": "dsa_garetien_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_gaukler",
+      "files": [
+        {
+          "path": "de.human.dsa_gaukler.names.json",
+          "language": "de",
+          "folk": "dsa_gaukler",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_gjalsker",
+      "files": [
+        {
+          "path": "de.human.dsa_gjalsker.names.json",
+          "language": "de",
+          "folk": "dsa_gjalsker",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_gladiatoren",
+      "files": [
+        {
+          "path": "de.human.dsa_gladiatoren.names.json",
+          "language": "de",
+          "folk": "dsa_gladiatoren",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "goblin",
+      "category": "names",
+      "folk": "dsa_goblins",
+      "files": [
+        {
+          "path": "de.goblin.dsa_goblins.names.json",
+          "language": "de",
+          "folk": "dsa_goblins",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_greifenfurt",
+      "files": [
+        {
+          "path": "de.human.dsa_greifenfurt.names.json",
+          "language": "de",
+          "folk": "dsa_greifenfurt",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_greifenfurt_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_greifenfurt_adel.names.json",
+          "language": "de",
+          "folk": "dsa_greifenfurt_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "grolm",
+      "category": "names",
+      "folk": "dsa_grolme",
+      "files": [
+        {
+          "path": "de.grolm.dsa_grolme.names.json",
+          "language": "de",
+          "folk": "dsa_grolme",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "grolm",
+      "category": "procedural",
+      "folk": "dsa_grolme",
+      "files": [
+        {
+          "path": "de.grolm.dsa_grolme.procedural.json",
+          "language": "de",
+          "folk": "dsa_grolme",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_halbgoetter",
+      "files": [
+        {
+          "path": "de.human.dsa_halbgoetter.names.json",
+          "language": "de",
+          "folk": "dsa_halbgoetter",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_hesinde",
+      "files": [
+        {
+          "path": "de.human.dsa_hesinde.names.json",
+          "language": "de",
+          "folk": "dsa_hesinde",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_hesinde_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_hesinde_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_hesinde_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "names",
+      "folk": "dsa_hochelfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_hochelfen.names.json",
+          "language": "de",
+          "folk": "dsa_hochelfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_hoher_norden",
+      "files": [
+        {
+          "path": "de.human.dsa_hoher_norden.names.json",
+          "language": "de",
+          "folk": "dsa_hoher_norden",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_horasreich",
+      "files": [
+        {
+          "path": "de.human.dsa_horasreich.names.json",
+          "language": "de",
+          "folk": "dsa_horasreich",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_horasreich_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_horasreich_adel.names.json",
+          "language": "de",
+          "folk": "dsa_horasreich_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "dwarf",
+      "category": "names",
+      "folk": "dsa_huegelzwerge",
+      "files": [
+        {
+          "path": "de.dwarf.dsa_huegelzwerge.names.json",
+          "language": "de",
+          "folk": "dsa_huegelzwerge",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_ingerimm",
+      "files": [
+        {
+          "path": "de.human.dsa_ingerimm.names.json",
+          "language": "de",
+          "folk": "dsa_ingerimm",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_ingerimm_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_ingerimm_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_ingerimm_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_kemi",
+      "files": [
+        {
+          "path": "de.human.dsa_kemi.names.json",
+          "language": "de",
+          "folk": "dsa_kemi",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "settlements",
+      "folk": "dsa_kemi",
+      "files": [
+        {
+          "path": "de.human.dsa_kemi.settlements.json",
+          "language": "de",
+          "folk": "dsa_kemi",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_kosch",
+      "files": [
+        {
+          "path": "de.human.dsa_kosch.names.json",
+          "language": "de",
+          "folk": "dsa_kosch",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "procedural",
+      "folk": "dsa_kosch",
+      "files": [
+        {
+          "path": "de.human.dsa_kosch.procedural.json",
+          "language": "de",
+          "folk": "dsa_kosch",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_kosch_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_kosch_adel.names.json",
+          "language": "de",
+          "folk": "dsa_kosch_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_magiernamen",
+      "files": [
+        {
+          "path": "de.human.dsa_magiernamen.names.json",
+          "language": "de",
+          "folk": "dsa_magiernamen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_maraskan",
+      "files": [
+        {
+          "path": "de.human.dsa_maraskan.names.json",
+          "language": "de",
+          "folk": "dsa_maraskan",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_nivesen",
+      "files": [
+        {
+          "path": "de.human.dsa_nivesen.names.json",
+          "language": "de",
+          "folk": "dsa_nivesen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_norbarden",
+      "files": [
+        {
+          "path": "de.human.dsa_norbarden.names.json",
+          "language": "de",
+          "folk": "dsa_norbarden",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_nordmarken",
+      "files": [
+        {
+          "path": "de.human.dsa_nordmarken.names.json",
+          "language": "de",
+          "folk": "dsa_nordmarken",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_nordmarken_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_nordmarken_adel.names.json",
+          "language": "de",
+          "folk": "dsa_nordmarken_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_nordprovinzen",
+      "files": [
+        {
+          "path": "de.human.dsa_nordprovinzen.names.json",
+          "language": "de",
+          "folk": "dsa_nordprovinzen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "settlements",
+      "folk": "dsa_nordprovinzen",
+      "files": [
+        {
+          "path": "de.human.dsa_nordprovinzen.settlements.json",
+          "language": "de",
+          "folk": "dsa_nordprovinzen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_nostria",
+      "files": [
+        {
+          "path": "de.human.dsa_nostria.names.json",
+          "language": "de",
+          "folk": "dsa_nostria",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "procedural",
+      "folk": "dsa_nostria",
+      "files": [
+        {
+          "path": "de.human.dsa_nostria.procedural.json",
+          "language": "de",
+          "folk": "dsa_nostria",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_nostria_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_nostria_adel.names.json",
+          "language": "de",
+          "folk": "dsa_nostria_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "ogre",
+      "category": "names",
+      "folk": "dsa_oger",
+      "files": [
+        {
+          "path": "de.ogre.dsa_oger.names.json",
+          "language": "de",
+          "folk": "dsa_oger",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "orc",
+      "category": "names",
+      "folk": "dsa_orks",
+      "files": [
+        {
+          "path": "de.orc.dsa_orks.names.json",
+          "language": "de",
+          "folk": "dsa_orks",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_peraine",
+      "files": [
+        {
+          "path": "de.human.dsa_peraine.names.json",
+          "language": "de",
+          "folk": "dsa_peraine",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_peraine_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_peraine_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_peraine_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_perricum",
+      "files": [
+        {
+          "path": "de.human.dsa_perricum.names.json",
+          "language": "de",
+          "folk": "dsa_perricum",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_perricum_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_perricum_adel.names.json",
+          "language": "de",
+          "folk": "dsa_perricum_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_phex",
+      "files": [
+        {
+          "path": "de.human.dsa_phex.names.json",
+          "language": "de",
+          "folk": "dsa_phex",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_phex_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_phex_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_phex_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_praios",
+      "files": [
+        {
+          "path": "de.human.dsa_praios.names.json",
+          "language": "de",
+          "folk": "dsa_praios",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_praios_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_praios_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_praios_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_rabenmark",
+      "files": [
+        {
+          "path": "de.human.dsa_rabenmark.names.json",
+          "language": "de",
+          "folk": "dsa_rabenmark",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_rabenmark_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_rabenmark_adel.names.json",
+          "language": "de",
+          "folk": "dsa_rabenmark_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_rahja",
+      "files": [
+        {
+          "path": "de.human.dsa_rahja.names.json",
+          "language": "de",
+          "folk": "dsa_rahja",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_rahja_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_rahja_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_rahja_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_rommilyser_mark",
+      "files": [
+        {
+          "path": "de.human.dsa_rommilyser_mark.names.json",
+          "language": "de",
+          "folk": "dsa_rommilyser_mark",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_rommilyser_mark_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_rommilyser_mark_adel.names.json",
+          "language": "de",
+          "folk": "dsa_rommilyser_mark_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_rondra",
+      "files": [
+        {
+          "path": "de.human.dsa_rondra.names.json",
+          "language": "de",
+          "folk": "dsa_rondra",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_rondra_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_rondra_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_rondra_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "dwarf",
+      "category": "names",
+      "folk": "dsa_rote_zwerge",
+      "files": [
+        {
+          "path": "de.dwarf.dsa_rote_zwerge.names.json",
+          "language": "de",
+          "folk": "dsa_rote_zwerge",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_schattenlande",
+      "files": [
+        {
+          "path": "de.human.dsa_schattenlande.names.json",
+          "language": "de",
+          "folk": "dsa_schattenlande",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_schattenlande_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_schattenlande_adel.names.json",
+          "language": "de",
+          "folk": "dsa_schattenlande_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_selem",
+      "files": [
+        {
+          "path": "de.human.dsa_selem.names.json",
+          "language": "de",
+          "folk": "dsa_selem",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "names",
+      "folk": "dsa_shakagra",
+      "files": [
+        {
+          "path": "de.elf.dsa_shakagra.names.json",
+          "language": "de",
+          "folk": "dsa_shakagra",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_sonnenmark",
+      "files": [
+        {
+          "path": "de.human.dsa_sonnenmark.names.json",
+          "language": "de",
+          "folk": "dsa_sonnenmark",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_sonnenmark_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_sonnenmark_adel.names.json",
+          "language": "de",
+          "folk": "dsa_sonnenmark_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "names",
+      "folk": "dsa_steppenelfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_steppenelfen.names.json",
+          "language": "de",
+          "folk": "dsa_steppenelfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_svellttal",
+      "files": [
+        {
+          "path": "de.human.dsa_svellttal.names.json",
+          "language": "de",
+          "folk": "dsa_svellttal",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "procedural",
+      "folk": "dsa_svellttal",
+      "files": [
+        {
+          "path": "de.human.dsa_svellttal.procedural.json",
+          "language": "de",
+          "folk": "dsa_svellttal",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_thalusien",
+      "files": [
+        {
+          "path": "de.human.dsa_thalusien.names.json",
+          "language": "de",
+          "folk": "dsa_thalusien",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_thorwal",
+      "files": [
+        {
+          "path": "de.human.dsa_thorwal.names.json",
+          "language": "de",
+          "folk": "dsa_thorwal",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_tobrien",
+      "files": [
+        {
+          "path": "de.human.dsa_tobrien.names.json",
+          "language": "de",
+          "folk": "dsa_tobrien",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_tobrien_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_tobrien_adel.names.json",
+          "language": "de",
+          "folk": "dsa_tobrien_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_tocamuyac",
+      "files": [
+        {
+          "path": "de.human.dsa_tocamuyac.names.json",
+          "language": "de",
+          "folk": "dsa_tocamuyac",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_travia",
+      "files": [
+        {
+          "path": "de.human.dsa_travia.names.json",
+          "language": "de",
+          "folk": "dsa_travia",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_travia_heilige",
+      "files": [
+        {
+          "path": "de.human.dsa_travia_heilige.names.json",
+          "language": "de",
+          "folk": "dsa_travia_heilige",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "troll",
+      "category": "names",
+      "folk": "dsa_trolle",
+      "files": [
+        {
+          "path": "de.troll.dsa_trolle.names.json",
+          "language": "de",
+          "folk": "dsa_trolle",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_trollzacker",
+      "files": [
+        {
+          "path": "de.human.dsa_trollzacker.names.json",
+          "language": "de",
+          "folk": "dsa_trollzacker",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_tsa",
+      "files": [
+        {
+          "path": "de.human.dsa_tsa.names.json",
+          "language": "de",
+          "folk": "dsa_tsa",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_tulamiden",
+      "files": [
+        {
+          "path": "de.human.dsa_tulamiden.names.json",
+          "language": "de",
+          "folk": "dsa_tulamiden",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_urtulamiden",
+      "files": [
+        {
+          "path": "de.human.dsa_urtulamiden.names.json",
+          "language": "de",
+          "folk": "dsa_urtulamiden",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_uthuria",
+      "files": [
+        {
+          "path": "de.human.dsa_uthuria.names.json",
+          "language": "de",
+          "folk": "dsa_uthuria",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_utulu",
+      "files": [
+        {
+          "path": "de.human.dsa_utulu.names.json",
+          "language": "de",
+          "folk": "dsa_utulu",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "names",
+      "folk": "dsa_waldelfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_waldelfen.names.json",
+          "language": "de",
+          "folk": "dsa_waldelfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "elf",
+      "category": "procedural",
+      "folk": "dsa_waldelfen",
+      "files": [
+        {
+          "path": "de.elf.dsa_waldelfen.procedural.json",
+          "language": "de",
+          "folk": "dsa_waldelfen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_waldmenschen",
+      "files": [
+        {
+          "path": "de.human.dsa_waldmenschen.names.json",
+          "language": "de",
+          "folk": "dsa_waldmenschen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "procedural",
+      "folk": "dsa_waldmenschen",
+      "files": [
+        {
+          "path": "de.human.dsa_waldmenschen.procedural.json",
+          "language": "de",
+          "folk": "dsa_waldmenschen",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_warunk",
+      "files": [
+        {
+          "path": "de.human.dsa_warunk.names.json",
+          "language": "de",
+          "folk": "dsa_warunk",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_warunk_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_warunk_adel.names.json",
+          "language": "de",
+          "folk": "dsa_warunk_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_weiden",
+      "files": [
+        {
+          "path": "de.human.dsa_weiden.names.json",
+          "language": "de",
+          "folk": "dsa_weiden",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_weiden_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_weiden_adel.names.json",
+          "language": "de",
+          "folk": "dsa_weiden_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_windhag",
+      "files": [
+        {
+          "path": "de.human.dsa_windhag.names.json",
+          "language": "de",
+          "folk": "dsa_windhag",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_windhag_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_windhag_adel.names.json",
+          "language": "de",
+          "folk": "dsa_windhag_adel",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_zahori",
+      "files": [
+        {
+          "path": "de.human.dsa_zahori.names.json",
+          "language": "de",
+          "folk": "dsa_zahori",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "dwarf",
+      "category": "names",
+      "folk": "dsa_zwerge",
+      "files": [
+        {
+          "path": "de.dwarf.dsa_zwerge.names.json",
+          "language": "de",
+          "folk": "dsa_zwerge",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "dwarf",
+      "category": "procedural",
+      "folk": "dsa_zwerge",
+      "files": [
+        {
+          "path": "de.dwarf.dsa_zwerge.procedural.json",
+          "language": "de",
+          "folk": "dsa_zwerge",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "islands",
+      "folk": "dsa_zyklopeninseln",
+      "files": [
+        {
+          "path": "de.human.dsa_zyklopeninseln.islands.json",
+          "language": "de",
+          "folk": "dsa_zyklopeninseln",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_zyklopeninseln",
+      "files": [
+        {
+          "path": "de.human.dsa_zyklopeninseln.names.json",
+          "language": "de",
+          "folk": "dsa_zyklopeninseln",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "settlements",
+      "folk": "dsa_zyklopeninseln",
+      "files": [
+        {
+          "path": "de.human.dsa_zyklopeninseln.settlements.json",
+          "language": "de",
+          "folk": "dsa_zyklopeninseln",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "species": "human",
+      "category": "names",
+      "folk": "dsa_zyklopeninseln_adel",
+      "files": [
+        {
+          "path": "de.human.dsa_zyklopeninseln_adel.names.json",
+          "language": "de",
+          "folk": "dsa_zyklopeninseln_adel",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

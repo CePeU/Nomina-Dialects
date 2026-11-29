@@ -1,0 +1,1335 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "dwarf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Zwerge (DSA)"
+    },
+    "folk": "dsa_bleichlinge"
+  },
+  "folks": {
+    "dsa_bleichlinge": {
+      "de": "Tiefzwerge (Bleichghule)"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aghira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aghira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agrab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Agrab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agschar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Agschar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aruu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aruu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brogta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brogta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brugha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brugha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drugha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Drugha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Druup"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Druup"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haarta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Haarta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huuschar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Huuschar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Looga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Looga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luute"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maagra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maagra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moghra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Moghra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murfu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Murfu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muufa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Muufa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noork"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Noork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roschar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Roschar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruupla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ruupla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Slaag"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Slaag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spuug"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Spuug"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trochta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trochta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tuurh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tuurh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ungre"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ungre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uxaa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uxaa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xoop"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xoop"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zapuul"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zapuul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adroch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adroch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alb(e)rik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alberik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alb(e)rik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Agsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardorag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardorag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aroom"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aroom"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bincht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bincht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blaak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blaak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braatz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Braatz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drurghi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Drurghi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Druup"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Druup"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gashrix"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gashrix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grasosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grasosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grook"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grook"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Horg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kinkel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kinkel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kraghtosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kraghtosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lamsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lamsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mumpf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mumpf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murgusch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Murgusch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naark"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Naark"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nogh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nogh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orkosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Puul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Puul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roscho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Roscho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Truum"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Truum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uschg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uschg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uxmox"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uxmox"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xaandrog"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xaandrog"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bleichlinge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zaag"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_bleichlinge_name_male",
+      "displayName": {
+        "de": "Tiefzwerge (Bleichghule): Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_bleichlinge_name_female",
+      "displayName": {
+        "de": "Tiefzwerge (Bleichghule): Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        89
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

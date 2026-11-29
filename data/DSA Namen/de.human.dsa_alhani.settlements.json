@@ -1,0 +1,223 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_alhani"
+  },
+  "folks": {
+    "dsa_alhani": {
+      "de": "Alhani"
+    }
+  },
+  "catalogs": {
+    "settlements": {
+      "displayName": {
+        "de": "Ortsnamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Al'zul"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Ortsnamen",
+              "sourceForm": "Al’zul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bey-el-Unukh"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Ortsnamen",
+              "sourceForm": "Bey-el-Unukh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "El'Sur"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Ortsnamen",
+              "sourceForm": "El’Sur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lors-Hunk"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Ortsnamen",
+              "sourceForm": "Lors-Hunk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sard'Husk"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Ortsnamen",
+              "sourceForm": "Sard’Husk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shamâlhamma"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Ortsnamen",
+              "sourceForm": "Shamâlhamma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "War-Hunk"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Ortsnamen",
+              "sourceForm": "War-Hunk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ysil'elah"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alhani"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 49,
+              "list": "Ortsnamen",
+              "sourceForm": "Ysil’elah"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_alhani_settlements",
+      "displayName": {
+        "de": "Alhani: Ortsnamen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "settlements",
+            "where": {
+              "tags": [
+                "settlements"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        49
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

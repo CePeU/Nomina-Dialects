@@ -1,0 +1,3028 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "troll-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Trolle (DSA)"
+    },
+    "folk": "dsa_trolle"
+  },
+  "folks": {
+    "dsa_trolle": {
+      "de": "Trolle"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aldascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aldascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amakscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amakscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bagoscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bagoscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bartoscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bartoscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borrcke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borrcke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Doscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dotscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dotscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Draschpatscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Draschpatscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durschanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Durschanna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ellermudd"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ellermudd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garlescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Garlescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gnoschda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gnoschda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Goscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Graschda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Graschda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grauramcke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grauramcke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grollcke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grollcke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grollgascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grollgascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gumuncke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gumuncke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horoschka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Horoschka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Illkscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Illkscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knopphild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Knopphild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knorralka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Knorralka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knorrholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Knorrholde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knoschpanke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Knoschpanke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krallschka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Krallschka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kraschta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kraschta(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kraschtar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kraschta(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kullamenke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kullamenke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Latschka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Latschka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Manscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Manscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moschgrimma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Moschgrimma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Murscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orrda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Orrda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pompffe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pompffe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roschara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Roschara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruppicke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ruppicke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmorka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Schmorka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schtemmke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Schtemmke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silberhaar"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Silberhaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tromprancke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tromprancke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trumpke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trumpke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urte"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Urte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wamruncke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wamruncke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wantascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wantascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agalosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Agalosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Allerbatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Allerbatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bagsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bagsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Banderatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Banderatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berkhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berkhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bombatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bombatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bomborosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bomborosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bompeldatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bompeldatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bortosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bortosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brototaksch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brototaksch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drollgomp"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Drollgomp"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durlatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Durlatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Forkhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Forkhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gneiserich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gneiserich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gnorix"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gnorix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gramumpf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gramumpf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Graugdasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Graugdasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimdasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimdasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grollombotsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grollombotsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grumatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grumatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gumbalodsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gumbalodsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilkhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ilkhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Katathmarr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Katathmarr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kerbhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kerbhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knopphold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Knopphold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knorzer"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Knorzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krallerwatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Krallerwatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krallulatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Krallulatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kraschtonn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kraschtonn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kroppgomp"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kroppgomp"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krumpelratsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Krumpelratsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Latsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Latsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luderdotsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Luderdotsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murdlatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Murdlatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Römpeldasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Römpeldasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronkhold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ronkhold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rumpold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rumpold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rurak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rurak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Straumpff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Straumpff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strock"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Strock"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strotromm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Strotromm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Struzz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Struzz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stubben"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stubben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarbasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tarbasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarkampf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tarkampf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tartzilman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tartzilman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torfkompf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torfkompf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tralluschampf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tralluschampf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Troddsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Troddsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trolltatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trolltatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tubolosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tubolosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tumpatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tumpatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wungwatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wungwatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ylkholt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ylkholt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ahnensänger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Ahnensänger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutsänger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Blutsänger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Frevler"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "der Frevler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Ketzer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "der Ketzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Traumspötter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "der Traumspötter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Ausgestoßene"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "die Ausgestoßene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Verlorene"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "die Verlorene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einarm"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Einarm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mondfelsenlauscher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Mondfelsenlauscher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mondmachtweber"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Mondmachtweber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkhauer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Ork(stumpf)hauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkstumpfhauer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Ork(stumpf)hauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silberhaar"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Silberhaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stumpfhauer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Stumpfhauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trollfaust"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Trollfaust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trollhau"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Trollhau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wimmelkriegerfreund"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Wimmelkriegerfreund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zottelhaar"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Zottelhaar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zweigesicht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Beinamen",
+              "sourceForm": "Zweigesicht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Argampf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Argampf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bumbartosch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Bumbartosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drolldarsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Drolldarsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gotschompf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Gotschompf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kambeltampf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Kambeltampf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Matschalatsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Matschalatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mulmartosch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Mulmartosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rudharsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Rudharsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trampeldasch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Trampeldasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trollgarsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Trollgarsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urmlatasch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Urmlatasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zumbeltosch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Sippennnamen der Trolle",
+              "sourceForm": "Zumbeltosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Malmartatsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Wuttänzer, die den Felsen spalten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Malmartatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tamperampf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Tränensammler, die die Sterne hören"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Tamperampf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarpatsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Taumelschreiter, die dem Ruf folgen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Tarpatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taschkopp"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Schattenflüsterer, die dem Mondfelsen lauschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Taschkopp"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tauthorkatsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Ahnenrufer, die das Vermächtnis hüten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Tauthorkatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tolpatatsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Vatertreue, deren Hände sehend sind"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Tolpatatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonkerompf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Dornenweber, die das Zwielicht kennen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Tonkerompf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tragatsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Blindgeborene, die das Dunkel sehen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Tragatsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tralleropp"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Traumspötter, die das Versprechen gaben"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Tralleropp"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traugatompf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_trolle",
+            "meaning": "Blutsänger, die die Wege siegeln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 87,
+              "list": "Stammesnamen der Trolle",
+              "sourceForm": "Traugatompf"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_trolle_name_male",
+      "displayName": {
+        "de": "Trolle: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_trolle_name_female",
+      "displayName": {
+        "de": "Trolle: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        87
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

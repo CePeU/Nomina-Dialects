@@ -1,0 +1,1356 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_hesinde"
+  },
+  "folks": {
+    "dsa_hesinde": {
+      "de": "Zwölfgötternamen: Hesinde"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Esindia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esindia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esindora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heshinje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heshinje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindajela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindajela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindajida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindajida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindelieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindelieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindeliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindelieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindiana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindiela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindiela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindigard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindigard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindigund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindigund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindigunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindigund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindite"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindite"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindjana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindjana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindjanka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindjanka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesinje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesinje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesinriette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesinriette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesinrike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesinri(e)ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesinrieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesinri(e)ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hexandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hexandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sindana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sindara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindiela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sindiela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindtraut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sindtraut(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindtraute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sindtraut(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindiago"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esindiago"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindiego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esindiego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esindio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesijavier"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesijavier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindagoras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindagoras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesinderik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesinderi(c)k"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesinderick"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesinderi(c)k"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindiago"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindiago"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindiander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindiander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindiano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindiano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindiego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindiego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindior"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindior"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindoran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindoran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindolph"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindolph"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindrick"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindrick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindrix"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindrix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hexander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hexander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindiego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sindiego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_hesinde",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sindion"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_hesinde_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Hesinde: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_hesinde_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Hesinde: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        73
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

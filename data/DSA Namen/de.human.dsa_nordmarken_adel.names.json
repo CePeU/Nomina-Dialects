@@ -1,0 +1,5770 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_nordmarken_adel"
+  },
+  "folks": {
+    "dsa_nordmarken_adel": {
+      "de": "Mittelreich: Nordmarken – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Altenfurt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Altenfurt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barschengrund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Barschengrund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vom Berg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "vom Berg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ebersdorf"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Ebersdorf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenhuett"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Eisenhuett"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Eisenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenwacht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Eisenwacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenwald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Eisenwald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elenvina"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Elenvina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnholz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Firnholz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Föhrenschild"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Föhrenschild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Graufurt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Graufurt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vom Großen Fluss"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "vom Großen Fluss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifax"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Greifax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halwartshof"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Halwartshof"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hardenfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Hardenfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herrenwalde"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Herrenwalde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ibenburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Ibenburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kaldenberg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Kaldenberg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kranick"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Kranick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liepenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Liepenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meilingen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Meilingen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nablafurt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Nablafurt(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nablafurten"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Nablafurt(en)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quakenbrück"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Quakenbrück"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Rabenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Riedenburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Riedenburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schleiffenröchte"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Schleiffenröchte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlüsselburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Schlüsselburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schnakensee"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Schnakensee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schönwald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Schönwald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schweinsfold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Schweinsfold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwertleihe"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Schwertleihe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinfels"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Steinfels"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sturmfels ä. H"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Sturmfels ä. H."
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tandosch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Tandosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tannwirk"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Tannwirk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiefenthal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Tiefenthal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafelde"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Tsafelde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Twergengrund"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Twergengrund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vairningen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Vairningen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weiseprein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "W eiseprein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weissenberg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "W eissenberg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfsstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Adelsnamen",
+              "sourceForm": "Wolfsstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adelgund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adelgund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adelgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adelgund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alueh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alueh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amadis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amadis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Auxilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Auxilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Basilissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Basilissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beregis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Beregis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bilhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bilhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boromada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calderine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Calderine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dhuoda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dhuoda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drahomira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Drahomira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Durinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eilada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eilada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elwene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elwene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ermelind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ermelind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fastrada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fastrada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frederun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Frederun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gelda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gelda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gezelin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gezelin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gratfride"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gratfri(e)de"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gratfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gratfri(e)de"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimmhel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grimmhel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Guda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Guda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gundelin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gundelin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hadelin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hadelin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harlindis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Harlindis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helmtrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Helmtrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hemma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hemma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ermenegild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "(H)ermenegild(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ermenegilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "(H)ermenegild(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hermenegild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "(H)ermenegild(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hermenegilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "(H)ermenegild(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindigund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindigund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Idra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Idra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Imelda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Imelda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isavena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isavena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iswen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Is(e)we(i)n(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iswene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Is(e)we(i)n(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iswein"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Is(e)we(i)n(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isweine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Is(e)we(i)n(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isewen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Is(e)we(i)n(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isewene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Is(e)we(i)n(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isewein"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Is(e)we(i)n(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iseweine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Is(e)we(i)n(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isfrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isfrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ituberga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ituberga (Itta)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ituberga (Itta)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ivetta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ivetta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jocasta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jocasta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jolenta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jolenta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lindwin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lindwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lioba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lioba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liudbirg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liud(t)birg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Liudtbirg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Liud(t)birg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luassa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luassa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lucasta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lucasta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luzia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Luzia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalberta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalberta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mafalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mafalda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbolena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbolena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maura"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maura"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mengard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Me(i)ngard(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mengarde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Me(i)ngard(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meingard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Me(i)ngard(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meingarde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Me(i)ngard(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miril"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Miril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noitburg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Noitburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odelinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Odelinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odewinse"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Odewinse"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Odrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Omelda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Omelda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainhuld"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainhuld(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainhulda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainhuld(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perihel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perihel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pheguda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phegu(n)da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phegunda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phegu(n)da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praialda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praialda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prainabirg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prainabirg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioberga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiob(i)erga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiobierga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiob(i)erga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praitrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praitrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabanna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rabanna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radegund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Radegund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Regintrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Regintrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Richild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Richild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Roana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rotrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rotrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rotrude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rotrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sabea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sabea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salaberga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Salab(i)erga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salabierga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Salab(i)erga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siric"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Siric"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Talina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Talina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travialin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travialin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsa(s)al(d)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsa(s)al(d)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsasala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsa(s)al(d)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsasalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsa(s)al(d)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Utsinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "utsinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Veriya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Veriya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wiltrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wiltrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Winifred"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Winifred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Witta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Witta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfrida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wolfrida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfrun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wulfrun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaberga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zaberga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaraffa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 39,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zaraffa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aarwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aarwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abbo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abbo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adalhard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adalhard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adalric"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adalric"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adelhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adelhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aedin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aedin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aidan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aidan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldebaran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aldebaran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amaldus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amaldus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amiel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amiel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angroban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angroban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrond"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angrond"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arsan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arsan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aureus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aureus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baldos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baldos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barnabas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Barnabas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Basin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Basin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bellermin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bellermin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bernhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bobar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bobar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boromar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronslob"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronslob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Celio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Celio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dankrath"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dankrath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donewald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Donewald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorcas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dorcas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ebruiel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ebruiel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eddo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eddo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdfrid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdfrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eremalrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eremalrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ernbrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ernbrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunhard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunhard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fulger"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fulger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garmwart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garmwart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gebbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gebbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerfrid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerfrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Godehard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Godehard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gorwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grifo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grifo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hagrian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hagrian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hagunald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hagunald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hartuwal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hartuwal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hechard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hechard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helmbrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helmbrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heridan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Heridan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindagoras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindagoras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilberian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hilberian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hlûthar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hlûthar(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hlûthard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hlûthar(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hraban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hraban(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hrabanus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hraban(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Humban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Humban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingeras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingeras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrawin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingrawin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Irian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jast"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jast"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jorgast"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jorgast"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalver"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kalver"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koradin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Koradin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leodegar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leodegar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuenhard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leuenhard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lucrann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lucrann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ma(e)dard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maedard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ma(e)dard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Manegold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Manegold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marborad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marborad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Markward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Markward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meinwerk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Meinwerk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merkan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Merkan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Morand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nerek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nerek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odumir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odumir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ossian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ossian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pagol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pagol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phewin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phewin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiobold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiobold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiogrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiopha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiopha(n)(tius)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiophatius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiopha(n)(tius)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiophan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiopha(n)(tius)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiophantius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiopha(n)(tius)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiostan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiostan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiowulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiowulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quendan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Quendan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabanus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rabanus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radbod"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Radbod"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Radulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reginbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Reginbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ron-dragoras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ron-dragoras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rupo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rupo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sandrad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sandrad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sigred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sirin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sirin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traviard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsamar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsamar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucuriard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ucuriard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vitold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vitold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Walram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wandregisil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wandregisil (Wando)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wando"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wandregisil (Wando)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Welferich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Welferich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Winfrid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Winfrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wunnemar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wunnemar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yendan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nordmarken_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 40,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yendan"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_nordmarken_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Nordmarken – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_nordmarken_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Nordmarken – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        39,
+        40
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,8642 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_garetien"
+  },
+  "folks": {
+    "dsa_garetien": {
+      "de": "Mittelreich: Garetien"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Adaque"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Adaque"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldare"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aldare"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alruna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alruna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alvide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alvide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alwene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alwene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardare"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ardare"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Binya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Binya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birsel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Birsel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boriane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Celissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Celissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Charine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Coris"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Coris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Coruna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Coruna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Derya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Derya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dhana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dhana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dilga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dilga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dimiona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dimiona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dirione"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dirione"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doride"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Doride"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dralina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dralina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dramina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dramina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duridanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Duridanya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dythlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dythlind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dythlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dythlind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Edala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Edala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Efferdane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elwene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elwene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emer"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Emer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fiana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firisa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firisa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firuna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firuna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ginaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ginaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Girte"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Girte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glenna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Glenna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunelde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunelde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gurnhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gurnhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hannafrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hannafrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heiltrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heiltrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heiltrude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heiltrud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesindiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hesine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hitta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hitta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrimma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingrimma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrimiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingrimiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Isida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jadwiga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jadwiga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Josmine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Josmine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Junivera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Junivera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khorena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khorena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kysira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kysira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Larona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Larona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leonore"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leonore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lidda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lidda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Losiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Losiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ludilla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ludilla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lutisana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lutisana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oleana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oleana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olorande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olorande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ondinai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ondinai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ondwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ondwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Palinai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Palinai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perdia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perdia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perainiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiadne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiadne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prajosmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prajosmin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quenia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Quenia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quelina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Quelina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quisira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Quisira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjalieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjalieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rahjane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhodena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rhodena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Roana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rohaja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondirai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondirai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondriane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rovena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rovena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rudane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rudane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saginta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Saginta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sa-Seline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sa-Selin(d)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sa-Selinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sa-Selin(d)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumudai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumudai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sylvette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sylvette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalionmel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thalionmel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thornia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thornia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thyria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thyria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Titina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Titina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsaja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Turike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulinai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulinai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulmia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ulmia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uthjane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uthjane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Utsinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Utsinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viridia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Viridia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vistella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vistella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wilimai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wilimai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xaida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xaida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xaviera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xaviera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xerane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xerane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xinda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xinda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasinthe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasinthe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasmina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasmina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yassia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yassia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yelinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yelinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yola"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yolande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yolande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yosmina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yosmina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yppolita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yppolita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ysilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ysilda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zelda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zelda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zidane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zidane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zylva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 33,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zylva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Adran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrond"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angrond"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anjun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anjun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Answin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Answin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angildbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angildbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardo(r)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baltram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baltram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Berman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bernhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bernhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bogumil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bogumil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bomil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bomil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bosper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bosper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bredo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bredo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Burgol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Burgol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Burian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Burian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Colgan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Colgan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Connar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Connar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cordovan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cordovan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Curthan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Curthan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cyberian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cyberian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Danos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Darian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dirion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dirion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Drego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eberhelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eberhelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Edo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Edo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Edorian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Edorian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elbrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elbrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elgor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elgor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmeran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Emmeran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erlan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erlan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erzian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erzian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Falk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Falk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Felian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Felian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fingorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fingorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geppert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Geppert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerding"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerding"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gernot"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gernot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Geron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Geron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gishelm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gishelm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Groben"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Groben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grordan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grordan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grorthin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grorthin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gumbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gumbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haldan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haldan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helmbrecht"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helmbrecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helme"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Helme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hilbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilgert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hilgert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Igalf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Igalf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Igan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Igan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Irian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jobdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jobdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jost"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "]ost"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kalman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lares"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lares"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lechdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lechdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linnert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Linnert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Losan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Losan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ludor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lu(i)dor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Luidor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lu(i)dor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Melcher"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Melcher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moribert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Moribert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Movert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Movert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odilbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odilbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odilon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odilon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ogdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olger"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orlan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Or(e)lan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orelan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Or(e)lan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pagol"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pagol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Parainor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Parainor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Parinor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Parinor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peradan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peradan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perval"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perval"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pisidian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pisidian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioslob"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioslob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiosmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quanion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Quanion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quendan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Quendan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Quin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Radulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjadan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjadan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rank"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rank"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rauert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rauert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raulbrin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raulbrin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Reo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Reto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Roban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Roban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rukus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rukus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rumpo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rumpo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salix"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Salix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Savertin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Savertin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seffel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Seffel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sequin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sequin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigerain"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sigerain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sigman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sindar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stordan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stordan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thallian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thallian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thisdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thisdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Timshal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Timshal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travidan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travi(a)dan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traviadan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travi(a)dan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsafried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsafried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsadan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsadan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Udalf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Udalf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Udildor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Udildor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugalf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugalf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugdalf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugdalf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugdan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ugo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ungolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ungolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valpo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Valpo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viburn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Viburn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vitus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vitus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Voltan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Voltan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xindan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xindan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeppert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xeppert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xerber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xerber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yantur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yantur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yendan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yendan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yendar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yendar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yendor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yendor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zondan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zondan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zolthan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zolthan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zordan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zordan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adersin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Adersin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Algerein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Algerein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anjuhal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Anjuhal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arberdan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Arberdan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arres"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Arres"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arsteener"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Arsteener"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Babek"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Babek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bachental"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Bachental"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bellentor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Bellentor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Berlind"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Berlind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bodiak"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Bodiak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bruchklinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Bruchklinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Burkherdall"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Burkherdall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Damotil"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Damotil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darben"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Darben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dargel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Dargel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darpater"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Darpater"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Daske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dinckel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Dinckel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorcken"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Dorcken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durenald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Durenald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ehrwald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Ehrwald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Eisinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Engstrand"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Engstrand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eslebon"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Eslebon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fassmacher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Fassmacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Femel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Femel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fidian"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Fidian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fleischhauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Fleischhauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fredor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Fredor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fuxfell"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Fuxfell"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Galdifei"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Galdifei"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garether"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Garether"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gemiol"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Gemiol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerdenwald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Gerdenwald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerrholt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Gerrholt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerrich"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Gerrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerstenbauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Gerstenbauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gesse"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Gesse"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glimmerdiek"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Glimmerdiek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorbas"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Gorbas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grabensalb"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Grabensalb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Groterian"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Groterian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grunder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Grunder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hainsate"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Hainsate"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harnischmacher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Harnischmacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hartsteener"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Hartsteener"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helmisch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Helmisch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hiligon"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Hiligon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Honorald"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Honorald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Horger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horigan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Horigan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huisdorn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Huisdorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hullheimer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Hullheimer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Inke"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Inke(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Inken"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Inke(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jochmeier"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Jochmeier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jolen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Jolen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karolus"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Karolus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keres"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Keres"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korber"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Korber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kormin"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Kormin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korninger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Korninger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lassan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Lassan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lindenbauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Lindenbauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linnenschneider"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Linnenschneider"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lonnert"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Lonnert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marnion"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Marnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maurenbrecher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Maurenbrecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meeltheuer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Meeltheuer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Musker"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Musker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nattel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Nattel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neuwirt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Neuwirt(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neuwirth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Neuwirt(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Obernhofer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": ".Obernhofer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Okenheld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Okenheld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olben"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Olben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oldenport"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Oldenport"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkenhau"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Orkenhau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ottresker"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Ottresker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainlober"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Perain(s)lober"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainslober"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Perain(s)lober"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peresen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Peresen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Plötzbogen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Plötzbogen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiostreu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Praiostreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pulether"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Pulether"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quarzen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Quarzen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rastburger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Rastburger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rogel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Rogel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rodiak"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Rodiak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rundarek"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Rundarek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ruttel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Ruttel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlunder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Schlunder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sculptor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Sculptor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seehoff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Seehoff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silkwies"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Silkwies"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonnfelder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Sonnfelder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spichbrecher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Spichbrecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinhauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Steinhauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stellmach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Stellmach(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stellmacher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Stellmach(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stoerrebrandt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Stoerrebrandt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tannhaus"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Tannhaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Toberen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Toberen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trallo"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Trallo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travinger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Travinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treublatt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Treublatt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Triffon"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Triffon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tucher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Tucher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tulop"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Tulop"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfaran"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Ulfaran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Unterbauer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Unterbauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Winkelhauser"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Winkelhauser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Winterkalt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Winterkalt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wollweber"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Wollweber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zornbold"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Zornbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zandor"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Zandor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zeel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Zeel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zerte"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Zerte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zweischwert"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_garetien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 34,
+              "list": "Familiennamen",
+              "sourceForm": "Zweischwert"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_garetien_name_male",
+      "displayName": {
+        "de": "Mittelreich: Garetien: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_garetien_name_female",
+      "displayName": {
+        "de": "Mittelreich: Garetien: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        33,
+        34
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

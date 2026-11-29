@@ -1,0 +1,1291 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_alchimisten"
+  },
+  "folks": {
+    "dsa_alchimisten": {
+      "de": "Bühnen- & Künstlernamen: Alchimisten & Heiler"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Brauberta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brauberta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hakim"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hakim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heidrun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heidrun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heilgrit"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heilgrit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hexlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hexlind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tinctura"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tinctura"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsalind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tsalind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wehfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wehfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alchimico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alchimico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hakima"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hakima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hexander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hexander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laborix"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Laborix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perainfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tincturos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tincturos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zurbaran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zurbaran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Agricola"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Agricola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alchimicus"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Alchimicus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Hakim"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "al'Hakim(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Hakima"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "al'Hakim(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Kimiya"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "al'Kimiya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Antidot"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Antidot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balsam"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Balsam(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balsamo"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Balsam(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Giftmischer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Giftmischer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldregen"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Goldregen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Guttrunk"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Guttrunk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heilarius"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Heilarius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heilmacher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Heilmacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heilsalb"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Heilsalb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horuschenkern"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Horuschenkern"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koschbasalt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Koschbasalt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kupfertrunck"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": ".Kupfertrunck"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lotoshauch"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Lotoshauch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nothelfer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Nothelfer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olginsud"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Olginsud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainehilf"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Perainehilf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perainetreu"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Perainetreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pestspor"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Pestspor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quecksilber"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Quecksilber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salbarius"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Salbarius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmerz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Schmerz(stiller)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmerzstiller"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Schmerz(stiller)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarneles"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Tarneles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tausendwasser"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Tausendwasser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiefschluck"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Tiefschluck"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonicum"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Tonicum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsahilf"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Tsahilf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Warzenfein"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Warzenfein(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Warzenfeind"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Warzenfein(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wehmacher"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Wehmacher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wirselgruber"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Wirselgruber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wunderlich"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Wunderlich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wundersam"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Wundersam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wundheiler"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Wundheiler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zauberhand"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alchimisten"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Zauberhand"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_alchimisten_name_male",
+      "displayName": {
+        "de": "Bühnen- & Künstlernamen: Alchimisten & Heiler: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_alchimisten_name_female",
+      "displayName": {
+        "de": "Bühnen- & Künstlernamen: Alchimisten & Heiler: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        36
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

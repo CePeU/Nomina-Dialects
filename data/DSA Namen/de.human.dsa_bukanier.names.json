@@ -1,0 +1,2580 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_bukanier"
+  },
+  "folks": {
+    "dsa_bukanier": {
+      "de": "Südmeer & Bukanier"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alrecha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrecha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriqa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alriqa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amaxia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amaxia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balies"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Balies"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cheska"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cheska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Culita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Culita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschinna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dschinna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunjanella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dunjanella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effe(lia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Effe(lia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elriqa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elriqa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hallah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hallah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hammerfausta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hammerfausta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hequitella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hequitella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Honkaekka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Honkaekka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Illa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Illa(na)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Illana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Illa(na)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jamalita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jamalita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karyba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karyb(di)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karybdia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karyb(di)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karys"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karys"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laila-Li"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Laila-Li"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Manna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Manna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbella-To"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbella-To"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marchesca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marchesca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Meralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mihi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mihi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Muna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nahemia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nahemia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Niri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perdita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perdita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perizella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Perizella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quekka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Quekka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ramira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ramira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Resheminis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Resheminis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rizella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rizella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shilaes"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shilaes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sila-He"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sila-He"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorwallia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thorwallia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vanja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vanja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zilla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zilla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abulondrio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abulondrio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Achmedio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Achmedio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alevson"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alevson"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrechio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrechio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alreq"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alreq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'Rik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al'Rik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Balio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bo(rro)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bo(rro)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chalico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Chalico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charumpo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Charumpo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dado"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dado"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschadirmez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dschadirmez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Efferdito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Efferdito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Effrayim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Effrayim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elreq"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elreq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hammerfausto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hammerfausto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hammo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hammo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horatez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Horatez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ischa-Ko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ischa-Ko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jocke"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jocke(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jockel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jocke(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karmalio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karmalio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karydor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karydor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasimez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kasimez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lafran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lafran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mokko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mokko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nadanero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nadanero"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olporio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olporio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rafidez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rafidez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahjivio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahjivio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rubannio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rubannio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seffel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Seffel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafnirez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Swafnirez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tammtan-Sun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tammtan-Sun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarhito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tarhito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Taro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonkuez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tonkuez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasimio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yasimio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yelmez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yelmez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yelrigo-Tsche"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yelrigo-Tsche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yussufiego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yussufiego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrechsonno"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Alrechsonno/-dottira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrechdottira"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Alrechsonno/-dottira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amanyas"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Amanyas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bochsbanniez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Bochsbanniez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borotigez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Borotigez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borretos"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Borretos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "de Sores"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "de Sores"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "di Diago"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "di Diago"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschelefsonno"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Dschelefsonno /-dottira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschelefdottira"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Dschelefsonno /-dottira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faizaluez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Faizaluez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hakenhand"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Hakenhand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hananduez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Hananduez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Itzingeros"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Itzingeros"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marnez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Marnez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mendez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Mendez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nadaljeff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Nadaljeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olgerdaz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Olgerdaz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rodiakez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Rodiakez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rubanez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Rubanez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sappazerez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Sappazerez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seebär"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Seebär"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stoppelbart"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Stoppelbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Strutzas"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Strutzas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumuarez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Sumuarez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travayez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Travayez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wadrunez"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Wadrunez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wertimolioz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Wertimolioz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wogenbrecher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Wogenbrecher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfirsonno"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "W ulfirsonno /-dottira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfirdottira"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "W ulfirsonno /-dottira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zumbelios"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bukanier"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 54,
+              "list": "Nachnamen",
+              "sourceForm": "Zumbelios"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_bukanier_name_male",
+      "displayName": {
+        "de": "Südmeer & Bukanier: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_bukanier_name_female",
+      "displayName": {
+        "de": "Südmeer & Bukanier: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        54
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

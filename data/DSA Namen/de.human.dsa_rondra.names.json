@@ -1,0 +1,2595 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_rondra"
+  },
+  "folks": {
+    "dsa_rondra": {
+      "de": "Zwölfgötternamen: Rondra"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Anarondra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Anarondra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arondriella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arondriella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Riondhara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Riondhara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Riondra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Riondra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondirai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondirai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrabel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrabel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrabeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrabeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrabirg"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrabirg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondradane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondradane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondradora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondradora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondraga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondragabund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondragabund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondra(h)ja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrahja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondra(h)ja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraldis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondraldis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraleude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondraleude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondralis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondramaid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondramaid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondramea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondramea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondranike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondranike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondranita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondranita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondranite"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondranite"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondranja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondranja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrariadne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrariadne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondreike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondreike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondressa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondressa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrewka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrewka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrharika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrharika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondriane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrieke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrinea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrinea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrique"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondrique"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondwitha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rondwitha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ronja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rontravia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rontravia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rahandrat"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rahandrat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Randrat"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Randrat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondemar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondemar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondeo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondeo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronder"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ronder(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronderan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ronder(an)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronderick"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ronderick"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrabert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrabert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrachilles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrachilles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondradan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondradan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrado"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrad(e)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondradeo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrad(e)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondradin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondradin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrador"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrador"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrafried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrafried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondragoras"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondragoras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondragrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondragrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrahart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrahar(d)t"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrahardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrahar(d)t"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondraian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraige"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondraig(h)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraighe"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondraig(h)e"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrajan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrajan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondralan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraldinho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondraldinho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraldo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondraldo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondraleudes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondraleudes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondralf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralob"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondralob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralph"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondralph"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondralrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondralrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondramann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondramann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrames"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrames"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondramir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondramir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondramold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondramold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondramyr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondramyr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrasil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrasil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrassian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrassian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondravio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondravio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondravito"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondravito"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrawulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrawulf(f)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrawulff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrawulf(f)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrazar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrazar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondreppo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondreppo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondric"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondric"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondriguez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondriguez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondril"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrivar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrivar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrolf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondrymion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondrymion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rondwig"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rondwig"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ronwulf(f)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronwulff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ronwulf(f)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siegrond"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Siegrond"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sigisrond"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rondra",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sigisrond"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_rondra_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Rondra: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_rondra_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Rondra: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        72
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

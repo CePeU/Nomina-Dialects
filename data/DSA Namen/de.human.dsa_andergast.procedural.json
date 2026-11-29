@@ -1,0 +1,4729 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_andergast"
+  },
+  "folks": {
+    "dsa_andergast": {
+      "de": "Andergast"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Adal"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ada!"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Al"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "An"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "A(r)n"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "A(r)n"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dora"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erd"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erd"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erl"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Erm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Far"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Far(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Far(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ger(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gers"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ger(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Had"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Had"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hild"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hildi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hildi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hilm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifir"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifir(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifir(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilda"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ilda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Immen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Immen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "In"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "In"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Inge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Inge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irmen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irmen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lud"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kun"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mim"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ro(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rot"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ro(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ru"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ru"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sil"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Si!"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trave"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trave"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Va"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Va"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wal"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wal(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wald"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wal(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wende"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wende-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ana"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "ana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ane"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "ane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "dela"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "dela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "eria"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "eria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gard"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "gard(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "garda"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "gard(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gart"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "gart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gret"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "gret(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "grete"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "gret(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gund"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "gund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gunde"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "gund(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "hild"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "hild(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "hilde"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "hild(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "huta"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "huta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lieb"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "lieb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lind"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "lind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "linde"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "lind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "line"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "line"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mila"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "mila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mine"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "mine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "neld"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "neld(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "nelda"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "neld(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "purga"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "purga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rada"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "rada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rella"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "rella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rena"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "rena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ria"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "ria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rike"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "rike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sena"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "sena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "seni"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "seni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ta"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "ta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "traud"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "traud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "traude"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "traud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "traut"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "traut"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "trud"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "trud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "trude"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "trud(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "vana"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "vana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wena"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "wena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wid"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "wid(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wide"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "wid(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wiga"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "wiga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wige"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "wige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wind"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "wind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "winde"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_female_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (w)",
+              "sourceForm": "wind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adal"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ada!"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "An"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "An(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "And"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "An(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ar(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arg"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ar(g)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bar(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bar(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bär"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bär"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bartis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bartis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bins"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bins"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bir"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bir(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bir(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Biro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Biro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blat"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blathis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blathis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blatt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blatt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bogu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bogu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bork"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "De"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "De"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Die"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Die(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Diet"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Die(t)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Edel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Edel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "EI"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "EI"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Emmer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erl"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eul"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eu!"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gas"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gilm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gilm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gast"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gast"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hart"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hol"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hos"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jago"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jago(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jagos"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jago(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jin"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jin(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jind"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jin(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "]o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kru"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kru"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ladis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ladis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lude"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Od"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Od(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ode"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Od(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Odo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Odo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ol"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olde"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oldi"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "O!di"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Os"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Os"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Se"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Se"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stanis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stanis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stein(is)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinis"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Stein(is)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumu"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sumu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tro"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uhl"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uhl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ul"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ul(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ull"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ul(l)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uri"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urich(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urichs"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urich(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wald"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wende"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wende(!)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wende(!)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendo"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wendo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wenge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wenge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wenze"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wenze(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wenzes"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wenze(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yarus"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yarus-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bald"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "bald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bart"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "bart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bert"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "bert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "bold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bolf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "bolf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "brand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "brand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "brecht"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "brecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "erich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "erich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "fing"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "fing"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "fred"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "fr(i)ed"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "fried"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "fr(i)ed"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "gar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ganz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "ganz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gor"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "gor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gos"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "gos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "grimm"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "grimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "hard"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "hard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "heim"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "heim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "laus"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "laus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lin"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "!in"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "lyn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "lyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mann"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "mann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mar"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "mar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mil"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "mil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mislaus"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "mislaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pert"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "pert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "pold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "pold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ran"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "ran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rat"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "rat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rus"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "r(a)us"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "raus"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "r(a)us"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "rich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "rik"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "rik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ring"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "ring"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ruk"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "ruk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "sold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "sold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wald"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "wald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "ward"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "ward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "wein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "wich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wulf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_firstname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Vornamen (m)",
+              "sourceForm": "wulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriks"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Alriks"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Birgel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Birgel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bork"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Bork"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eich"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Eich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Holz"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Holz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kuh"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Kuh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ochsen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Ochsen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ros"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Ros(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ross"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Ros(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seffl"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Seff(e)l"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seffel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Seff(e)l"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Segge"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Segge(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seggen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Segge(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tann"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "Tann-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "bauer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "bauer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "baum"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "baum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "brecht"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "brecht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "gruber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "gruber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "hauser"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "hauser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "huber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "huber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "inger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "inger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "kop"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "kop(p)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "kopp"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "kop(p)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "meister"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "meister"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "mund"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "mund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wald"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "wald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "wall"
+          },
+          "tags": [
+            "procedural",
+            "dsa_andergast_surname_male_suffix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_andergast"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 12,
+              "list": "Familienname",
+              "sourceForm": "wall"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_andergast_firstname_female",
+      "displayName": {
+        "de": "Andergast: Silben – firstname (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_andergast_firstname_female_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_andergast_firstname_female_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_andergast_firstname_male",
+      "displayName": {
+        "de": "Andergast: Silben – firstname (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_andergast_firstname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_andergast_firstname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_andergast_surname_male",
+      "displayName": {
+        "de": "Andergast: Silben – surname (male/female/nonbinary)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_andergast_surname_male_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_andergast_surname_male_suffix"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        12
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_andergast_firstname_female",
+      "labels": {
+        "de": "Andergast: Silben – firstname (female)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_andergast_firstname_female"
+        ]
+      }
+    },
+    {
+      "key": "dsa_andergast_firstname_male",
+      "labels": {
+        "de": "Andergast: Silben – firstname (male)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_andergast_firstname_male"
+        ]
+      }
+    },
+    {
+      "key": "dsa_andergast_surname_male",
+      "labels": {
+        "de": "Andergast: Silben – surname (male/female/nonbinary)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_andergast_surname_male"
+        ]
+      }
+    }
+  ]
+}

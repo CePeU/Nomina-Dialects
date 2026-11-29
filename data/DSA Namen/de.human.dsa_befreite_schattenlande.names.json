@@ -1,0 +1,2049 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_befreite_schattenlande"
+  },
+  "folks": {
+    "dsa_befreite_schattenlande": {
+      "de": "Befreite Schattenlande"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ammas"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ammas (Ammazeronike)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ammazeronike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ammas (Ammazeronike)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asfa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asfa (Asfalotte)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asfalotte"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asfa (Asfalotte)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azine (Nephazzine)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nephazzine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azine (Nephazzine)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belke (Belkelelia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belkelelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belke (Belkelelia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cali"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cali (Calijida)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Calijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cali (Calijida)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Epha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Epha (Nephazza)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nephazza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Epha (Nephazza)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fara (Tasfaralia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tasfaralia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fara (Tasfaralia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gindel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gindel (Thargindel)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargindel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gindel (Thargindel)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gine (Thargine/Braggine)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargine/Braggine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gine (Thargine/Braggine)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunde/Guni/ Ragunde (Braggunde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Guni"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunde/Guni/ Ragunde (Braggunde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ragunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gunde/Guni/ Ragunde (Braggunde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hule"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hule"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ira (Iribaaria)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iribaaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ira (Iribaaria)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kramunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kramunde (Nekramunde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nekramunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kramunde (Nekramunde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lolgra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lolgra (Lolgramothilde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lolgramothilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lolgra (Lolgramothilde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Macca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Macca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mona (Globomona)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Globomona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mona (Globomona)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mothild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mothild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olgrima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olgrima (Lolgrima)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lolgrima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olgrima (Lolgrima)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Radane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Radane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ravena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ravena (Nirravena)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nirravena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ravena (Nirravena)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tholde (Thargunitholde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargunitholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tholde (Thargunitholde)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tija"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tija (Tijakoolia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tijakoolia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tija (Tijakoolia)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tya (Tyakrane)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tyakrane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tya (Tyakrane)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xari"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xari/Faida (Xarfaida)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xari/Faida (Xarfaida)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zora (Rhazzazora)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhazzazora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zora (Rhazzazora)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alonju"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alonju"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aloran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aloran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arso"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arso"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blako"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blako (Blakkharazi)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blakkharazi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blako (Blakkharazi)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faidon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faidon (Xarfaidon)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xarfaidon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faidon (Xarfaidon)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimo (Angrimmo)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrimmo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimo (Angrimmo)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunifred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gunifred (Thargunifred)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargunifred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gunifred (Thargunifred)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kromold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kromold (Nekromold)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nekromold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kromold (Nekromold)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lettal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lettal (Skelettalrik)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Skelettalrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lettal (Skelettalrik)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Manti"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Manti (Nekromantio)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nekromantio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Manti (Nekromantio)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mieshka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mieshka (Mishkarael)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mishkarael"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mieshka (Mishkarael)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Miro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Monik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Monik (Daimoniko)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daimoniko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Monik (Daimoniko)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nagri"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nagri (Nagrachius)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nagrachius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nagri (Nagrachius)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nigor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nigor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oltan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oltan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olvis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Olvis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phazo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phazo (Nephazzo)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nephazzo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phazo (Nephazzo)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rasmus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rasmus (Belshirasmus)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belshirasmus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rasmus (Belshirasmus)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rypto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rypto (Charyptho)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Charyptho"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rypto (Charyptho)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tarius (Skelettarius)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Skelettarius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tarius (Skelettarius)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thargo (Thargunison)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thargunison"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thargo (Thargunison)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Turno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Turno (Nocturno)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nocturno"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Turno (Nocturno)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zorion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zorion (Rhazzazorion)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhazzazorion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_befreite_schattenlande",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 52,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zorion (Rhazzazorion)"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_befreite_schattenlande_name_male",
+      "displayName": {
+        "de": "Befreite Schattenlande: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_befreite_schattenlande_name_female",
+      "displayName": {
+        "de": "Befreite Schattenlande: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        52
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

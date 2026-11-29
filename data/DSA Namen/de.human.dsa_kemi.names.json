@@ -1,0 +1,856 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_kemi"
+  },
+  "folks": {
+    "dsa_kemi": {
+      "de": "Kemi"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Ä'meset"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ä'meset"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ankhsa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ankhsa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djer'kem"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Djer'kem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mar'bonefer"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mar'bonefer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Men'kare"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Men'kare"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merit'ka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Merit'ka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Merut'sat"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Merut'sat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Me'wehem"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Me'wehem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neferi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Neferi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Quenadya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Quenadya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ta'meri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ta'meri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uneb'nemes"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uneb'nemes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abet-ut'yar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abet-ut'yar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djer'kem"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Djer'kem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hati'hesa"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hati'hesa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Henem'iwen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Henem'iwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kemet'nechet"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kemet'nechet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neblb"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Neblb"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pet'nehem"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pet'nehem"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sekem'kutary"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sekem'kutary"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sekem'veser"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sekem'veser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Setepen"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Setepen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shepses'ka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shepses'ka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Veser'htep"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Vornamen (m)",
+              "sourceForm": "Veser'htep"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Plane"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "al'Plane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chesal'ret"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Chesal'ret"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Me'kath"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Me'kath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mehyem'ka"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Mehyem'ka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mes'kha-re"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Mes'kha-re"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nebmes"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Nebmes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Paestumai"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Paestumai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sa'kurat"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Sa'kurat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sekemat"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Sekemat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Setepen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Setepen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tem'kat"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Tem'kat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ze'emkha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_kemi"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 25,
+              "list": "Familiennamen",
+              "sourceForm": "Ze'emkha"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_kemi_name_male",
+      "displayName": {
+        "de": "Kemi: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_kemi_name_female",
+      "displayName": {
+        "de": "Kemi: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        25
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

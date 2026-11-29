@@ -1,0 +1,2207 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_thalusien"
+  },
+  "folks": {
+    "dsa_thalusien": {
+      "de": "Thalusien"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Abrizah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Abrizah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anupame"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Anupame"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azalee"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azalee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azilabati"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azilabati"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azizel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azizel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bastrabeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bastrabeth (Bastrabati)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bastrabati"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bastrabeth (Bastrabati)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bitharam"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bitharam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Buhrami"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Buhrami"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dalilah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dalilah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elmandasi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elmandasi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halifa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Halifa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jushibi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jushibi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lailatum"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lailatum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madayanti"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madayanti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Manyola"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Manyola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mechallabith"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mechallabith"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mellabati"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mellabati"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meera"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Meera"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meribani"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Meribani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Naranya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Naranya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peraschija"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peraschija"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peri(beth)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peribeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peri(beth)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raschanti"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Raschanti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sabaram"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sabaram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sabatum"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sabatum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sharisad"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sharisad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shenny"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shenny"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shukurani"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shukurani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Suriyabati"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Suriyabati"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Suryabeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Suryabeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yazamin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yazamin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahrasadja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zahrasadja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ahjanankhra"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ahjanankhra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ajit"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ajit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ankhra"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ankhra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ashar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ashar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bahram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bahram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bharma"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bharma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djaffar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Djaffar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dolguruq"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dolguruq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duwok"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Duwok"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elkarim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Elkarim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Erkhaban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Erkhaban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faramud"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faramud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haschabna"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haschabna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hashin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hashin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hraban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hraban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalkarib"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kalkarib"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karesh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karesh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kasan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasib"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kasib"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khunsha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Khunsha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mardhur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mardhur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mhapasha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mhapasha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mozaffa"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mozaffa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mustafa"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mustafa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muyanpasha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Muyanpasha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muzaffer"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Muzaffer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Najara"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Najara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perhiman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Perhiman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rashaman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rashaman(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rashamana"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rashaman(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhayad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rhayad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rifat"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rifat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sayesh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sayesh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Selim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shantir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Shantir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sulman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Surkan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Surkan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tamir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tamir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waddif"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waddif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yadail"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yadail"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yadda"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yadda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yussam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yussam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zamir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zamir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abukhuncha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Abukhuncha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Adjani"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Adjani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albahram"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Albahram"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alhashim"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Alhashim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alkhalim"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Alkhalim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bruckensi"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Bruckensi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brucktal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Brucktal(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brucktaler"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Brucktal(er)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elawall"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Elawall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elessam"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Elessam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elyussam"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Elyussam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Misaryesh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Misaryesh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nabatili"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Nabatili"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ongalabadi"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Ongalabadi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Perhimani"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Perhimani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reistreter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Reistreter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronissagami"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Ronissagami"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalusfurter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Thalusfurter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zulhamidi"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_thalusien"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 57,
+              "list": "Familiennamen",
+              "sourceForm": "Zulhamidi"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_thalusien_name_male",
+      "displayName": {
+        "de": "Thalusien: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_thalusien_name_female",
+      "displayName": {
+        "de": "Thalusien: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        57
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

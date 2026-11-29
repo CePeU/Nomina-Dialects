@@ -1,0 +1,4527 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_halbgoetter"
+  },
+  "folks": {
+    "dsa_halbgoetter": {
+      "de": "Halbgötter & Weltenschöpfung"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Amadea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Amadea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anandura"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Anandura"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asimina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asimina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avesca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avesca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avessalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avessalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avessandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avessandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avessia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avessia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avesse"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avesse"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avessina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avessina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avessita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avessita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avexia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Avexia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bishdara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bishdara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corvara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Corvara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corvarine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Corvarine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garafelie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Garafelie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golgarde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Golgarde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Götterfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Götterfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifwinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Greifwinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffwalda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griffwalda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Herofania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Herofania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horathia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Horathia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horasiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Horasiana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horasie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Horasie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirenie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirenie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnessa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnessa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirngund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirngund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirniane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirniane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnijanne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnijanne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnijida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirnja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirntreu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ifirntreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korinna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korinna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kornelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kornelia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kortina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kortina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kortinia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kortinia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Koscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leomara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leomara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leudara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leudara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leutraut"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leutraut(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leutraute"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leutraut(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Levthitia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Levthitia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madabel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madabel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madabella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madabella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madaela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madaela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madaelle"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madaelle/a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madaella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madaelle/a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madahuela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madahuela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madajuela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madajuela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalberta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalberta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madaniela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madaniela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madanuela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madanuela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madarete"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madarete"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madelissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madelissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madenise"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madenise"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madiana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madiana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madusa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madusa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbeaux"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbeaux"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbelia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbelia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbelle"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbelle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbolena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbolena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbolie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbolie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbotella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbotella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mokoschaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mokoschaja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mokscheschda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mokscheschda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mokschja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mokschja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandogard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandogard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandonette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandonette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandrea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandrea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nanduella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nanduella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandulla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandulla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandunella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nandunella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noionida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Noionida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Obaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Obaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Satua"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Satua"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Satudina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Satu(a)dina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Satuadina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Satu(a)dina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Satuwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Satuwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Simianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simiella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Simiella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simigrid"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Simigrid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Similia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Similia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumudane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumudane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumudanja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumudanja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumudette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumudette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sumujida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sumujida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swafne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafnild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swafnild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafnilde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swafnilde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafnina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Swafnina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucuriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ucuriane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurtisana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ucurtisana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeledonia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xeledonia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeledonie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xeledonie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amadei"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amadei"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amadeo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amadeo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ananduros"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ananduros"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avesilaos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avesilaos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avessijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avessijian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avestos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avestos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avestoteles"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Avestoteles"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bishdajew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bishdajew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bishdarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bishdarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corvinian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Corvinian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corvis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Corvis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garafold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garafold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golgarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Golgarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Götterfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Götterfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifbert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greifbert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greifwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grekor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grekor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horasion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Horasion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horathio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Horathio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Horastreu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Horastreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ifirnides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnijian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ifirnijian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ifirnio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ifirnion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ifirnius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ifirnwulf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ifirnwulf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koradin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Koradin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korben"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korberus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korberus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korbinian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korbinian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koreus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Koreus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koriakos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Koriakos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korlian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korlian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korlios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korlios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korlius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korlius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kornelius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kornelius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kornibald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kornibald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koronos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Koronos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korstantin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korstantin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korsten"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korsten"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korvin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korvin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korvinio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korvinio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korvinius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korvinius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leoderich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leoderich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leomar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leomar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leonides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leonides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leufried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leu(en)fried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuenfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Leu(en)fried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Levthanislaus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Levthanislaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Levtherios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Levtherios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Levthmann"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Levthmann"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Losos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Losos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madabert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madabert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madagobert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madagobert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madahuelo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madahuelo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madajuelo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madajuelo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madalin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madanaldo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madanaldo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madred"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madred"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Malachir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Malachir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbelio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marbelio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbelius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marbelius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marborad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marborad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marboreus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marboreus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marborius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marborius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marbos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marboso"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marbos(i)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbosio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marbos(i)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marboward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marboward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Markor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Markor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandanael"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandanael"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandojew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandojew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandrea"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandrea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandreas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandreas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nanduardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nanduardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandurian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandurian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandurion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandurion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nanduskadnetsar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nanduskadnetsar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nanojeff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nanojeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nicorias"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nicorias"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nokorias"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nokorias"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Satinavian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Satinavian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Saturian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Saturian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scranor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Scranor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simiajew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simiajew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simikrates"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simikrates"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Similvester"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Similvester"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simitrios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simitrios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simitris"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simitris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simjajeff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simjajeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Simon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Simon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swafnan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Swafnan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uculrice"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uculrice"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ucurian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucuriard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ucuriard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wynandus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wynandus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeledonius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xeledonius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeledor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_halbgoetter",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 75,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xeledor"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_halbgoetter_name_male",
+      "displayName": {
+        "de": "Halbgötter & Weltenschöpfung: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_halbgoetter_name_female",
+      "displayName": {
+        "de": "Halbgötter & Weltenschöpfung: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        75
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

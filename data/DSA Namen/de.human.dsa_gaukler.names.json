@@ -1,0 +1,1131 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_gaukler"
+  },
+  "folks": {
+    "dsa_gaukler": {
+      "de": "Bühnen- & Künstlernamen: Gaukler"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aliria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aliria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brumberta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brumberta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esmeralda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esmeralda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimgund"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grimgund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kladdis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kladdis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nuntia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nuntia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexlin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexlin(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexlin(d)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zarpa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zarpa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Amir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bjarni"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bjarni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisenhard"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eisenhard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Graciano"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Graciano"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gunnar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gunnar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexario"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexario(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Phexario(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Starkward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Starkward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Torxes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Torxes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wilbur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wilbur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bärenführer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Bärenführer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boltanass"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Boltanass"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Donnerhau"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Donnerhau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feenfreund"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Feenfreund"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Flinkfinger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Flinkfinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gaukelei"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Gaukelei"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Immerpfeil"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Immerpfeil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Inrahleger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Inrahleger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kinderschreck"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Kinderschreck"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Koboldkind"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Koboldkind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lächerlich"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Lächerlich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Langenase"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Langenase"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lautstimm"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Lautstimm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nimmerfehl"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Nimmerfehl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nimmertot"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Nimmertot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexensglück"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Phexensglück"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Possenreißer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Possenreißer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schaumschläger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Schaumschläger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schreckensfratz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Schreckensfratz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Starkarm"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Starkarm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sternfänger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Sternfänger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taschenspieler"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Taschenspieler"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tausendsassa"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Tausendsassa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tausendmesser"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Tausendmesser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tigertanz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Tigertanz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Witzbold"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Witzbold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zweigesicht"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gaukler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Zunamen",
+              "sourceForm": "Zweigesicht"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_gaukler_name_male",
+      "displayName": {
+        "de": "Bühnen- & Künstlernamen: Gaukler: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_gaukler_name_female",
+      "displayName": {
+        "de": "Bühnen- & Künstlernamen: Gaukler: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        36
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

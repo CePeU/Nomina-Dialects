@@ -1,0 +1,2078 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_greifenfurt_adel"
+  },
+  "folks": {
+    "dsa_greifenfurt_adel": {
+      "de": "Mittelreich: Greifenfurt – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Ährenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Ährenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Altnardesfeld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Altnardesfeld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angenforst"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Angenforst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Auerfelde"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Auerfelde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beldenhag"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Beldenhag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bugenbühl"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Bugenbühl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dergelstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Dergelstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkelfelde"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Dunkelfelde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dunkelsfarn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Dunkelsfarn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisslingern"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Eisslingern"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feldharsch"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Feldharsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finsterforst"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Finsterforst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finsterkamm"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Finsterkamm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Finsterrode"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Finsterrode"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gantenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Gantenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifenberg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Greifenberg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifenhorst"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Greifenhorst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasenfeld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Hasenfeld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hexenhain"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Hexenhain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keilholtz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Keilholtz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kieselburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Kieselburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krähenklamm"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Krähenklamm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nebelstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Nebelstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orkenwall"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Orkenwall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reichsweg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Reichsweg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Reiffenberg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Reiffenberg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schattenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Schattenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schroffenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Schroffenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schwarzforst"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "Schwarzforst"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wertlingen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "W ertlingen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wolfenhain"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Adelsnamen",
+              "sourceForm": "W olfenhain"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Argoldia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Argoldia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belgrifa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belgrifa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branigolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Branigolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Branike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Daradia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Daradia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gertraudis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gertraudis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Goldane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Goldara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Greifwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griffa(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griffa(ne)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griffberga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griffberga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heiltraudis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heiltraudis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hergriffa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hergriffa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irmenella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irmenella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Irmfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Irmfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Misira"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Misira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiadne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiadne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prai(os)holde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosholde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prai(os)holde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prainike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prainike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiodane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiogolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praiosliebe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praosmin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praosmin(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praosmina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Praosmin(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonnentraud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sonnentraud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trautlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Trautlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treugunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Treugunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ucuri(e)ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ucuri(e)ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yadwiga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yadwiga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ygolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ygolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wiltrud"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wiltrud"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldec"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aldec"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Answin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Answin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branabas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Branabas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Branibart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Branibart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Emmeran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Emmeran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fürchtepraios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fürchtepraios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garamold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garamold"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gerbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golbur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Golbur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldwart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Goldwart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greiffried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greiffried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Greifwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Greifwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Güldman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Güldman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huldrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Huldrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lancorian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lancorian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marcian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Marcian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Philopraios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Philopraios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiobert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiobert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiodor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiodor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiogriff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praiogriff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioslob"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioslob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praioward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praioward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raulwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raulwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sonnward"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sonnward"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ucurian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ucurian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ulfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uriens"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uriens"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wahrfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wahrfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wulfram"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_greifenfurt_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 37,
+              "list": "Vornamen (m)",
+              "sourceForm": "Wulfram"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_greifenfurt_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Greifenfurt – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_greifenfurt_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Greifenfurt – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        37
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

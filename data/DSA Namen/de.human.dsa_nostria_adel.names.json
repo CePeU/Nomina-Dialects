@@ -1,0 +1,1854 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_nostria_adel"
+  },
+  "folks": {
+    "dsa_nostria_adel": {
+      "de": "Nostria – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Ansfinion"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Ansfinion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baumbach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Baumbach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eichenschlag"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Eichenschlag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fennling"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Fennling"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gischtreyter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Gischtreyter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hyttenhau"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Hyttenhau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingvalsrohden"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Ingvalsrohden"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Moorweiden"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Moorweiden"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ornibian"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Ornibian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rheideryan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Rheideryan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salis"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Salis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sappenstiel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Sappenstiel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiefenbach"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Tiefenbach"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tommelfurt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Tommelfurt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vestwind"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Vestwind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Warftburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Warftburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wyrmbluth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Adelsnamen",
+              "sourceForm": "Wyrmbluth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ablasion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ablasion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriklas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alriklas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andaryn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Andaryn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Basilio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Basilio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bosper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bosper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dolferius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dolferius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Droderon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Droderon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esindio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esindio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Franio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Franio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Frenglion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Frenglion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fringlas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fringlas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gasparyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gasparyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haldoryn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haldoryn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Halvorion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Halvorion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingvalion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingvalion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jasper"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jasper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karmo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Karmo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasimir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kasimir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasparbald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kasparbald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linnerian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Linnerian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linneweber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Linneweber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Murro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Murro"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niobald"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Niobald"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ornibian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ornibian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orasilas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Orasilas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pipo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pipo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Polter"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Polter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praineryn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Praineryn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Salvyron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Salvyron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sapertyn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sapertyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Toran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Toran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travino"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urfaran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urfaran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waldmiryn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waldmiryn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aaraloth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aaraloth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Andariane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Andariane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Asmodette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Asmodette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belenoleth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belenoleth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brealetha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brealetha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Caristhea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Caristhea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Delusia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Delusia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elysmine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elysmine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elysthea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elysthea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Firunette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Franiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Franiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Helasine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Helasine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingvaline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingvaline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Islavia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Islavia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jelspeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jelspeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jolantha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jolantha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasmyra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kasmyra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Linai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lynia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lynia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noraletha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Noraletha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nostriane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nostriane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ronaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ronaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Satuwina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Satuwina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Selma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Selma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Senebiane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Senebiane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thalania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Thalania"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tommeliane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tommeliane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Triumfina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Triumfina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urmeline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Urmeline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yasmina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yasmina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zanya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_nostria_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 50,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zanya"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_nostria_adel_name_male",
+      "displayName": {
+        "de": "Nostria – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_nostria_adel_name_female",
+      "displayName": {
+        "de": "Nostria – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        50
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

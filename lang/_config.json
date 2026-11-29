@@ -1,0 +1,35 @@
+{
+  "supportedLanguages": {
+    "de": {
+      "code": "de",
+      "name": "nominaDialects.languages.de",
+      "nativeName": "Deutsch",
+      "enabled": true
+    },
+    "en": {
+      "code": "en", 
+      "name": "nominaDialects.languages.en",
+      "nativeName": "English",
+      "enabled": true
+    },
+    "fr": {
+      "code": "fr",
+      "name": "nominaDialects.languages.fr",
+      "nativeName": "Français",
+      "enabled": true
+    },
+    "es": {
+      "code": "es",
+      "name": "nominaDialects.languages.es",
+      "nativeName": "Español", 
+      "enabled": true
+    },
+    "it": {
+      "code": "it",
+      "name": "nominaDialects.languages.it",
+      "nativeName": "Italiano",
+      "enabled": true
+    }
+  },
+  "defaultLanguage": "de"
+}

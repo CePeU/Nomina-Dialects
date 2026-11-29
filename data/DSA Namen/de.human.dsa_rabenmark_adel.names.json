@@ -1,0 +1,1556 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_rabenmark_adel"
+  },
+  "folks": {
+    "dsa_rabenmark_adel": {
+      "de": "Mittelreich: Rabenmark – Adel"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Ackerer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Ackerer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ährengatter"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Ährengatter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aschenfeld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Aschenfeld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baernfarn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Baernfarn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Beschleger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Beschleger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Binsböckel"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Binsböckel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutfelden"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Blutfelden"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronsruh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Boronsruh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mersingen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Mersingen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niederauen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Niederauen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Praiosau"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Praiosau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabenfeld"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Rabenfeld"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabenthal"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Rabenthal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabentreu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Rabentreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rechthag"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Rechthag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sensenhöh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Sensenhöh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sichelgrab"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Sichelgrab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trollsburg"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Trollsburg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trollstädt"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Adelsnamen",
+              "sourceForm": "Trollstädt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alwen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alwen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balatravie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Balatravie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bishdalia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bishdalia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borondria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borondria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronlin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlin(de)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlin(de)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bronhilda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bronhilda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorlen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dorlen(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorlena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dorlen(a)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Etilie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Etilie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golgrita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Golg(a)rita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golgarita"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Golg(a)rita"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heilbrun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heilbrun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Karneola"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Karneola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leuhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leuhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbirga"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbirga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbogard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbogard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marbolene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marbolene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Marlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Marlinde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Noina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Noina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Norike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oleana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oleana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travienlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travienlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travienliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travienlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travilea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travilea(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travileah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Travilea(h)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Valdara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Valdara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendežolde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wendežolde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alboron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alboron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boretheo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boretheo(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boretheon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boretheo(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bodariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bo(ro)dariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borodariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bo(ro)dariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borotin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borotin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brondan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brondan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bronfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bronfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corvin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Corvin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corvinius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Corvinius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firnmar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firnmar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gernot"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gernot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golgarik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Golgarik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golgarion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Golgarion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golgoran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Golgoran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schweigfried"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Schweigfried"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silentius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Silentius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travidan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travidan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Travidor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Travidor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uthariel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "uthariel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Welfert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "Welfert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wendehold"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rabenmark_adel",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 41,
+              "list": "Vornamen (m)",
+              "sourceForm": "· Wendehold"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_rabenmark_adel_name_male",
+      "displayName": {
+        "de": "Mittelreich: Rabenmark – Adel: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_rabenmark_adel_name_female",
+      "displayName": {
+        "de": "Mittelreich: Rabenmark – Adel: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        41
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

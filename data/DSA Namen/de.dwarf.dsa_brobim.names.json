@@ -1,0 +1,831 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "dwarf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Zwerge (DSA)"
+    },
+    "folk": "dsa_brobim"
+  },
+  "folks": {
+    "dsa_brobim": {
+      "de": "Brobim"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Agri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Agri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Argre"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Argre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Broge"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Broge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cere"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cere"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fruri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fruri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grime"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grime"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gure"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gure"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingre"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Miri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nogri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nogri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rafe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rafe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sore"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Stari"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Stari"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ugri"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ugri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zure"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zure"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aska"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baska"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brafka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brafka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Curon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Curon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fafka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fafka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fruron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fruron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gafka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gafka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Graka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gra(s)ka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Graska"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gra(s)ka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grimrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ingrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jafka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jafka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lafka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lafka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rafka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rafka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Raska"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Raska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Safka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Safka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Staska"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Staska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Trafka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Trafka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zafka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zafka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_brobim",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zaron"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_brobim_name_male",
+      "displayName": {
+        "de": "Brobim: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_brobim_name_female",
+      "displayName": {
+        "de": "Brobim: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        89
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

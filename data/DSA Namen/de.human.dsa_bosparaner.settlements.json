@@ -1,0 +1,508 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_bosparaner"
+  },
+  "folks": {
+    "dsa_bosparaner": {
+      "de": "Bosparaner"
+    }
+  },
+  "catalogs": {
+    "settlements": {
+      "displayName": {
+        "de": "Ortsnamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aldenia"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Aldenia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amhall"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Amhall"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arivor"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Arivor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Avestum"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Avestum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baliirum"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Baliirum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bardonium"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Bardonium"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belenas"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Belenas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belhanka"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Belhanka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bethana"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Bethana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bosparan"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Bosparan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brabacia"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Brabacia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Corapia"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Corapia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cuslicum"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Cuslicum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Despiona"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Despiona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garetia"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Garetia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grangoria"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Grangoria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Methumis"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Methumis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Neetha"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Neetha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Omlatia"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Omlatia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Porta Yaquiris"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Porta Yaquiris"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Puninum"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Puninum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ragathium"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Ragathium"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaquiria"
+          },
+          "tags": [
+            "settlements"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_bosparaner"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 23,
+              "list": "Ortsnamen",
+              "sourceForm": "Yaquiria"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_bosparaner_settlements",
+      "displayName": {
+        "de": "Bosparaner: Ortsnamen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "settlements",
+            "where": {
+              "tags": [
+                "settlements"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        23
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

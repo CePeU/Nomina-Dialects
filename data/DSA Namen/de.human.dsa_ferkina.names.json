@@ -1,0 +1,2398 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_ferkina"
+  },
+  "folks": {
+    "dsa_ferkina": {
+      "de": "Ferkina"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Ashu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ashu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azrubat"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azrubat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Begum"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Begum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belkhara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belkhara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chanum"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chanum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chatun"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chatun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chizuran"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chizuran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chorjan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chorjan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chorshilan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Chorshilan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dscheridocht"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dscheridocht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duncha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Duncha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faroshte"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Faroshte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farsha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farsha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farzandeh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Farzandeh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golbanu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Golbanu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golsban"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Golsban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harshan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Harshan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hulya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hulya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jeleyin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jeleyin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khalila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khalila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khullat"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khullat"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Laal"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Laal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lahileh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lahileh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Massudeh"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Massudeh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mehrshan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mehrshan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirhay"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mirhay"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nadam"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nadam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nazrin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nazrin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nuraya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nuraya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nurjahan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nurjahan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peribanu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Peribanu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rashadocht"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rashadocht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rohila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rushan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rushan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shiringol"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shiringol"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shmahba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Shmahba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulefin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sulefin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tamra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tamra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tarshabet"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tarshabet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tebay"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tebay"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tulamin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tulamin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zarbanu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zarbanu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zulecha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zule(y)cha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zuleycha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zule(y)cha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abtuul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abtuul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardavan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardavan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ardesh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ardesh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Azad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bashur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bashur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Burshuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Burshuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chosraw"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Chosraw"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Devlekh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Devlekh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Djershar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Djershar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschafur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dschafur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschalf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dschalf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Durjin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Durjin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Faruch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Faruch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Farzand"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Farzand"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feridun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Feridun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fervez"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fervez"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gulbad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gulbad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hafiz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hafiz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harnar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harnar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haydar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haydar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jikhab"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jikhab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kaszan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kaszan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kazh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kazh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kazum"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kazum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kherim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kherim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khordad"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Khordad"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madawan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Madawan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mharbal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mharbal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mirlam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mirlam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Muyanshir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Muyanshir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nashrath"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nashrath"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rachwan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rachwan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rashni"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rashni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rasuul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ras(h)uul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rashuul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ras(h)uul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rustam"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rustam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sharkhan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sharkhan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tsharik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tsharik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tugril"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tugril"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tulsani"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tulsani"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uchrab"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uchrab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Umar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Umar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Waqran"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Waqran"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yabman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yabman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yistarrech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yistarrech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zakhaban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zakhaban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zhandur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zhandur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Anghrachan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Anghrachan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Awallakh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Awallakh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Farkash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Farkash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Gassarah"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Gassarah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Hadarri"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Hadarri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Khalil"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Khalil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Kherash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Kherash"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Malya"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Malya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Mhadjaduri"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Mhadjaduri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Sharida"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Sharida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban TirghUfa"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban TirghUfa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ban Uludh"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ban Uludh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bern Chalif"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Bern Chalif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bern Yashkar"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Bern Yashkar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Shai'Aian"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Shai'Aian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulad Asuban"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ulad Asuban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulad Barshirn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ulad Barshirn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ulad Yerkash"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_ferkina"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 16,
+              "list": "Stammesnamen der Ferkina",
+              "sourceForm": "Ulad Yerkash"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_ferkina_name_male",
+      "displayName": {
+        "de": "Ferkina: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_ferkina_name_female",
+      "displayName": {
+        "de": "Ferkina: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        16
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

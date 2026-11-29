@@ -1,0 +1,3795 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "goblin-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Goblins (DSA)"
+    },
+    "folk": "dsa_festumer_goblins"
+  },
+  "folks": {
+    "dsa_festumer_goblins": {
+      "de": "Festumer Goblins"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aagnitas"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aagnitas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Cella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danikkaa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Danikkaa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Danuutja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Danuutja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dorlen"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dorlen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eela"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eillyn"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eillyn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elkewiene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Elkewiene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gribin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gribin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griibna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Griibna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hela"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hel(l)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hel(l)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hildis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hildis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iidra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Iidra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iriinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Iriinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jääni"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jääni"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jacuula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "jacuula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jadviken"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jadviken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaunavai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Jaunavai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kasuus"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kasuus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khischa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Khischa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Leelos"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Leelos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Linai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maaline"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maaline"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Maalis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Maalis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Meriischja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Meriischja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Morkajescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Morkajescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oolja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oolja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oozolwine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Oozolwine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phexliin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Phexliin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Porska"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Porska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Prähndis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Prähndis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Russuula"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Russuula"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sakuuska"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sakuuska"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schannä"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Schannä"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scherschai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Scherschai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Seenä"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Seenä"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sewijescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sewijescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sieva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sieva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sievaken"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sievaken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siisikai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Siisikai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sinjä"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sinjä"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sulje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sunka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sunka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Suviintine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Suviintine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Svintai"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Svintai"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Theeschja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Theeschja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiineke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tiineke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tjalkaa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tjalkaa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Treeschke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Treeschke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tschiiba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tschiiba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uinin"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uinin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urjeelke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Urjeelke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ushka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ushka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uukra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uukra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uulanka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Uulanka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Varmijescha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Varmijescha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viivä"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Viivä"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wlaada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Wlaada"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaanis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yaanis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yedra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yedra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zokatja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zokatja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aalrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aalrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aargal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aargal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Argal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Argal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Barl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bornz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bornz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borstjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borstjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brini"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brini"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bruutsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bruutsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ceet"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ceet"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chraaz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Chraaz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chruuk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Chruuk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dravuvo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dravuvo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dreggi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dreggi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Duchdo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Duchdo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eelko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Eelko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ertzel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ertzel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ettel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ettel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Firunz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Firunz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gnatzej"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gnatzej"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gnupp"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gnupp"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Golle"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Golle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gorm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gorm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gragh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gragh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Griimow"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Griimow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Groben"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Groben"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Groggi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Groggi(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Groggis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Groggi(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grohm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grohm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Groink"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Groink"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grootz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grootz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gruum"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gruum"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gurkij"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Gurkij"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Guurkh"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Guurkh"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Haal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hurdo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hurdo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Iigor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Iigor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "jaak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaast"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Jaast"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Joost"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "joost"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Joraak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Joraak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Juchi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Juchi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kwörk"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Kwörk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Norf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norfjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Norfjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Örf"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "örf"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oswiin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Oswiin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Paawel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Paawel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Peer"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Peer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pettark"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pettark"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pheliks"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Pheliks"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Polter"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Polter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Priidul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Priidul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ragnaak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ragnaak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rauul"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rauul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Röffjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Röffjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sulrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sviini"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sviini"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Traak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Traak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tschak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tschak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urjil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urjil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urmeg"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urmeg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urmek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urmek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Uugo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Uugo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Volpo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Volpo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vurl"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vurl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xätsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xätsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeebert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xeebert"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeetsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xeetsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abdecker"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Abdecker"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Altlapper"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Altlapper"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bangra"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Bangra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bornske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Bornske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borstensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Borstensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Braunrot"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Braunrot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Drulga"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Drulga"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fahlrot"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Fahlrot"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feinpelz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Feinpelz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Festumske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Festumske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feudelbees"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Feudelbees"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feueroth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Feueroth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fleckenpelz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Fleckenpelz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerbensen"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Gerbensen"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gerberow"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Gerberow"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glumske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Glumske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grauroth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Grauroth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Groopski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Groopski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haritzka"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Haritzka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heideroth"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Heideroth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ilumske"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Ilumske"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kaiba"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Kaiba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krummrücken"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Krummrücken"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kupferpelz"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Kupferpelz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kürschner"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Kürschner"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lederer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Lederer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lettka"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Lettka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lohgar"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Lohgar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Löscher"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Löscher"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Okolka"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Okolka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ouvski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Ouvski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rattentoht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Rattentoht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rödestrupp"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Rödestrupp"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schinder"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Schinder"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sempelka"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Sempelka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silberstreif"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Silberstreif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sirsinski"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Sirsinski"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Smuddelvlies"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Smuddelvlies"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Steinzahn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Steinzahn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swereja"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Swereja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Swinskij"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Swinskij"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vieltrag"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Vieltrag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Walsachskij"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Walsachskij"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wutzki"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_festumer_goblins"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 83,
+              "list": "Nachnamen",
+              "sourceForm": "Wutzki"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_festumer_goblins_name_male",
+      "displayName": {
+        "de": "Festumer Goblins: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_festumer_goblins_name_female",
+      "displayName": {
+        "de": "Festumer Goblins: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        83
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

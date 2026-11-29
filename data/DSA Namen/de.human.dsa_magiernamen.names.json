@@ -1,0 +1,2142 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_magiernamen"
+  },
+  "folks": {
+    "dsa_magiernamen": {
+      "de": "Magier- & Weihenamen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Aldare"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aldare"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alverana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alverana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ancilla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ancilla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ashtarra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ashtarra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Belizeth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Belizeth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Callida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Callida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Celesta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Celest(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Celestia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Celest(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Celissa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Celissa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dassareth"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Dassareth"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Destina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Destina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Esindora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eternia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Eternia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glorana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gloran(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glorania"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Gloran(i)a"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haldana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Haldana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heshinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Heshinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hexandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hexandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hilaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Hilaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kashra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Kashra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madalena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madalena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Madane"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Madane"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nacladora"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nacladora"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nahema"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Nahema"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Niobara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Niobara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Onyxia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Onyxia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Racalla"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Racalla"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rovena"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Rovena"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sabella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sabella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sapientia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sapientia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Septima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Septima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Severina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Severina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sindara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Sindara"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vitriola"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Vitriola"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yand(a)ra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yandara"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yand(a)ra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yaquiria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Yaquiria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xeledonie"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xeledonie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alviron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alviron"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anselmus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Anselmus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Argelion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Argelion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balphemor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Balphemor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Basilius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Basilius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bastrabun"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bastrabun"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brigon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Brigon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cereborn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cereborn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cordovan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cordovan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cyrianus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cyrianus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dschelef"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dschelef"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enanduel"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Enanduel(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Enanduele"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Enanduel(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esindio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esindion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esindio(n)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hakim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hakim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hasrabal"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hasrabal"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hesindion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hesindion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hexander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hexander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isidor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Isidor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Killgorn"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Killgorn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lumin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Lumin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Magnus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Magnus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mandricon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mandricon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandurio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandurio(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nandurios"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Nandurio(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Robak"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Robak"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohalion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Rohalion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Septimus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Septimus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sheranbil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sheranbil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silesius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Silesius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sulman"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Sulman"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thamos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Thamos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Urnislaw"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Urnislaw"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vespertilius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vespertilius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Vitus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Vitus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xelandor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xelandor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yakuban"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yakuban"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yandor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Vornamen (m)",
+              "sourceForm": "Yandor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Albenstein"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Albenstein"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Djinn"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "al'Djinn"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Ifriitim"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "al'Ifriitim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arkanion"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Arkanion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arkanjeff"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Arkanjeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutulme"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Blutulme"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Deliberas"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Deliberas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eternius"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Eternius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ignatius"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Ignatius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Invocator"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Invocator"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mindorias"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Mindorias"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nocturnus"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Nocturnus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rohalsjünger"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Rohalsjünger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlangenstab"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Schlangenstab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlangentreu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Schlangentreu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Scriptatore"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Scriptatore"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sphäre'ios"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Sphäre'ios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sternenwacht"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Sternenwacht"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Weißstab"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Weißstab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Windrufer"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_magiernamen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 64,
+              "list": "Nachnamen",
+              "sourceForm": "Windrufer"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_magiernamen_name_male",
+      "displayName": {
+        "de": "Magier- & Weihenamen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_magiernamen_name_female",
+      "displayName": {
+        "de": "Magier- & Weihenamen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        64
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

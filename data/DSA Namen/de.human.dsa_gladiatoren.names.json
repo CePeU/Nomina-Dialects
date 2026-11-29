@@ -1,0 +1,1480 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_gladiatoren"
+  },
+  "folks": {
+    "dsa_gladiatoren": {
+      "de": "Bühnen- & Künstlernamen: Gladiatoren"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Baltrunos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Baltrunos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutbart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Blutbart"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronsson"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronsson"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Coragon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Coragon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Khalid"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Khalid"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korrenio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korrenio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mengbilar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Mengbilar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Omar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Omar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spektakulos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Spektakulos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Takate"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Takate"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tridon"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Tridon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Utharion"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "utharion"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Viktor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (m)",
+              "sourceForm": "Viktor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Arva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Azila"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Azila"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Barbaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Barbaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boron(a)ike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronaike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boron(a)ike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korianna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Korianna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taka-He"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Taka-He"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Venenia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Venenia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Victoria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Victoria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zylva"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Vornamen (w)",
+              "sourceForm": "Zylva"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Kira"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "al'Kira"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Sayif"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "al'Sayif"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "al'Zuul"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "al'Zuul"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Angroscho"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Angroscho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Bestie"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Bestie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutaxt"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Blutaxt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Blutsäufer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Blutsäufer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Barbar"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Barbar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Basilisk"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Basilisk"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Berg"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Berg"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dreizack"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Dreizack"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Echse"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Echse"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfenschlächter"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Elfenschlächter"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisherz"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Eisherz"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Flinke"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Flinke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Geißel"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Geißel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Geisterrufer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Geisterrufer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gifthauch"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Gifthauch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hammerfaust"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Hammerfaust"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Hetfrau"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Hetfrau"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingerimmhammer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Ingerimmhammer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jaguarklaue"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Jaguarklaue"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Ketzer"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Ketzer"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Khoramsbestie"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Khoramsbestie"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Koloss"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Koloss"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Listige"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Listige"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Menschenfresser"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Menschenfresser"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Mercenario"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Mercenario"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Norbade"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Norbade"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Oger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Oger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ogerklinge"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Ogerklinge"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pantherkralle"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Pantherkralle"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Schlinger"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Schlinger"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Stier"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der (almadanische) Stier"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Schlange"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Schlange"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Schwarze"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Schwarze"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "der Troll"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "der Troll"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "die Wudu"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "die Wudu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wildfang"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Wildfang"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zwergentot"
+          },
+          "tags": [
+            "nicknames",
+            "male",
+            "female",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_gladiatoren"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 36,
+              "list": "Bei- und Künstlernamen",
+              "sourceForm": "Zwergentot"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_gladiatoren_name_male",
+      "displayName": {
+        "de": "Bühnen- & Künstlernamen: Gladiatoren: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_gladiatoren_name_female",
+      "displayName": {
+        "de": "Bühnen- & Künstlernamen: Gladiatoren: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        36
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

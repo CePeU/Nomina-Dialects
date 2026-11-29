@@ -1,0 +1,2911 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_boron"
+  },
+  "folks": {
+    "dsa_boron": {
+      "de": "Zwölfgötternamen: Boron"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Boraggia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boraggia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boranka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boranka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boralis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bor(e)alis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borealis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bor(e)alis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borgit"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borgit(ta)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borgitta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borgit(ta)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borgunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borgunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boriana"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boriana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borodilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borodilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borodine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borodine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borojida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borojida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borolina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borolina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borolind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borolind"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromada"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boroma(n)da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromanda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boroma(n)da"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boromande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromandra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boromandra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromee"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boromee"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromilia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boromilia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boromine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borominia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borominia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borona"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borona"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronaide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronaide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronaja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronaja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronande"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronande"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronante"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronante"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronaya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronaya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronette"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronette"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronfriede"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronfriede"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borongard"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borongard"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borongunde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borongunde"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronhild"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronhild"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bo'ronide"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Bo'ronide"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronidis"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronidis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronienne"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronienne"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronima"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronima"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronimue"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronimue"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronique"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronique"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronislawa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronislawa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronjanca"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronjanca"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronjelica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronjelica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronleude"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronleude"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronlieb"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronliebe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlieb(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronlina"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlina"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronlind"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronlinde"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlind(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronlinda"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlinda"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronlyl"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronlyl"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronor"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronor(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronore"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronor(e)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronwinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronwinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronwinje"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronwinje"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Boronya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borothea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borothea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borowine"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borowine"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borowinja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 72,
+              "list": "Vornamen (w)",
+              "sourceForm": "Borowinja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borocenz"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borocenz(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borocenzo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borocenz(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boroderich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boroderich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boroggio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boroggio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borogidio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borogidio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromedes"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boromedes"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromeo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borome(r)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromero"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borome(r)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromeus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boromeus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromil"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boromil"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromilius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boromilius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromualdo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boromualdo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boromuerto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boromuerto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronaldo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronaldo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronando"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronando"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronar"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronar(do)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronar(do)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronaro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronar(r)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronarro"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronar(r)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronatan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronat(h)an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronathan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronat(h)an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronatus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronatus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borondin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borondin(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borondino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borondin(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borondreas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borondreas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borondri"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borondri"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borondrian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borondrian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borondrio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borondrio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boroneas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boroneas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boroneus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boroneus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronhart"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronhar(d)t"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronhardt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronhar(d)t"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronianus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronianus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boroniardo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boroniardo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boroniardus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boroniardus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronias"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronias"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronico"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronides"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronides"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronidor"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronidor"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronifatius"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronifatius"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronin(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronino"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronin(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronis"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronislaus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronislaus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronjeff"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronjeff"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronjew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronjew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronmir"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronmir"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronodikt"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronodikt"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronoit"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronoit"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronslob"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronslob"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronso"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronso"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronto(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borontos"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronto(s)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronvert"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronvert(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronverto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronvert(o)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boronwin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boronwin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boropian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boropian(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boropianus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boropian(us)"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boroslaw"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Boroslaw"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borotello"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borotello"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borothur"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borothur"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borotin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borotin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Borovian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Borovian"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bortholomäus"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Bortholomäus"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zaboron"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_boron",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 73,
+              "list": "Vornamen (m)",
+              "sourceForm": "Zaboron"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_boron_name_male",
+      "displayName": {
+        "de": "Zwölfgötternamen: Boron: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_boron_name_female",
+      "displayName": {
+        "de": "Zwölfgötternamen: Boron: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        72,
+        73
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

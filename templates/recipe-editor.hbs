@@ -1,0 +1,70 @@
+<section class="nn-editor-root">
+<div class="nn-editor-body">
+<p>{{localize "nominaDialects.editor.intro"}}<!-- 1. Create catalogs with entries. 2. Add and order recipe blocks. 3. Preview and apply. --></p>
+{{#if Issue}}<p class="nn-wizard-errors" role="alert">{{Issue}}</p>{{/if}}
+<div class="nn-editor-fields"><label>{{localize "nominaDialects.editor.outputcode"}}<!-- Output category (code) --><input name="Outputcode" value="{{Document.Code}}" ></label><label>{{localize "nominaDialects.editor.outputname"}}<!-- Category display name --><input name="Outputname" value="{{Document.Name}}" ></label></div>
+<p class="nn-wizard-help">{{localize "nominaDialects.editor.categoryHelp"}}<!-- Use a custom category for composed names, e.g. taverns. The first recipe generates this category. Other recipes can be used as building blocks. --></p>
+<div class="nn-editor-layout"><section class="nn-editor-panel">
+<h2>{{localize "nominaDialects.editor.catalogs"}}<!-- 1. Catalogs and entries --></h2>
+<label>{{localize "nominaDialects.editor.catalog"}}<!-- Choose catalog --><select name="Catalogchoice" data-catalog-choice>{{#each Catalogs}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{Name}} ({{Code}})</option>{{/each}}</select></label>
+<div class="nn-editor-actions"><label>{{localize "nominaDialects.editor.newcatalog"}}<!-- New catalog code, e.g. animals --><input name="Newcatalog" value="" ></label><button type="button" data-action="addCatalog" >{{localize "nominaDialects.editor.addCatalog"}}</button><!-- Create catalog --></div>
+{{#if Catalog}}
+<p><code>{{Catalogcode}}</code></p>
+<label>{{localize "nominaDialects.editor.catalogname"}}<!-- Catalog name --><input name="Catalogname" value="{{Catalogname}}" ></label><label class="nn-editor-check"><input type="checkbox" name="Cataloghidden" {{#if Catalog.hidden}}checked{{/if}}>{{localize "nominaDialects.editor.hidden"}}<!-- Use as component only (hide in generator) --></label><button type="button" data-action="removeCatalog" >{{localize "nominaDialects.editor.removeCatalog"}}</button><!-- Remove catalog -->
+<p class="nn-wizard-help">{{localize "nominaDialects.editor.entryHelp"}}<!-- Separate tags and kinds with commas. Weight controls selection frequency. Grammar metadata is used for preposition phrases. --></p>
+<div class="nn-editor-entries">{{#each Entries}}
+<details class="nn-editor-entry"><summary>{{#if Text}}{{Text}}{{else}}#{{Index}}{{/if}}</summary>
+<div data-entry-row="{{Index}}">
+<label>{{localize "nominaDialects.editor.text"}}<!-- Text --><input name="Text" value="{{Text}}" ></label><label>{{localize "nominaDialects.editor.entryTags"}}<!-- Tags --><input name="Tags" value="{{Tags}}" ></label><label>{{localize "nominaDialects.editor.kinds"}}<!-- Any of these kinds --><input name="Kinds" value="{{Kinds}}" ></label><label>{{localize "nominaDialects.editor.weight"}}<!-- Weight --><input name="Weight" value="{{Weight}}" type="number" min="0.001" step="any"></label><label>{{localize "nominaDialects.editor.gender"}}<!-- Grammatical gender --><select name="Gender" ><option value="" {{#if (eq Gender "")}}selected{{/if}}>{{localize "nominaDialects.editor.none"}}</option><option value="m" {{#if (eq Gender "m")}}selected{{/if}}>{{localize "nominaDialects.editor.male"}}</option><option value="f" {{#if (eq Gender "f")}}selected{{/if}}>{{localize "nominaDialects.editor.female"}}</option><option value="n" {{#if (eq Gender "n")}}selected{{/if}}>{{localize "nominaDialects.editor.neutral"}}</option><option value="pl" {{#if (eq Gender "pl")}}selected{{/if}}>{{localize "nominaDialects.editor.plural"}}</option></select></label><label>{{localize "nominaDialects.editor.article"}}<!-- Article --><select name="Article" ><option value="" {{#if (eq Article "")}}selected{{/if}}>{{localize "nominaDialects.editor.none"}}</option><option value="def" {{#if (eq Article "def")}}selected{{/if}}>{{localize "nominaDialects.editor.definite"}}</option><option value="none" {{#if (eq Article "none")}}selected{{/if}}>{{localize "nominaDialects.editor.noArticle"}}</option></select></label><button type="button" data-action="removeEntry" data-index="{{Index}}">{{localize "nominaDialects.editor.remove"}}</button><!-- Remove -->
+</div></details>{{/each}}</div>
+<label>{{localize "nominaDialects.editor.bulk"}}<!-- Add entries (one entry per line) --><textarea name="Bulkentries" rows="4">{{Bulk}}</textarea></label>
+<button type="button" data-action="addEntries" >{{localize "nominaDialects.editor.addEntries"}}</button><!-- Add entries -->
+{{/if}}
+</section><section class="nn-editor-panel">
+<h2>{{localize "nominaDialects.editor.recipes"}}<!-- 2. Compose recipe --></h2>
+<label>{{localize "nominaDialects.editor.recipe"}}<!-- Choose recipe --><select name="Recipechoice" data-recipe-choice>{{#each Recipes}}<option value="{{Index}}" {{#if Selected}}selected{{/if}}>{{Name}}</option>{{/each}}</select></label>
+<div class="nn-editor-actions"><button type="button" data-action="addRecipe" >{{localize "nominaDialects.editor.addRecipe"}}</button><!-- Add recipe --><button type="button" data-action="removeRecipe" >{{localize "nominaDialects.editor.removeRecipe"}}</button><!-- Remove recipe --></div>
+{{#if Recipe}}
+<label>{{localize "nominaDialects.editor.recipeid"}}<!-- Unique recipe ID --><input name="Recipeid" value="{{Recipe.id}}" ></label><label>{{localize "nominaDialects.editor.recipename"}}<!-- Recipe display name --><input name="Recipename" value="{{Recipename}}" ></label>
+<div class="nn-editor-blocks">{{#each Blocks}}
+<fieldset class="nn-editor-block" data-block-row="{{Index}}"><legend>{{localize "nominaDialects.editor.block"}} {{Number}}</legend>
+<label>{{localize "nominaDialects.editor.type"}}<!-- What should this block do? --><select name="Type" data-block-type>{{#each Types}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{#if (eq Code "recipe")}}{{localize "nominaDialects.editor.recipeBlock"}}{{else}}{{localize Label}}{{/if}}</option>{{/each}}</select></label>
+{{#if Literal}}
+<label>{{localize "nominaDialects.editor.text"}}<!-- Text --><input name="Text" value="{{Text}}" ></label><p class="nn-wizard-help">{{localize "nominaDialects.editor.literalHelp"}}<!-- Text is inserted unchanged, including spaces and punctuation. --></p>
+{{/if}}
+{{#if Select}}
+<label>{{localize "nominaDialects.editor.catalog"}}<!-- Choose catalog --><select name="Key" ><option value="{{Key}}">{{Key}}</option>{{#each Catalogs}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{Name}} ({{Code}})</option>{{/each}}</select></label>
+{{/if}}
+{{#if Recipe}}
+<label>{{localize "nominaDialects.editor.recipe"}}<!-- Choose recipe --><select name="Key" ><option value="{{Key}}">{{Key}}</option>{{#each Recipes}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{Code}}</option>{{/each}}</select></label>
+{{/if}}
+{{#if Reference}}
+<label>{{localize "nominaDialects.editor.reference"}}<!-- Previous result alias --><select name="Ref" ><option value="{{Ref}}">{{Ref}}</option>{{#each Aliases}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{Code}}</option>{{/each}}</select></label>
+{{/if}}
+{{#if Phrase}}
+<label>{{localize "nominaDialects.editor.prep"}}<!-- Preposition, e.g. of, near, at --><input name="Prep" value="{{Prep}}" ></label><label>{{localize "nominaDialects.editor.reference"}}<!-- Previous result alias --><select name="Ref" ><option value="{{Ref}}">{{Ref}}</option>{{#each Aliases}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{Code}}</option>{{/each}}</select></label><p class="nn-wizard-help">{{localize "nominaDialects.editor.phraseHelp"}}<!-- Articles depend on catalog item grammar and language rules. Without language rules, output is preposition + text. --></p>
+{{/if}}
+{{#if Advanced}}<pre>{{Json}}</pre>{{else}}
+<details><summary>{{localize "nominaDialects.editor.filters"}}<!-- Filters and properties --></summary>
+{{#if Selection}}
+<label>{{localize "nominaDialects.editor.alias"}}<!-- Result alias for later blocks --><input name="Alias" value="{{Alias}}" ></label>{{/if}}
+{{#if Select}}
+<label>{{localize "nominaDialects.editor.tags"}}<!-- All these tags --><input name="Tags" value="{{Tags}}" ></label><label>{{localize "nominaDialects.editor.any"}}<!-- Any of these tags --><input name="Any" value="{{Any}}" ></label><label>{{localize "nominaDialects.editor.excluded"}}<!-- None of these tags --><input name="None" value="{{None}}" ></label><label>{{localize "nominaDialects.editor.kinds"}}<!-- Any of these kinds --><input name="Kinds" value="{{Kinds}}" ></label><label>{{localize "nominaDialects.editor.distinct"}}<!-- Choose a different item from these aliases --><input name="Distinct" value="{{Distinct}}" ></label><label>{{localize "nominaDialects.editor.transform"}}<!-- Text transformation --><select name="Transform" >{{#each Transforms}}<option value="{{Code}}" {{#if Selected}}selected{{/if}}>{{#if Code}}{{localize Label}}{{else}}{{localize "nominaDialects.editor.unchanged"}}{{/if}}</option>{{/each}}</select></label><label>{{localize "nominaDialects.editor.agree"}}<!-- Match tags from this result --><input name="Agree" value="{{Agree}}" ></label><label>{{localize "nominaDialects.editor.features"}}<!-- Tags to match, e.g. male, female --><input name="Features" value="{{Features}}" ></label><label>{{localize "nominaDialects.editor.fallback"}}<!-- When no matching item is found --><select name="Fallback" ><option value="skip" {{#if (eq Fallback "skip")}}selected{{/if}}>{{localize "nominaDialects.editor.skip"}}</option><option value="error" {{#if (eq Fallback "error")}}selected{{/if}}>{{localize "nominaDialects.editor.error"}}</option></select></label><label class="nn-editor-check"><input type="checkbox" name="Optional" {{#if Optional}}checked{{/if}}>{{localize "nominaDialects.editor.optional"}}<!-- Optional selection --></label><label class="nn-editor-check"><input type="checkbox" name="Hidden" {{#if Hidden}}checked{{/if}}>{{localize "nominaDialects.editor.hiddenBlock"}}<!-- Store selection without displaying text --></label>
+{{/if}}
+{{#if Literal}}<label>{{localize "nominaDialects.editor.with"}}<!-- Only if this alias exists --><input name="With" value="{{With}}" ></label>{{/if}}
+</details>{{/if}}
+<div class="nn-editor-actions"><button type="button" data-action="moveBlock" data-index="{{Index}}" data-direction="-1">{{localize "nominaDialects.editor.up"}}</button><!-- Move up --><button type="button" data-action="moveBlock" data-index="{{Index}}" data-direction="1">{{localize "nominaDialects.editor.down"}}</button><!-- Move down --><button type="button" data-action="removeBlock" data-index="{{Index}}">{{localize "nominaDialects.editor.remove"}}</button><!-- Remove --></div>
+</fieldset>{{/each}}</div>
+<button type="button" data-action="addBlock" >{{localize "nominaDialects.editor.addBlock"}}</button><!-- Add block -->
+<fieldset><legend>{{localize "nominaDialects.editor.post"}}<!-- Post-process output --></legend>{{#each Transforms}}
+<label class="nn-editor-check"><input type="checkbox" data-post-transform value="{{Code}}" {{#if Checked}}checked{{/if}}>{{localize Label}}</label>
+{{/each}}</fieldset>
+{{/if}}
+</section></div>
+<details><summary>{{localize "nominaDialects.editor.json"}}<!-- Inspect generated data --></summary><pre>{{Json}}</pre></details>
+</div>
+<footer class="nn-editor-footer">
+<p data-recipe-example aria-live="polite">{{Example}}</p>
+<div class="nn-editor-actions"><button type="button" data-action="previewRule" {{#if Busy}}disabled{{/if}}>{{localize "nominaDialects.editor.preview"}}</button><!-- Generate preview --><button type="button" data-action="applyRules" {{#if Busy}}disabled{{/if}}>{{localize "nominaDialects.editor.apply"}}</button><!-- Apply to wizard --></div>
+</footer>
+</section>

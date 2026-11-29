@@ -1,0 +1,978 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_alrik"
+  },
+  "folks": {
+    "dsa_alrik": {
+      "de": "Alrik-Varianten"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Alriel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Al(a)riel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alariel"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Al(a)riel"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alarike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alari(e)ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alarieke"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alari(e)ke"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aldaria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Aldaria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alricea"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alricea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alricella"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alricella"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alricia"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alricia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrijida"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrijida"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrika"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrika"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrikasab"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrikasab"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriknike"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alriknike"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriksandria"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alriksandria"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrique"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (w)",
+              "sourceForm": "Alrique"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Aelric"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Aelric"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alarich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alarich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alderich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alderich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrech"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrech"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrek"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrek"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrekr"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrekr"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrico"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alric(i)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alricio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alric(i)o"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrich"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrich"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrician"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrici(li)an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alricilian"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrici(li)an"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriego"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alriego"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrigo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrigo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrijew"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrijew"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Al'Rik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Al'Rik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrik"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriklas"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alriklas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriksander"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alriksander"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriksej"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alriksej"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriksson"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alriksson"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrikziber"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrikziber"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alriq"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alriq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrix"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrix"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrizio"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrizio"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Alrjiin"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Alrjiin"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hjalrik"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_alrik",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 32,
+              "list": "Vornamen (m)",
+              "sourceForm": "Hjalrik"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_alrik_name_male",
+      "displayName": {
+        "de": "Alrik-Varianten: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_alrik_name_female",
+      "displayName": {
+        "de": "Alrik-Varianten: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        32
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

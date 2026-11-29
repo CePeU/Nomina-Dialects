@@ -1,0 +1,74 @@
+<form class="nd-names-gender-colors-config">
+  {{!-- HAUPTGENERATOR SECTION --}}
+  <div class="config-section main-generator-section">
+    <h3 class="section-title">{{localize "nominaDialects.genderColorsConfig.title"}}</h3>
+
+    <div class="enable-toggle-row">
+      <label class="enable-toggle">
+        <input type="checkbox" name="enabled" {{#if enabled}}checked{{/if}} />
+        <span class="toggle-label">{{localize "nominaDialects.genderColorsConfig.enable"}}</span>
+      </label>
+    </div>
+
+    <p class="notes">{{description}}</p>
+
+    <div class="gender-colors-list main-colors {{#unless enabled}}disabled{{/unless}}">
+      {{#each genders}}
+      <div class="gender-color-row">
+        <div class="gender-color-preview" data-gender="{{this.key}}" data-section="main" style="background: linear-gradient(135deg, {{this.color}}15 0%, {{this.color}}08 100%); border-left: 3px solid {{this.color}}; box-shadow: inset 0 0 20px {{this.color}}10;">
+          <span class="preview-name">{{this.label}}</span>
+        </div>
+        <div class="color-picker-wrapper">
+          <input type="color" name="color_{{this.key}}" value="{{this.color}}" data-section="main" />
+          <span class="color-hex">{{this.color}}</span>
+        </div>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+
+  <hr class="section-divider" />
+
+  {{!-- EMERGENCY GENERATOR SECTION --}}
+  <div class="config-section emergency-generator-section">
+    <h3 class="section-title">{{localize "nominaDialects.emergencyGenderColorsConfig.sectionTitle"}}</h3>
+
+    <div class="enable-toggle-row">
+      <label class="enable-toggle">
+        <input type="checkbox" name="emergencyEnabled" {{#if emergencyEnabled}}checked{{/if}} />
+        <span class="toggle-label">{{localize "nominaDialects.emergencyGenderColorsConfig.enable"}}</span>
+      </label>
+    </div>
+
+    <p class="notes">{{localize "nominaDialects.emergencyGenderColorsConfig.description"}}</p>
+
+    <div class="emergency-colors-actions">
+      <button type="button" name="copyFromMain" class="copy-colors-btn">
+        <i class="fas fa-copy"></i> {{localize "nominaDialects.emergencyGenderColorsConfig.copyFromAbove"}}
+      </button>
+    </div>
+
+    <div class="gender-colors-list emergency-colors {{#unless emergencyEnabled}}disabled{{/unless}}">
+      {{#each emergencyGenders}}
+      <div class="gender-color-row">
+        <div class="gender-color-preview" data-gender="{{this.key}}" data-section="emergency" style="background: linear-gradient(135deg, {{this.color}}15 0%, {{this.color}}08 100%); border-left: 3px solid {{this.color}}; box-shadow: inset 0 0 20px {{this.color}}10;">
+          <span class="preview-name">{{this.label}}</span>
+        </div>
+        <div class="color-picker-wrapper">
+          <input type="color" name="emergency_color_{{this.key}}" value="{{this.color}}" data-section="emergency" />
+          <span class="color-hex">{{this.color}}</span>
+        </div>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+
+  <footer class="sheet-footer flexrow">
+    <button type="button" name="reset">
+      <i class="fas fa-undo"></i> {{localize "nominaDialects.genderColorsConfig.reset"}}
+    </button>
+    <button type="submit" name="save">
+      <i class="fas fa-check"></i> {{localize "nominaDialects.genderColorsConfig.save"}}
+    </button>
+  </footer>
+</form>

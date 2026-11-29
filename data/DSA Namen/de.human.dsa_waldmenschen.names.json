@@ -1,0 +1,3302 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_waldmenschen"
+  },
+  "folks": {
+    "dsa_waldmenschen": {
+      "de": "Waldmenschen"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Anhepa-Ha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Anhepa-Ha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anoiha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Anoiha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Chirakah"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Chirakah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Darna"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Darna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ganal-Si"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Gana!-Si"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haipu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Haipu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Keke-Wanaq"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Keke-Wanaq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lupamnu-Wanaq"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Lupamnu-Wanaq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miniwatu"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Miniwatu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mohaha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Mohaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mumbana"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Mumbana"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Napewanha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Napewanha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nimu-Wanaq"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Nimu-Wanaq"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Oijanih"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Oijanih"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Panaq-Si"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Panaq-Si"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Para-Pek-Tapam"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Para-Pek-Tapam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Piri-Scho"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Piri-Scho"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Potuwa"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Potuwa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rakwacan"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Rakwacan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rutini"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Rutini"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schela-Nipam"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Schela-Nipam"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tinzameha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Tinzameha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tocamuyac"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Tocamuyac"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tschopukikuha"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Tschopukikuha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yakosh-Dey"
+          },
+          "tags": [
+            "surnames"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Stammesnamen der Waldmenschen",
+              "sourceForm": "Yakosh-Dey"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ake-Iya"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "schreitet mit Kamaluq"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ake-Iya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ake-Iya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "schreitet mit Kamaluq"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ake-Iya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ake-Iya"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "schreitet mit Kamaluq"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ake-Iya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anhe"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "kommt bei Morgendämmerung"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Anhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anhe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "kommt bei Morgendämmerung"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Anhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Anhe"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "kommt bei Morgendämmerung"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Anhe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bahene"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "gülden schimmernd"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Bahene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bahene"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "gülden schimmernd"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Bahene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bahene"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "gülden schimmernd"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Bahene"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bohantopa"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "bei Nacht umherschleichend"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Bohantopa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bohantopa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "bei Nacht umherschleichend"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Bohantopa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bohantopa"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "bei Nacht umherschleichend"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Bohantopa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cankuna"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "flink"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cankuna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cankuna"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "flink"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cankuna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cankuna"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "flink"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cankuna"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cante-Tinza"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "tapferes Herz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cante-Tinza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cante-Tinza"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "tapferes Herz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cante-Tinza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cante-Tinza"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "tapferes Herz"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cante-Tinza"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Catka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "linke Hand"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Catka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Catka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "linke Hand"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Catka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Catka"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "linke Hand"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Catka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cekpa"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Nabelschnur, kindliches Gemüt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cekpa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cekpa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Nabelschnur, kindliches Gemüt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cekpa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cekpa"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Nabelschnur, kindliches Gemüt"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Cekpa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eyapa-Tisa"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "laute Stimme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Eyapa-Tisa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eyapa-Tisa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "laute Stimme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Eyapa-Tisa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eyapa-Tisa"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "laute Stimme"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Eyapa-Tisa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hahatonwan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Rauschkraut"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hahatonwan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hahatonwan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Rauschkraut"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hahatonwan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hahatonwan"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Rauschkraut"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hahatonwan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Han-Hepi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Mond, Nacht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Han-Hepi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Han-Hepi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Mond, Nacht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Han-Hepi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Han-Hepi"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Mond, Nacht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Han-Hepi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hayatepe"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "drei Speere"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hayatepe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hayatepe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "drei Speere"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hayatepe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hayatepe"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "drei Speere"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hayatepe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He-Sche"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "strahlende Sonne"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "He-Sche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He-Sche"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "strahlende Sonne"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "He-Sche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "He-Sche"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "strahlende Sonne"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "He-Sche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hey-Mo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "vier Finger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hey-Mo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hey-Mo"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "vier Finger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hey-Mo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hey-Mo"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "vier Finger"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hey-Mo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hiye-Haja"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "1.000 Worte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hiye-Haja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hiye-Haja"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "1.000 Worte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hiye-Haja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hiye-Haja"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "1.000 Worte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Hiye-Haja"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ho-Iaya-Yo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": ""
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ho-Iaya-Yo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ho-Iaya-Yo"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": ""
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ho-Iaya-Yo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ho-Iaya-Yo"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": ""
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ho-Iaya-Yo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "fürchtet sich nicht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Huka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "fürchtet sich nicht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Huka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huka"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "fürchtet sich nicht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Huka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huka-Hey"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Kriegsruf"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Huka-Hey"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huka-Hey"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Kriegsruf"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Huka-Hey"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Huka-Hey"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Kriegsruf"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Huka-Hey"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isna-Inti"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "einsam"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Isna-Inti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isna-Inti"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "einsam"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Isna-Inti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Isna-Inti"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "einsam"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Isna-Inti"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Istima-Tonko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "hört im Schlaf den Schreivogel nicht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Istima-Tonko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Istima-Tonko"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "hört im Schlaf den Schreivogel nicht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Istima-Tonko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Istima-Tonko"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "hört im Schlaf den Schreivogel nicht"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Istima-Tonko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jebato"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Perlenknacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jebato"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jebato"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Perlenknacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jebato"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jebato"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Perlenknacker"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Jebato"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kauka-He"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "trotzt dem Sturm"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Kauka-He"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kauka-He"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "trotzt dem Sturm"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Kauka-He"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kauka-He"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "trotzt dem Sturm"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Kauka-He"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kehala"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Schildkröte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Kehala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kehala"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Schildkröte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Kehala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kehala"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Schildkröte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Kehala"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ketaqua"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Hand der ewigen Spinne"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ketaqua"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ketaqua"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Hand der ewigen Spinne"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ketaqua"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ketaqua"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Hand der ewigen Spinne"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Ketaqua"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miniwatu"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Kind des Wassers"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Miniwatu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miniwatu"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Kind des Wassers"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Miniwatu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Miniwatu"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Kind des Wassers"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Miniwatu"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mumpoto"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "erblickt den Moskito im Geäst"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Mumpoto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mumpoto"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "erblickt den Moskito im Geäst"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Mumpoto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mumpoto"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "erblickt den Moskito im Geäst"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Mumpoto"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pahaha"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "kurzes Haar"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Pahaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pahaha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "kurzes Haar"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Pahaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pahaha"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "kurzes Haar"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Pahaha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Panhahe"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Alligatorzahn"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Panhahe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Panhahe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Alligatorzahn"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Panhahe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Panhahe"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Alligatorzahn"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Panhahe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sica"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "spricht mit zwei Zungen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sica"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "spricht mit zwei Zungen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sica"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "spricht mit zwei Zungen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Sica"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Takate"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "dessen Hand immer blutig ist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Takate"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Takate"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "dessen Hand immer blutig ist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Takate"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Takate"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "dessen Hand immer blutig ist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Takate"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tapam-Wah"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "den die Geister schützen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tapam-Wah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tapam-Wah"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "den die Geister schützen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tapam-Wah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tapam-Wah"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "den die Geister schützen"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tapam-Wah"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tapo"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Schlange"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tapo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tapo"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Schlange"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tapo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tapo"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Schlange"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tapo"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taya-Ko"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Flötenspieler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Taya-Ko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taya-Ko"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Flötenspieler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Taya-Ko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Taya-Ko"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Flötenspieler"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Taya-Ko"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tetaka"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "vergießt das Blut des Säbelzahntigers"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tetaka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tetaka"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "vergießt das Blut des Säbelzahntigers"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tetaka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tetaka"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "vergießt das Blut des Säbelzahntigers"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tetaka"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiki-Ta"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "kleine Schildkröte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tiki-Ta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiki-Ta"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "kleine Schildkröte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tiki-Ta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tiki-Ta"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "kleine Schildkröte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tiki-Ta"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tokahe"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "zu groß für seinen Schurz, Großmaul"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tokahe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tokahe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "zu groß für seinen Schurz, Großmaul"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tokahe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tokahe"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "zu groß für seinen Schurz, Großmaul"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tokahe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonkowan"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Geistertänzer"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tonkowan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonkowan"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Geistertänzer"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tonkowan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonkowan"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Geistertänzer"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tonkowan"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonku"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "starker Geist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tonku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonku"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "starker Geist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tonku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tonku"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "starker Geist"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Tonku"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Totogi"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "aufgehende Kakaoblüte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Totogi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Totogi"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "aufgehende Kakaoblüte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Totogi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Totogi"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "aufgehende Kakaoblüte"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Totogi"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wapiya"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "seine Hände tun Gutes"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Wapiya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wapiya"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "seine Hände tun Gutes"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Wapiya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wapiya"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "seine Hände tun Gutes"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Wapiya"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yako"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "m",
+            "meaning": "Katze, Raubkatze"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Yako"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yako"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "gender": "f",
+            "meaning": "Katze, Raubkatze"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Yako"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Yako"
+          },
+          "tags": [
+            "firstnames",
+            "nonbinary"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_waldmenschen",
+            "meaning": "Katze, Raubkatze"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 65,
+              "list": "Namen mit Bedeutung",
+              "sourceForm": "Yako"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_waldmenschen_name_male",
+      "displayName": {
+        "de": "Waldmenschen: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_waldmenschen_name_female",
+      "displayName": {
+        "de": "Waldmenschen: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_waldmenschen_name_nonbinary",
+      "displayName": {
+        "de": "Waldmenschen: Name (nonbinary)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "nonbinary"
+              ]
+            }
+          }
+        },
+        {
+          "literal": " "
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "surnames"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        65
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

@@ -1,0 +1,235 @@
+<section class="nn-json-wizard {{#if Content}}nn-wizard-content-step{{/if}}">
+  <ol class="nn-wizard-steps" aria-label="{{localize 'nominaDialects.wizard.progress'}}">
+    <!-- Progress -->
+    <li {{#if Metadata}}aria-current="step"{{/if}}>1. {{localize "nominaDialects.wizard.stepMetadata"}}</li>
+    <!-- Language and classification -->
+    <li {{#if Content}}aria-current="step"{{/if}}>2. {{localize "nominaDialects.wizard.stepContent"}}</li>
+    <!-- Enter names -->
+    <li {{#if Review}}aria-current="step"{{/if}}>3. {{localize "nominaDialects.wizard.stepReview"}}</li>
+    <!-- Review and download -->
+  </ol>
+  <div class="nn-wizard-body">
+    <p class="nn-wizard-help">{{localize "nominaDialects.sources.wizardFolder"}}: <code>{{Sourcefolder}}</code></p>
+    <!-- Export folder (fixed when opening this wizard) -->
+    {{#if Issues.length}}
+    <div class="nn-wizard-errors" role="alert"><ul>{{#each Issues}}<li>{{this}}</li>{{/each}}</ul></div>
+    {{/if}}
+    {{#if Loadfailed}}
+    <button type="button" data-action="retryIndex">{{localize "nominaDialects.wizard.retry"}}</button>
+    <!-- Reload index -->
+    {{/if}}
+
+    {{#unless Review}}
+    <div class="nn-wizard-tools">
+      <div class="nn-wizard-tool">
+        <button type="button" data-action="openFiles" title="{{localize 'nominaDialects.wizard.importHelp'}}" {{#if Metadata}}aria-describedby="nn-wizard-import-help"{{/if}} {{#unless Ready}}disabled{{/unless}} {{#if Busy}}disabled{{/if}}>{{localize "nominaDialects.wizard.importFiles"}}</button>
+        <!-- Open JSON files: reopen existing datasets for editing. -->
+        <input type="file" data-import-files accept=".json,application/json" multiple hidden>
+        {{#if Metadata}}
+        <p id="nn-wizard-import-help" class="nn-wizard-help">{{localize "nominaDialects.wizard.importHelp"}}</p>
+        <!-- Open one or more v4 datasets, optionally together with their index.json. Existing input is kept in the basket. -->
+        {{/if}}
+      </div>
+      <div class="nn-wizard-tool">
+        <button type="button" data-action="editRecipe" title="{{localize 'nominaDialects.editor.openHelp'}}" {{#if Metadata}}aria-describedby="nn-wizard-recipe-help"{{/if}} {{#unless Ready}}disabled{{/unless}} {{#if Busy}}disabled{{/if}}>{{localize "nominaDialects.editor.open"}}</button>
+        <!-- Open guided recipe editor: define catalogs and compose generation rules. -->
+        {{#if Metadata}}
+        <p id="nn-wizard-recipe-help" class="nn-wizard-help">{{localize "nominaDialects.editor.openHelp"}}</p>
+        <!-- Create catalogs and compose recipes step by step from fixed text, selections and filters. -->
+        {{/if}}
+      </div>
+    </div>
+    {{/unless}}
+    {{#if Metadata}}
+    <p>{{localize "nominaDialects.wizard.intro"}}</p>
+    <!-- Create JSON data for existing or new languages, species, folks and categories. -->
+    <div class="nn-wizard-fields">
+      <label>{{localize "nominaDialects.wizard.language"}}
+        <!-- Language code -->
+        <input type="text" name="Language" value="{{Draft.Language}}" list="nn-wizard-languages" spellcheck="false" maxlength="3">
+        <small>{{localize "nominaDialects.wizard.languageHelp"}}</small>
+        <!-- Two or three lowercase letters, for example de, en or fr. -->
+      </label>
+      <div></div>
+      <label>{{localize "nominaDialects.wizard.species"}}
+        <!-- Species code -->
+        <input type="text" name="Species" value="{{Draft.Species}}" list="nn-wizard-species" data-label-target="Speciesname" spellcheck="false" maxlength="48">
+      </label>
+      <label>{{localize "nominaDialects.wizard.speciesName"}}
+        <!-- Species display name -->
+        <input type="text" name="Speciesname" value="{{Draft.Speciesname}}">
+      </label>
+      <label>{{localize "nominaDialects.wizard.folk"}}
+        <!-- Folk / dialect code -->
+        <input type="text" name="Folk" value="{{Draft.Folk}}" list="nn-wizard-folks" data-label-target="Folkname" spellcheck="false" maxlength="48">
+      </label>
+      <label>{{localize "nominaDialects.wizard.folkName"}}
+        <!-- Folk / dialect display name -->
+        <input type="text" name="Folkname" value="{{Draft.Folkname}}">
+      </label>
+      <label>{{localize "nominaDialects.wizard.category"}}
+        <!-- Category code -->
+        <input type="text" name="Category" value="{{Draft.Category}}" list="nn-wizard-categories" data-label-target="Categoryname" spellcheck="false" maxlength="48">
+      </label>
+      <label>{{localize "nominaDialects.wizard.categoryName"}}
+        <!-- Category display name -->
+        <input type="text" name="Categoryname" value="{{Draft.Categoryname}}">
+      </label>
+    </div>
+    <p class="nn-wizard-help">{{localize "nominaDialects.wizard.codeHelp"}}</p>
+    <!-- Choose a suggestion or enter a new code. Codes start with a letter and use lowercase letters, digits, hyphens or underscores. -->
+    <p class="nn-wizard-help">{{localize "nominaDialects.wizard.categoryHelp"}}</p>
+    <!-- names combines first names and surnames. Other categories accept one list; custom category codes are supported. -->
+    <datalist id="nn-wizard-languages">{{#each Languages}}<option value="{{this}}"></option>{{/each}}</datalist>
+    <datalist id="nn-wizard-species">{{#each Species}}<option value="{{Code}}" label="{{Name}}"></option>{{/each}}</datalist>
+    <datalist id="nn-wizard-folks">{{#each Folks}}<option value="{{Code}}" label="{{Name}}"></option>{{/each}}</datalist>
+    <datalist id="nn-wizard-categories">{{#each Categories}}<option value="{{Code}}" label="{{Name}}"></option>{{/each}}</datalist>
+    {{/if}}
+
+    {{#if Draft.Source}}
+    <p class="nn-wizard-help">{{localize "nominaDialects.wizard.importedFile"}}: <code>{{Draft.Source.Path}}</code></p>
+    <!-- Editing imported file -->
+    {{/if}}
+    {{#if Content}}
+    <p class="nn-wizard-classification"><strong>{{Draft.Language}}</strong> / {{Draft.Speciesname}} / {{Draft.Folkname}} / {{Draft.Categoryname}}</p>
+    {{#if Draft.Source}}
+    <p>{{localize "nominaDialects.wizard.importEntryHelp"}}</p>
+    <!-- Enter one name per line. Repeated rows in imported datasets retain their individual metadata. -->
+    {{else}}
+    <p>{{localize "nominaDialects.wizard.entryHelp"}}</p>
+    <!-- Enter one name per line. Empty lines and duplicate entries in the same list are ignored. -->
+    {{/if}}
+    {{#if Composed}}
+    <p>{{localize "nominaDialects.editor.composition"}}</p>
+    <!-- This category is composed from catalogs and a recipe. Edit its entries and blocks in the recipe editor. -->
+    {{else}}
+    {{#if Firstnames}}
+    <p class="nn-wizard-help">{{localize "nominaDialects.wizard.firstnamesHelp"}}</p>
+    <!-- Fill at least one first-name list. Nonbinary names follow the existing module setting. -->
+    <div class="nn-wizard-entry-area">
+      <table class="nn-wizard-entry-table">
+        <thead>
+          <tr>
+            <th colspan="3" scope="colgroup">{{localize "nominaDialects.wizard.firstnames"}}</th>
+            <!-- First names -->
+            {{#if Surnames}}<th scope="col">{{localize "nominaDialects.wizard.surnameColumn"}}</th>{{/if}}
+            <!-- Surnames -->
+          </tr>
+          <tr>
+            <th scope="col">{{localize "nominaDialects.gender.male"}}</th>
+            <!-- Male -->
+            <th scope="col">{{localize "nominaDialects.gender.female"}}</th>
+            <!-- Female -->
+            <th scope="col">{{localize "nominaDialects.gender.nonbinary"}}</th>
+            <!-- Nonbinary -->
+            {{#if Surnames}}<th scope="col">{{localize "nominaDialects.wizard.surnameColumn"}}</th>{{/if}}
+            <!-- Surnames -->
+          </tr>
+        </thead>
+        <tbody><tr>
+          <td><textarea name="Male" aria-label="{{localize 'nominaDialects.wizard.male'}}">{{Draft.Male}}</textarea></td>
+          <!-- Male first names -->
+          <td><textarea name="Female" aria-label="{{localize 'nominaDialects.wizard.female'}}">{{Draft.Female}}</textarea></td>
+          <!-- Female first names -->
+          <td><textarea name="Nonbinary" aria-label="{{localize 'nominaDialects.wizard.nonbinary'}}">{{Draft.Nonbinary}}</textarea></td>
+          <!-- Nonbinary first names -->
+          {{#if Surnames}}<td><textarea name="Surnames" aria-label="{{localize 'nominaDialects.wizard.surnames'}}">{{Draft.Surnames}}</textarea></td>{{/if}}
+          <!-- Surnames (optional) -->
+        </tr></tbody>
+      </table>
+    </div>
+    {{else}}
+    {{#if Gendered}}
+    <label>{{localize "nominaDialects.wizard.gender"}}
+      <!-- Gender -->
+      <select name="Gender">
+        <option value="any" {{#if (eq Draft.Gender "any")}}selected{{/if}}>{{localize "nominaDialects.wizard.anyGender"}}</option>
+        <!-- All genders -->
+        <option value="male" {{#if (eq Draft.Gender "male")}}selected{{/if}}>{{localize "nominaDialects.gender.male"}}</option>
+        <!-- Male -->
+        <option value="female" {{#if (eq Draft.Gender "female")}}selected{{/if}}>{{localize "nominaDialects.gender.female"}}</option>
+        <!-- Female -->
+        <option value="nonbinary" {{#if (eq Draft.Gender "nonbinary")}}selected{{/if}}>{{localize "nominaDialects.gender.nonbinary"}}</option>
+        <!-- Nonbinary -->
+      </select>
+    </label>
+    {{/if}}
+    <label>{{localize "nominaDialects.wizard.entries"}}<textarea name="Entries" rows="14">{{Draft.Entries}}</textarea></label>
+    <!-- Names / entries -->
+    {{/if}}
+    {{/if}}
+
+    {{/if}}
+    {{#if Content}}
+    <details class="nn-wizard-rules">
+      <summary>{{localize "nominaDialects.wizard.rules"}}</summary>
+      <!-- Recipes and rules (JSON) -->
+      <p class="nn-wizard-help">{{localize "nominaDialects.wizard.rulesHelp"}}</p>
+      <!-- Optional v4 object with recipes, langRules and output. The first recipe is previewed. Empty text keeps the existing rules. -->
+      <div class="nn-wizard-rule-actions">
+        <button type="button" data-action="createRules">{{localize "nominaDialects.wizard.createRules"}}</button>
+        <!-- Load current rules -->
+        <button type="button" data-action="openRules">{{localize "nominaDialects.wizard.openRules"}}</button>
+        <!-- Open rules file -->
+        <button type="button" data-action="downloadRules">{{localize "nominaDialects.wizard.downloadRules"}}</button>
+        <!-- Save rules file -->
+        <input type="file" data-import-rules accept=".json,application/json" hidden>
+      </div>
+      <label>{{localize "nominaDialects.wizard.rules"}}
+        <!-- Recipes and rules (JSON) -->
+        <textarea name="Rules" rows="10" spellcheck="false">{{Draft.Rules}}</textarea>
+      </label>
+    </details>
+    {{/if}}
+
+    {{#if Review}}
+    <p class="nn-wizard-example"><strong>{{localize "nominaDialects.wizard.example"}}:</strong> {{Example}}</p>
+    <!-- Generated example -->
+    <p>{{localize "nominaDialects.wizard.installHelp"}}</p>
+    <!-- Extract the ZIP into Data/modules/nomina-dialects so its data folder is merged. It contains your datasets and an updated index. Reload Foundry afterwards. -->
+    <p class="nn-wizard-help">{{localize "nominaDialects.wizard.replaceHelp"}}</p>
+    <!-- A file with the same path is replaced when copied. The updated index retains existing datasets. -->
+    {{#each Files}}
+    <details class="nn-wizard-file">
+      <summary><code>{{Path}}</code></summary>
+      <pre>{{Content}}</pre>
+      <button type="button" data-action="downloadFile" data-file="{{Path}}">{{localize "nominaDialects.wizard.downloadJson"}}</button>
+      <!-- Download this JSON -->
+    </details>
+    {{/each}}
+    {{/if}}
+
+    {{#if Basket.length}}
+    <aside class="nn-wizard-basket">
+      <h3>{{localize "nominaDialects.wizard.basket"}} ({{Basket.length}})</h3>
+      <!-- Saved datasets for this export -->
+      <ul>{{#each Basket}}
+        <li><span>{{Language}} / {{Species}} / {{Folk}} / {{Category}}</span>
+          <button type="button" data-action="editDataset" data-index="{{@index}}">{{localize "nominaDialects.wizard.editDataset"}}</button>
+          <!-- Edit -->
+          <button type="button" data-action="removeDataset" data-index="{{@index}}">{{localize "nominaDialects.wizard.remove"}}</button>
+          <!-- Remove -->
+        </li>
+      {{/each}}</ul>
+      {{#unless Review}}
+      <button type="button" data-action="reviewBasket">{{localize "nominaDialects.wizard.reviewBasket"}}</button>
+      <!-- Review saved datasets -->
+      {{/unless}}
+    </aside>
+    {{/if}}
+  </div>
+
+  <footer class="nn-wizard-footer">
+    {{#unless Metadata}}<button type="button" data-action="previousStep">{{localize "nominaDialects.wizard.back"}}</button>{{/unless}}
+    <!-- Back -->
+    {{#if Review}}
+    <button type="button" data-action="addDataset">{{localize "nominaDialects.wizard.addDataset"}}</button>
+    <!-- Add another dataset -->
+    <button type="button" data-action="downloadArchive" class="nn-wizard-primary" {{#if Busy}}disabled{{/if}}>{{localize "nominaDialects.wizard.downloadZip"}}</button>
+    <!-- Download all JSON files as ZIP -->
+    {{else}}
+    <button type="button" data-action="nextStep" class="nn-wizard-primary" {{#unless Ready}}disabled{{/unless}}>{{localize "nominaDialects.wizard.next"}}</button>
+    <!-- Next -->
+    {{/if}}
+  </footer>
+</section>

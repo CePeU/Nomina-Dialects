@@ -1,0 +1,1471 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_svellttal"
+  },
+  "folks": {
+    "dsa_svellttal": {
+      "de": "Svellttal"
+    }
+  },
+  "catalogs": {
+    "procedural": {
+      "displayName": {
+        "de": "Silben & Namensbausteine"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Adlernasen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Adlernasen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Amboss"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Amboss-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Armbrust"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Armbrust-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bänkel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Bänkel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bären"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Bären-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Besserwisser"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Besserwisser-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Boltan"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Boltan-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Bolzen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Bolzen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doppelaxt"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Doppelaxt-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Doppelkinn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Doppelkinn-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dukaten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Dukaten-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einaugen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Einaugen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einbein"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Einbein-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Einhand"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Einhand-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Eisen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Eisen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Elfenohr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Elfenohr-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Feuerschopf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Feuerschopf-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Funkel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Funkel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fusel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Fusel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Glatzen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Glatzen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Gnitzen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Gnitzen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldgräber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Goldgräber-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldsucher"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Goldsucher-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Goldzahn"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Goldzahn-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grinse"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Grinse"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Haken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Haken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hammerfaust"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Hammerfaust-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hinke"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Hinke-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Jauchen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Jauchen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kalamitäten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Kalamitäten-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Katzengold"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Katzengold-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ketten"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Ketten-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klöppel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Klöppel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Klugscheißer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Klugscheißer-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knochen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Knochen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Knüppel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Knüppel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krauskopf"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Krauskopf-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kreuzer"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Kreuzer-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krümel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Krümel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krüppel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Krüppel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lowangen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Lowangen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Müller"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Müller-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narben"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Narben-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nasenring"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Nasenring-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Nivesen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Nivesen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norbarden"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Norbarden-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Orken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Orken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pranken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Pranken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rabauken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Rabauken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rhorwed"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Rhorwed-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Rinder"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Rinder-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Runzel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Runzel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schellen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schellen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlepper"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schlepper-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schlitzohr"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schlitzohr-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schmiede"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schmiede-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schnappes"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Schnappes-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Siebenfinger"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Siebenfinger-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Silber"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Silber-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Spangen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Spangen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Sterngucker"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Sterngucker-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tavernen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Tavernen-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Thorwaler"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Thorwaler-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Wurzel"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Wurzel-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zahnlücken"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Zahnlücken-"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Zwinker- Sprechende Namen"
+          },
+          "tags": [
+            "procedural",
+            "dsa_svellttal_nickname_prefix"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_svellttal"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 55,
+              "list": "Beinamen-Präfixe",
+              "sourceForm": "Zwinker- Sprechende Namen"
+            }
+          }
+        }
+      ],
+      "hidden": true
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_svellttal_beiname_female",
+      "displayName": {
+        "de": "Svellttal: Beiname (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_svellttal_nickname_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_svellttal_beiname_male",
+      "displayName": {
+        "de": "Svellttal: Beiname (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "procedural",
+            "where": {
+              "tags": [
+                "dsa_svellttal_nickname_prefix"
+              ]
+            }
+          }
+        },
+        {
+          "literal": "-"
+        },
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        55
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  },
+  "collections": [
+    {
+      "key": "dsa_svellttal_beiname_female",
+      "labels": {
+        "de": "Svellttal: Beiname (female)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_svellttal_beiname_female"
+        ]
+      }
+    },
+    {
+      "key": "dsa_svellttal_beiname_male",
+      "labels": {
+        "de": "Svellttal: Beiname (male)"
+      },
+      "query": {
+        "category": "procedural",
+        "recipes": [
+          "dsa_svellttal_beiname_male"
+        ]
+      }
+    }
+  ]
+}

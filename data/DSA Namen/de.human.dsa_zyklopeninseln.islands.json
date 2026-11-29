@@ -1,0 +1,432 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "human-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Menschen (DSA)"
+    },
+    "folk": "dsa_zyklopeninseln"
+  },
+  "folks": {
+    "dsa_zyklopeninseln": {
+      "de": "Zyklopeninseln"
+    }
+  },
+  "catalogs": {
+    "islands": {
+      "displayName": {
+        "de": "Inselnamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Akidos"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Akidos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arkis"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Arkis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Baltrea"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Baltrea"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dubar"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Dubar"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Heliopolos"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Heliopolos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hylailos"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Hylailos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Hylpia"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Hylpia"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kethas Kethenis"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Kethas Kethenis"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Kutaki"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Kutaki"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lardos"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Lardos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mylamas"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Mylamas"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pailos"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Pailos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phenos"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Phenos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Phrygaios"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Phrygaios"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Putras"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Putras"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tenos"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Tenos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Teremon"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Teremon"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tyllos"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Tyllos"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tyrakis"
+          },
+          "tags": [
+            "islands"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_zyklopeninseln"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 70,
+              "list": "Inselnamen",
+              "sourceForm": "Tyrakis"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_zyklopeninseln_islands",
+      "displayName": {
+        "de": "Zyklopeninseln: Inselnamen"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "islands",
+            "where": {
+              "tags": [
+                "islands"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        70
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}

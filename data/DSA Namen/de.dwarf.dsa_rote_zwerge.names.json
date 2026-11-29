@@ -1,0 +1,936 @@
+{
+  "format": "4.0.0",
+  "fileVersion": "1.0.0",
+  "package": {
+    "code": "dwarf-de",
+    "languages": [
+      "de"
+    ],
+    "phoneticLanguage": "de",
+    "displayName": {
+      "de": "Zwerge (DSA)"
+    },
+    "folk": "dsa_rote_zwerge"
+  },
+  "folks": {
+    "dsa_rote_zwerge": {
+      "de": "Rote Zwerge"
+    }
+  },
+  "catalogs": {
+    "names": {
+      "displayName": {
+        "de": "Personennamen"
+      },
+      "items": [
+        {
+          "t": {
+            "de": "Agmascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Agmascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrmosch"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Angrmosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Brimba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Brimba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fentscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Fentscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grimxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grimxe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Grimxe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Groscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Groscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ingbre"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ingbre"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Krimbe"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Krimbe"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Lagtba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Lagtba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Linscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Linscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mascha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mascha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Mokma"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Mokma"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Norgte"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Norgte"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Olbra"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Olbra"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Pertscha"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Pertscha"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schroba"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Schroba"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Tlaxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Tlaxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ubraxa"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Ubraxa"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xetsche"
+          },
+          "tags": [
+            "firstnames",
+            "female"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "f"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (w)",
+              "sourceForm": "Xetsche"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Abralm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Abralm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Angrim"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Angrim"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Armax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Armax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Arngm"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Arngm"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Balgschmox"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Balgschmox"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Cobtasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Cobtasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dragnx"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dragn(a)x"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Dragnax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Dragn(a)x"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esbatsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esbat(o)sch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Esbatosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Esbat(o)sch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Fratschax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Fratschax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Garx"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Garx"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Grosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Grosch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Harxmasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Harxmasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Korgsch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Korgsch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Narax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Narax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Schrax"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Schrax"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Ubrasch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Ubrasch"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xetschag"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xetschag"
+            }
+          }
+        },
+        {
+          "t": {
+            "de": "Xomosch"
+          },
+          "tags": [
+            "firstnames",
+            "male"
+          ],
+          "w": 1,
+          "attrs": {
+            "folk": "dsa_rote_zwerge",
+            "gender": "m"
+          },
+          "ext": {
+            "dsa": {
+              "bookPage": 89,
+              "list": "Vornamen (m)",
+              "sourceForm": "Xomosch"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "id": "dsa_rote_zwerge_name_male",
+      "displayName": {
+        "de": "Rote Zwerge: Name (male)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "male"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    },
+    {
+      "id": "dsa_rote_zwerge_name_female",
+      "displayName": {
+        "de": "Rote Zwerge: Name (female)"
+      },
+      "pattern": [
+        {
+          "select": {
+            "from": "catalog",
+            "key": "names",
+            "where": {
+              "tags": [
+                "firstnames",
+                "female"
+              ]
+            }
+          }
+        }
+      ],
+      "post": [
+        "TrimSpaces",
+        "CollapseSpaces"
+      ]
+    }
+  ],
+  "output": {
+    "transforms": [
+      "TrimSpaces",
+      "CollapseSpaces"
+    ],
+    "uniqueWithinBatch": true
+  },
+  "ext": {
+    "dsa": {
+      "source": "VS06 – Aventurische Namen",
+      "bookPages": [
+        89
+      ],
+      "displayLocale": "de",
+      "note": "de bezeichnet die Anzeigesprache; Kultur und Sprachklang stehen in der Volkszuordnung."
+    }
+  }
+}
