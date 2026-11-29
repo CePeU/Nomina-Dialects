@@ -13,9 +13,9 @@ from zipfile import ZIP_DEFLATED, ZipFile
 def build_release(root: Path, output: Path, tag: str, repository: str) -> None:
     manifest = json.loads((root / "module.json").read_text(encoding="utf-8-sig"))
     if not re.fullmatch(r"v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)", tag):
-        raise ValueError("The release tag must have the form vMAJOR.MINOR.PATCH.")
+        raise ValueError("Enter a release version in the form MAJOR.MINOR.PATCH in GitHub Actions (or pass --tag vMAJOR.MINOR.PATCH to this script).")
     if tag != f'v{manifest["version"]}':
-        raise ValueError("The release tag must match the version in module.json.")
+        raise ValueError(f'The release version must match module.json ({manifest["version"]}).')
     if manifest["id"] != "nomina-dialects" or not re.fullmatch(
         r"[A-Za-z0-9-]+/nomina-dialects", repository, flags=re.IGNORECASE | re.ASCII
     ):

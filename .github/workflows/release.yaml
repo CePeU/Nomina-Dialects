@@ -3,8 +3,8 @@ name: Build Foundry release
 on:
   workflow_dispatch:
     inputs:
-      tag:
-        description: Existing version tag matching module.json, e.g. v1.1.0
+      version:
+        description: Release version matching module.json (e.g. 1.1.2)
         required: true
         type: string
 
@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: release-${{ inputs.tag }}
+  group: release-${{ inputs.version }}
   cancel-in-progress: false
 
 jobs:
@@ -22,12 +22,12 @@ jobs:
     permissions:
       contents: write
     env:
-      RELEASE_TAG: ${{ inputs.tag }}
+      RELEASE_TAG: v${{ inputs.version }}
     steps:
-      - name: Checkout version tag
+      - name: Checkout selected commit
         uses: actions/checkout@v6
         with:
-          ref: refs/tags/${{ inputs.tag }}
+          ref: ${{ github.sha }}
           persist-credentials: false
       - name: Build and verify release assets
         run: python3 .github/scripts/build-release.py --tag "$RELEASE_TAG"
@@ -35,6 +35,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --verify-tag \
+          # GitHub ignores --target when the tag already exists.
+          matching_refs=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/$RELEASE_TAG" --jq '.[].ref')
+          if grep -Fxq "refs/tags/$RELEASE_TAG" <<< "$matching_refs"; then
+            echo "::error::Tag $RELEASE_TAG already exists. Use a new version in module.json and in the workflow."
+            exit 1
+          fi
+          gh release create "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --draft --generate-notes --title "Nomina Names $RELEASE_TAG" \
             release/module.json release/nomina-dialects.zip
